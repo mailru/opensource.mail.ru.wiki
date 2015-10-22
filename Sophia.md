@@ -23,7 +23,6 @@ API для работы с данными. Проект написан на яз
 Sophia используется в СУБД Tarantool для возможности хранения данных
 значительно превышающих размер доступной оперативной памяти.
 
-![](https://cloclo19.datacloudmail.ru/weblink/view/MYMo/fKhCJZmbn?etag=31877EC4E878290736090847EDE2D6DC36169F84&x-email=rating.support%40corp.mail.ru)
 
 Отличительные особенности:
 
