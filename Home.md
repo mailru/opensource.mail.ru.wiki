@@ -2,13 +2,20 @@
 
 ### Список проектов
 
-* [[Centrifugo|Centrifugo]]
+**[[Centrifugo|Centrifugo]]**  
 Сервер для обмена сообщениями в режиме реального времени
-* JIRA Plugins
-    * [[Mail.Ru Agent Notifications|Mail.Ru-Agent-Notifications]]
-    * [[Mail.Ru Calendar|Mail.Ru-Calendar]]
-* [[Sophia|Sophia]]
-* [[Tarantool|Tarantool]]
+
+**[[Mail.Ru Agent Notifications|Mail.Ru-Agent-Notifications]]**  
+Плагин для JIRA, позволяющий отправлять уведомления в Mail.Ru Агент
+
+**[[Mail.Ru Calendar|Mail.Ru-Calendar]]**  
+Плагин для JIRA, отображающий запросы в виде календаря
+
+**[[Sophia|Sophia]]**  
+Встраиваемая транзакционная Key-Value СУБД
+
+**[[Tarantool|Tarantool]]**  
+Решение, совмещающее неблокирующий сервер приложений на Lua с NoSQL базой данных
 
 ### Ссылки
 
