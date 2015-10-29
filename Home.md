@@ -1,6 +1,8 @@
-На этом ресурсе представлены разработки Mail.Ru с открытым исходным кодом.
+На этом ресурсе собрана информация об Open-Source разработках Mail.Ru.
 
-* Centrifugo
+### Список проектов
+
+* [[Centrifugo|Centrifugo]]
 * JIRA Plugins
     * Mail.Ru Agent Notifications
     * Mail.Ru Calendar
