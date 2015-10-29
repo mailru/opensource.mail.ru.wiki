@@ -8,3 +8,7 @@
     * [[Mail.Ru Calendar|Mail.Ru-Calendar]]
 * [[Sophia|Sophia]]
 * [[Tarantool|Tarantool]]
+
+### Ссылки
+
+* [[О компании Mail.Ru|https://corp.mail.ru]]
