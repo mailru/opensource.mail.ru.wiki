@@ -64,7 +64,7 @@ F. Поддержка транзакций и мультиверсионност
 
 ### Ссылки
 
-* [[https://github.com/tarantool/tarantool]]
+* [[Исходный код|https://github.com/tarantool/tarantool]]
 * [[Доклад по Tarantool 1.6 в офисе Badoo от К. Осипова|http://www.youtube.com/watch?v=bM0zK0lwEz8]]
 * [[Слайды доклада по Tarantool + NGINX + sharding|https://devconf.ru/data/2015/ppt/44_Tarantool,%20Sharding%20i%20Nginx:%20skorost',%20prostota,%20masshtabiruemost'..pdf]]
 * [[Примеры для Tarantool 1.5|https://github.com/mailru/tntlua/]]
