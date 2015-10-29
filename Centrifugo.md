@@ -20,5 +20,5 @@
 
 ### Ссылки
 
-* [[https://github.com/centrifugal/centrifugo]]
+* [[Репозиторий|https://github.com/centrifugal/centrifugo]]
 * [[Документация|http://fzambia.gitbooks.io/centrifugal/content/]]
