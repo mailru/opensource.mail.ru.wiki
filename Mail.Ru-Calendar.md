@@ -23,3 +23,4 @@
 
 * [[Исходный код|https://github.com/mailru/jira-plugins-mailrucal]]
 * [[Страница плагина на Atlassian Marketplace|https://marketplace.atlassian.com/plugins/ru.mail.jira.plugins.mailrucal]]
+* [[Качественный интерфейс JIRA-плагина с помощью AUI Framework|http://habrahabr.ru/company/mailru/blog/243543/]]
