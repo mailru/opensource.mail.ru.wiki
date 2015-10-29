@@ -4,7 +4,7 @@
 
 * [[Centrifugo|Centrifugo]]
 * JIRA Plugins
-    * Mail.Ru Agent Notifications
-    * Mail.Ru Calendar
-* Sophia
-* Tarantool
+    * [[Mail.Ru Agent Notifications|Mail.Ru-Agent-Notifications]]
+    * [[Mail.Ru Calendar|Mail.Ru-Calendar]]
+* [[Sophia|Sophia]]
+* [[Tarantool|Tarantool]]
