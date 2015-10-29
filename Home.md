@@ -11,4 +11,4 @@
 
 ### Ссылки
 
-* [[О компании Mail.Ru|https://corp.mail.ru]]
+* [[Информация о компании Mail.Ru|https://corp.mail.ru]]
