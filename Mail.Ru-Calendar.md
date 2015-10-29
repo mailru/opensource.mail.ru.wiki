@@ -22,4 +22,4 @@
 ### Ссылки
 
 * [[Исходный код|https://github.com/mailru/jira-plugins-mailrucal]]
-* [[Ссылка на Atlassian Marketplace|https://marketplace.atlassian.com/plugins/ru.mail.jira.plugins.mailrucal]]
+* [[Страница плагина на Atlassian Marketplace|https://marketplace.atlassian.com/plugins/ru.mail.jira.plugins.mailrucal]]
