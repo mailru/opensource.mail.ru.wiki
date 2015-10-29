@@ -3,6 +3,7 @@
 ### Список проектов
 
 * [[Centrifugo|Centrifugo]]
+Сервер для обмена сообщениями в режиме реального времени
 * JIRA Plugins
     * [[Mail.Ru Agent Notifications|Mail.Ru-Agent-Notifications]]
     * [[Mail.Ru Calendar|Mail.Ru-Calendar]]
