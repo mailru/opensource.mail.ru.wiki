@@ -52,15 +52,15 @@ F. Поддержка транзакций и мультиверсионност
 
 Существует набор биндингов для связи с Tarantool'ом из разных языков, в том числе для C, Python, Perl, Java, Go, Node.JS, PHP (Native and PECL) и Ruby.
 
-### Дополнительная информация
-
 Проект написан на языке C++, C и Lua. Для тестирования используется тестирующая система на Python с поддержкой функциональных, интеграционных и юнит-тестов.
 
 Для внутренних нужд мы написали на самом Tarantool такие сервисы как [[microb|https://github.com/tarantool/microb]] — сервис "микро-бенчей" для замеров производительности и [[try|https://github.com/tarantool/try]] — [[try.tarantool.org|http://try.tarantool.org]].
 
-Так же существуют модули для интеграции в [[NGINX|https://github.com/tarantool/nginx_upstream_module]] (для пересылки REST запросов по бинарному протоколу тарантула) и [[twemproxy(nutcracker)|https://github.com/twitter/twemproxy/pull/314]] (прокси-шардинг). Подробное описание смотрите на сайте проектов.
+Так же существуют модули для интеграции в [[NGINX|https://github.com/tarantool/nginx_upstream_module]] (для пересылки REST запросов по бинарному протоколу тарантула) и [[twemproxy (nutcracker)|https://github.com/twitter/twemproxy/pull/314]] (прокси-шардинг). Подробное описание смотрите на сайте проектов.
 
-Среди пользователей Tarantool следует отметить такие компании, как Mail.Ru, Badoo, Avito и др. Разработка ведется с 2009 года. Исходный код доступен под BSD2 лицензий на https://github.com/tarantool/tarantool
+### Дополнительная информация
+
+Среди пользователей Tarantool следует отметить такие компании, как Mail.Ru, Badoo, Avito и др. Разработка ведется с 2009 года. Исходный код доступен под BSD2 лицензий на [[https://github.com/tarantool/tarantool]]
 
 ### Ссылки
 
