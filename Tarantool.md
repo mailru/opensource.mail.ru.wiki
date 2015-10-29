@@ -60,10 +60,11 @@ F. Поддержка транзакций и мультиверсионност
 
 ### Дополнительная информация
 
-Среди пользователей Tarantool следует отметить такие компании, как Mail.Ru, Badoo, Avito и др. Разработка ведется с 2009 года. Исходный код доступен под BSD2 лицензий на [[https://github.com/tarantool/tarantool]]
+Среди пользователей Tarantool следует отметить такие компании, как Mail.Ru, Badoo, Avito и др. Разработка ведется с 2009 года. Исходный код доступен под BSD2 лицензий.
 
 ### Ссылки
 
+* [[https://github.com/tarantool/tarantool]]
 * [[Доклад по Tarantool 1.6 в офисе Badoo от К. Осипова|http://www.youtube.com/watch?v=bM0zK0lwEz8]]
 * [[Слайды доклада по Tarantool + NGINX + sharding|https://devconf.ru/data/2015/ppt/44_Tarantool,%20Sharding%20i%20Nginx:%20skorost',%20prostota,%20masshtabiruemost'..pdf]]
 * [[Примеры для Tarantool 1.5|https://github.com/mailru/tntlua/]]
