@@ -20,3 +20,4 @@
 ### Ссылки
 
 * [[Информация о компании Mail.Ru|https://corp.mail.ru]]
+* [[Профиль компании на GitHub|https://github.com/mailru]]
