@@ -11,14 +11,12 @@
 
 ### Структура плагина
 
-Плагин написан на языке Java c использованием Atlassian SDK. 
-
-Для доступа к классам и объектам используется JIRA API, который позволяет получить информацию о событиях в JIRA, настройках пользователя и многое другое.
+Плагин написан на языке Java c использованием Atlassian SDK. Для доступа к классам и объектам используется JIRA API, который позволяет получить информацию о событиях в JIRA, настройках пользователя и многое другое.
 
 Для создания интерфейса плагина был использован [[Atlassian User Interface (AUI)|https://docs.atlassian.com/aui/latest/]].
 
 ### Ссылки
 
 * [[Исходный код|https://github.com/mailru/jira-plugins-mrimsender]]
-* [[Плагин на Atlassian Marketplace|https://marketplace.atlassian.com/plugins/ru.mail.jira.plugins.mrimsender]]
+* [[Страница плагина на Atlassian Marketplace|https://marketplace.atlassian.com/plugins/ru.mail.jira.plugins.mrimsender]]
 * [[Качественный интерфейс JIRA-плагина с помощью AUI Framework|http://habrahabr.ru/company/mailru/blog/243543/]]
