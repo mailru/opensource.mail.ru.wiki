@@ -23,7 +23,7 @@ API для работы с данными. Проект написан на яз
 Sophia используется в СУБД Tarantool для возможности хранения данных
 значительно превышающих размер доступной оперативной памяти.
 
-![](http://opensource.mail.ru/wiki/resources/sophia.png)
+![](http://opensource.mail.ru/resources/sophia.png)
 
 ### Отличительные особенности
 
