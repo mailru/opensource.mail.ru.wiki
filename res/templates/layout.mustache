@@ -57,7 +57,12 @@
   </script>{{/mathjax}}
   {{#js}}<script type="text/javascript" src="{{custom_path}}/custom.js"></script>{{/js}}
 
-  <title>{{title}}</title>
+  <title>
+  {{#page_header}}
+  	{{page_header}} -
+  {{/page_header}}
+  OpenSource.Mail.Ru
+  </title>
   <link rel="shortcut icon" type="image/x-icon" href="{{base_url}}/res/favicon.ico">
 </head>
 <body>
