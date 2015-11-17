@@ -1,8 +1,8 @@
-<div id="mailru-wrapper">
+<div id="mailru-wrapper" class="mailru-page-{{#metadata}}{{name}}{{/metadata}}">
 	<div id="mailru-head">
 		<div class="mailru-container">
 			<a href="{{base_url}}/" id="mailru-logo">
-				<img src="{{base_url}}/res/img/logo.png" alt="OpenSource.Mail.Ru"/>
+				<img src="{{base_url}}/images/logo.png" alt="OpenSource.Mail.Ru"/>
 			</a>
 			<a href="{{base_url}}/" id="mailru-projects-link">
 				Все проекты
@@ -10,35 +10,6 @@
 			{{>searchbar}}
 		</div>
 	</div>
-
-	{{#allow_editing}}
-		{{#page_exists}}
-			<div id="mailru-admin">
-				<div class="mailru-container">
-					<div id="mailru-last-edit">
-						Изменено: <strong>{{author}}</strong>, {{date}}
-					</div>
-					<ul class="actions">
-						<li class="minibutton"><a href="{{base_url}}/pages">Все страницы</a></li>
-						<li class="minibutton"><a href="{{base_url}}/latest_changes" class="action-page-history">Все изменения</a></li>
-						<li class="minibutton"><a href="#" id="minibutton-new-page">Создать</a></li>
-						{{#allow_uploads}}
-							<li class="minibutton jaws"><a href="#" id="minibutton-upload-page">Загрузить файл</a></li>
-						{{/allow_uploads}}
-						{{#editable}}
-							<li class="minibutton jaws"><a href="#" id="minibutton-rename-page">Переименовать</a></li>
-							<li class="minibutton"><a href="{{base_url}}/edit/{{escaped_url_path}}" class="action-edit-page">Изменить</a></li>
-						{{/editable}}
-						<li class="minibutton"><a id="delete-link" href="{{base_url}}/{{escaped_url_path}}" data-confirm="Are you sure you want to delete this page?">Удалить</a></li>
-						<li class="minibutton"><a href="{{base_url}}/history/{{escaped_url_path}}" class="action-page-history">История</a></li>
-					</ul>
-				</div>
-			</div>
-		{{/page_exists}}
-	{{/allow_editing}}
-
-	{{metadata}}
-	{{#metadata}}{{name}}{{/metadata}}
 
 	<div id="mailru-content">
 		<div class="mailru-container">
