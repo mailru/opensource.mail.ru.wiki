@@ -1,4 +1,4 @@
-## OpenSource.Mail.Ru
+# OpenSource.Mail.Ru
 
 На этом ресурсе собрана информация об Open-Source разработках Mail.Ru.
 
