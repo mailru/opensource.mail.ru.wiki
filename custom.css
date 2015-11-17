@@ -65,6 +65,10 @@ body, input {
     text-transform: uppercase;
 }
 
+.mailru-page-home #mailru-projects-link {
+    display: none;
+}
+
 #mailru-head #searchbar {
     float: right;
 }
@@ -103,22 +107,6 @@ body, input {
     text-decoration: none;
 }
 
-/* Admin */
-
-#mailru-admin {
-    background-color: #F0F0F0;
-    /*display: none;*/
-    overflow: hidden;
-}
-
-#mailru-last-edit {
-    /*float: left;*/
-}
-
-ul.actions li {
-    margin-top: 0.6em;
-}
-
 /* Content */
 
 #mailru-content {
@@ -146,7 +134,7 @@ ul.actions li {
     padding: 0;
 }
 
-#mailru-content.results #results {
+.results#mailru-wrapper #results {
     border-bottom: none;
 }
 
