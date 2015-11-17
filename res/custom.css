@@ -1,0 +1,177 @@
+/* Core */
+
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 400;
+    src: url("res/roboto_400.eot");
+    src: url("res/roboto_400.eot?#iefix") format('embedded-opentype'),
+         url("res/roboto_400.woff") format('woff'),
+         url("res/roboto_400.ttf") format('truetype');
+}
+
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 700;
+    src: url("res/roboto_700.eot");
+    src: url("res/roboto_700.eot?#iefix") format('embedded-opentype'),
+         url("res/roboto_700.woff") format('woff'),
+         url("res/roboto_700.ttf") format('truetype');
+}
+
+body, input {
+    font-family: 'Roboto', Arial, sans-serif !important;
+}
+
+.mailru-container {
+    margin: 0 auto;
+    max-width: 920px;
+    padding: 0 20px;
+}
+
+#gollum-dialog-dialog-inner {
+    /* Fixing dialog bug */
+    min-height: 0;
+}
+
+/* Header */
+
+#mailru-head {
+    background-color: #2E95C0;
+    height: 48px;
+    overflow: hidden;
+}
+
+#mailru-logo {
+    float: left;
+    margin-right: 20px;
+}
+
+#mailru-logo img {
+    display: block;
+    height: 12px;
+    width: 190px;
+    padding: 18px 0;
+}
+
+#mailru-projects-link {
+    background: #247799 url("res/projects-link-arrow.png") no-repeat 15px 20px;
+    color: #FFFFFF;
+    float: left;
+    font-size: 14px;
+    line-height: 45px;
+    padding: 3px 15px 0 32px;
+    text-transform: uppercase;
+}
+
+#mailru-head #searchbar {
+    float: right;
+}
+
+#mailru-head #search-query {
+    background-color: #6CB5D2;
+    border: 1px solid #FFFFFF;
+    border-top: none;
+    border-bottom: none;
+    color: #FFFFFF;
+    font-size: 14px;
+    outline: none;
+    padding: 2px 20px 0;
+    height: 46px;
+    width: 250px;
+}
+
+#mailru-head #search-submit {
+    background: url("res/search.png") no-repeat center;
+    border: none;
+    border-radius: 0;
+    border-right: 1px solid #FFFFFF;
+    float: right;
+    padding: 0;
+    height: 48px;
+    width: 60px;
+}
+
+#mailru-head #search-submit span {
+    display: none;
+}
+
+#mailru-projects-link:hover,
+#mailru-head #search-submit:hover {
+    background-color: #1f6885;
+    text-decoration: none;
+}
+
+/* Admin */
+
+#mailru-admin {
+    background-color: #F0F0F0;
+    /*display: none;*/
+    overflow: hidden;
+}
+
+#mailru-last-edit {
+    /*float: left;*/
+}
+
+ul.actions li {
+    margin-top: 0.6em;
+}
+
+/* Content */
+
+#mailru-content {
+    background-color: #FFFFFF;
+    color: #1E1E1E;
+    overflow: hidden;
+}
+
+#mailru-content h1 {
+    font-size: 28px;
+    margin: 40px 0 30px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+#mailru-content a,
+#mailru-content a:link,
+#mailru-content a:hover,
+#mailru-content a:visited {
+    color: #2D95BF;
+}
+
+#mailru-content .markdown-body {
+    font-size: 16px;
+    padding: 0;
+}
+
+#mailru-content.results #results {
+    border-bottom: none;
+}
+
+/* Footer */
+
+html, body {
+    height: 100%;
+}
+
+#mailru-wrapper {
+    min-height: 100%;
+    position: relative;
+}
+
+#mailru-content {
+    padding-bottom: 112px;
+}
+
+#mailru-footer {
+    background: #2E95C0 url("res/footer-logo.png") no-repeat center 20px;
+    color: #FFFFFF;
+    padding: 61px 0 15px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    text-align: center;
+}
