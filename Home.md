@@ -1,3 +1,4 @@
+<!-- --- title: My page title -->
 # OpenSource.Mail.Ru
 
 На этом ресурсе собрана информация об Open-Source разработках Mail.Ru.
