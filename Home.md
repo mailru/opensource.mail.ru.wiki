@@ -1,4 +1,4 @@
-<!-- --- class: home -->
+<!-- --- class_name: mailru-page-home -->
 # OpenSource.Mail.Ru
 
 На этом ресурсе собрана информация об Open-Source разработках Mail.Ru.
