@@ -91,6 +91,7 @@ body, input {
     border: none;
     border-radius: 0;
     border-right: 1px solid #FFFFFF;
+    filter: none;
     float: right;
     padding: 0;
     height: 48px;
