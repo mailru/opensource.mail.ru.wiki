@@ -7,7 +7,12 @@
 			<a href="{{base_url}}/" id="mailru-projects-link">
 				Все проекты
 			</a>
-			{{>searchbar}}
+			<div id="searchbar">
+				<form action="{{base_url}}/search" method="get" id="search-form">
+					<input type="text" name="q" id="search-query" value="Поиск" autocomplete="off">
+					<a href="#" id="search-submit" title="Поиск"></a>
+				</form>
+			</div>
 		</div>
 	</div>
 

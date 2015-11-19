@@ -93,14 +93,9 @@ body, input {
     border-radius: 0;
     border-right: 1px solid #FFFFFF;
     filter: none;
-    float: right;
     height: 48px;
     padding: 0;
     width: 60px;
-}
-
-#mailru-head #search-submit span {
-    display: none;
 }
 
 #mailru-projects-link:hover,
