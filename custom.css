@@ -79,6 +79,7 @@ body, input {
 #mailru-head #searchbar {
     float: right;
     vertical-align: top;
+    width: 353px;
 }
 
 #mailru-head #search-query {
