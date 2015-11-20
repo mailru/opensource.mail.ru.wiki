@@ -63,7 +63,8 @@ body, input {
 }
 
 #mailru-projects-link {
-    background: #247799 url("images/projects-link-arrow.png") no-repeat 15px 20px;
+    background: #247799 url("images/projects-link-arrow@2x.png") no-repeat 15px 20px;
+    background-size: 7px 10px;
     color: #FFFFFF;
     float: left;
     font-size: 14px;
@@ -99,7 +100,8 @@ body, input {
 }
 
 #mailru-head #search-submit {
-    background: url("images/search.png") no-repeat center;
+    background: url("images/search@2x.png") no-repeat center;
+    background-size: 21px 23px;
     border: none;
     border-radius: 0;
     border-right: 1px solid #FFFFFF;
@@ -173,7 +175,8 @@ html, body {
 }
 
 #mailru-footer {
-    background: #2E95C0 url("images/footer-logo.png") no-repeat center 20px;
+    background: #2E95C0 url("images/footer-logo@2x.png") no-repeat center 20px;
+    background-size: 100px 21px;
     color: #FFFFFF;
     padding: 61px 0 15px;
     position: absolute;
