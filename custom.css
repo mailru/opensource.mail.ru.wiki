@@ -35,6 +35,25 @@ body, input {
     min-height: 0;
 }
 
+@media (-webkit-min-device-pixel-ratio: 2),
+       (min-resolution: 192dpi) {
+    #mailru-logo {
+        background-image: url("images/logo@2x.png");
+    }
+
+    #mailru-projects-link {
+        background-image: url("images/projects-link-arrow@2x.png");
+    }
+
+    #mailru-head #search-submit {
+        background-image: url("images/search@2x.png");
+    }
+
+    #mailru-footer {
+        background-image: url("images/footer-logo@2x.png");
+    }
+}
+
 @media print {
     #mailru-head,
     #mailru-footer {
@@ -51,19 +70,17 @@ body, input {
 }
 
 #mailru-logo {
+    background: url("images/logo.png") no-repeat 0 18px;
+    background-size: 190px 12px;
     float: left;
-    margin-right: 20px;
-}
-
-#mailru-logo img {
     display: block;
-    height: 12px;
+    height: 48px;
+    margin-right: 20px;
     width: 190px;
-    padding: 18px 0;
 }
 
 #mailru-projects-link {
-    background: #247799 url("images/projects-link-arrow@2x.png") no-repeat 15px 20px;
+    background: #247799 url("images/projects-link-arrow.png") no-repeat 15px 20px;
     background-size: 7px 10px;
     color: #FFFFFF;
     float: left;
@@ -100,7 +117,7 @@ body, input {
 }
 
 #mailru-head #search-submit {
-    background: url("images/search@2x.png") no-repeat center;
+    background: url("images/search.png") no-repeat center;
     background-size: 21px 23px;
     border: none;
     border-radius: 0;
@@ -175,7 +192,7 @@ html, body {
 }
 
 #mailru-footer {
-    background: #2E95C0 url("images/footer-logo@2x.png") no-repeat center 20px;
+    background: #2E95C0 url("images/footer-logo.png") no-repeat center 20px;
     background-size: 100px 21px;
     color: #FFFFFF;
     padding: 61px 0 15px;
