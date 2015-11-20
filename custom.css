@@ -43,19 +43,19 @@ only screen and (        min-device-pixel-ratio: 2),
 only screen and (                min-resolution: 192dpi),
 only screen and (                min-resolution: 2dppx) {
     #mailru-logo {
-        background-image: url("images/logo@2x.png");
+        background-image: url("images/logo@2x.png") !important;
     }
 
     #mailru-projects-link {
-        background-image: url("images/projects-link-arrow@2x.png");
+        background-image: url("images/projects-link-arrow@2x.png") !important;
     }
 
     #mailru-head #search-submit {
-        background-image: url("images/search@2x.png");
+        background-image: url("images/search@2x.png") !important;
     }
 
     #mailru-footer {
-        background-image: url("images/footer-logo@2x.png");
+        background-image: url("images/footer-logo@2x.png") !important;
     }
 }
 
