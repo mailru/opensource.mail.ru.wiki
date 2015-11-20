@@ -73,7 +73,6 @@ body, input {
     background: url("images/logo.png") no-repeat 0 18px;
     background-size: 190px 12px;
     float: left;
-    display: block;
     height: 48px;
     margin-right: 20px;
     width: 190px;
