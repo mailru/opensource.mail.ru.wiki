@@ -121,6 +121,10 @@ print {
     width: 250px;
 }
 
+#mailru-head #search-query::-ms-clear {
+    display: none;
+}
+
 #mailru-head #search-submit {
     background: url("images/search.png") no-repeat center;
     background-size: 21px 23px;
