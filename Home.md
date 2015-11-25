@@ -32,5 +32,5 @@
 ## Ссылки
 
 * [[Информация о компании Mail.Ru|https://corp.mail.ru]]
-* [[Образовательный портал IT.Mail.Ru|https://it.mail.ru/]]
+* [[Портал IT.Mail.Ru|https://it.mail.ru/]]
 * [[Профиль компании на GitHub|https://github.com/mailru]]
