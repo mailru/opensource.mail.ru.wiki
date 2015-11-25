@@ -12,4 +12,4 @@ Mail.Ru Group использует Fest на главной странице, в
 - Простота использования, достигнутая за счет перехода с C на XML.
 
 ## Ссылки
-* [Репозиторий на GitHub](https://github.com/mailru/fest).
+* [Репозиторий на GitHub](https://github.com/mailru/fest)
