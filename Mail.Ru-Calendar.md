@@ -1,6 +1,6 @@
 **Mail.Ru Calendar** — плагин для JIRA, позволяющий наглядно отслеживать работы, отпуска и другие события, основанные на запросах в JIRA.
 
-![](https://marketplace-cdn.atlassian.com/files/images/04f9cabf-690d-4d19-8dd7-d1ad6a2f7a67.png)
+![](/uploads/mailru-calendar.png)
 
 ## Возможности плагина
 
