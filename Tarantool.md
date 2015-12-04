@@ -66,5 +66,5 @@ F. Поддержка транзакций и мультиверсионност
 
 * [[Исходный код|https://github.com/tarantool/tarantool]]
 * [[Доклад по Tarantool 1.6 в офисе Badoo от К. Осипова|http://www.youtube.com/watch?v=bM0zK0lwEz8]]
-* [[Слайды доклада по Tarantool + NGINX + sharding|https://devconf.ru/data/2015/ppt/44_Tarantool,%20Sharding%20i%20Nginx:%20skorost',%20prostota,%20masshtabiruemost'..pdf]]
+* [[Строим сервисы на базе Nginx и Tarantool|https://opensource.mail.ru/uploads/HighLoad++2015_tarantol_nginx_sharding_full_version_3.pdf]]
 * [[Примеры для Tarantool 1.5|https://github.com/mailru/tntlua/]]
