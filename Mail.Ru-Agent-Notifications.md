@@ -2,7 +2,7 @@
 
 [[Mail.Ru Агент|https://agent.mail.ru/]] — клиент, позволяющий быстро и удобно обмениваться сообщениями между пользователями. Поддерживает популярные платформы, такие как Windows, Mac OS, Android, iOS, Windows Phone и другие.
 
-![](https://marketplace-cdn.atlassian.com/files/images/df0be447-6518-47e1-a748-971f0ebc4076.png)
+![](/uploads/mailru-agent-notifications.png)
 
 ## Возможности плагина
 
