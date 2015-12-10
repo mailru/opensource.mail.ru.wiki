@@ -59,8 +59,7 @@ only screen and (                min-resolution: 2dppx) {
     }
 }
 
-@media
-print {
+@media print {
     #mailru-head,
     #mailru-footer {
         display: none;
@@ -161,9 +160,15 @@ print {
 }
 
 #mailru-banner h1 {
-    font-size: 60px;
+    /*font-size: 60px;*/
     font-weight: normal;
     padding-top: 105px;
+}
+
+@media all and (min-width: 640px) {
+    #mailru-banner h1 {
+        font-size: 60px;
+    }
 }
 
 #mailru-banner h1 a.anchor {
