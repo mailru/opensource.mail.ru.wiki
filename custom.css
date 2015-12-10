@@ -160,14 +160,14 @@ only screen and (                min-resolution: 2dppx) {
 }
 
 #mailru-banner h1 {
-    /*font-size: 60px;*/
+    font-size: 60px;
     font-weight: normal;
     padding-top: 105px;
 }
 
-@media all and (min-width: 640px) {
+@media all and (max-width: 640px) {
     #mailru-banner h1 {
-        font-size: 60px;
+        font-size: 30px;
     }
 }
 
