@@ -30,6 +30,10 @@ body, input {
     padding: 0 20px;
 }
 
+a:visited {
+    text-decoration: none !important;
+}
+
 #gollum-dialog-dialog-inner {
     /* Fixing dialog bug */
     min-height: 0;
