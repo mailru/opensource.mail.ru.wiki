@@ -67,15 +67,6 @@ print {
     }
 }
 
-.mailru-page-home #mailru-projects-link,
-.mailru-page-home #mailru-content h1 {
-    display: none;
-}
-
-.mailru-page-home #mailru-banner {
-    display: block;
-}
-
 /* Header */
 
 #mailru-head {
@@ -103,6 +94,10 @@ print {
     padding: 3px 15px 0 32px;
     text-transform: uppercase;
     white-space: nowrap;
+}
+
+.mailru-page-home #mailru-projects-link  {
+    display: none;
 }
 
 #mailru-head #searchbar {
@@ -154,7 +149,6 @@ print {
 #mailru-banner {
     background: #1d617d url("images/banner.jpg") no-repeat center;
     color: #FFFFFF;
-    display: none;
     font-size: 15px;
     height: 400px;
     text-align: center;
