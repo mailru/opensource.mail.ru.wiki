@@ -1,6 +1,11 @@
 <!-- --- class_name: mailru-page-home -->
 # OpenSource.Mail.Ru
 
+<div>
+	# OpenSource.Mail.Ru
+	fwafaw
+</div>
+
 На этом ресурсе собрана информация об Open-Source разработках Mail.Ru.
 
 ## Список проектов
