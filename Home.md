@@ -1,12 +1,6 @@
 <!-- --- class_name: mailru-page-home -->
 # OpenSource.Mail.Ru
 
-<div id="mailru-banner">
-	<h1>OpenSource.Mail.Ru</h1>
-	<p>На этом ресурсе собрана информация об Open-Source разработках Mail.Ru</p>
-	<a href="#">Проекты</a>
-</div>
-
 ## Список проектов
 
 **[[Centrifugo|Centrifugo]]**  
