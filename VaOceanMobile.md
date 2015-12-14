@@ -10,7 +10,6 @@
 
 ![SCREENSHOT](https://raw.githubusercontent.com/ufna/VaOceanMobile/master/SCREENSHOT.jpg)
 
-
 ### Немного истории
 
 Проект является "духовным наследником" и последовательным развитием плагина **[VaOcean](https://github.com/ufna/VaOcean)** с учетом ограничений мобильных устройств. В частности:
