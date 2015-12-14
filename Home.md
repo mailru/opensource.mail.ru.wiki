@@ -34,6 +34,12 @@
 **[[Tarantool|Tarantool]]**  
 Решение, совмещающее неблокирующий сервер приложений на Lua с NoSQL базой данных.
 
+**[[VaOceanMobile|VaOceanMobile]]**  
+Шейдер океана для Unreal Engine 4, созданный специально для мобильных устройств.
+
+**[[VaRest|VaRest]]**  
+Плагин Unreal Engine 4 для работы с REST архитектурой.
+
 ## Ссылки
 
 * [[Информация о компании Mail.Ru|https://corp.mail.ru]]
