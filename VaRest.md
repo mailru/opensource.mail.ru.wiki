@@ -2,10 +2,6 @@
 
 **VaRest** - это плагин для движка [Unreal Engine 4](https://www.unrealengine.com/), созданный специально для работы с REST архитектурой. С помощью этого плагина общение с сервером путем http/https запросов значительно упрощается, и для управления запросами не требуется специальных знаний каких-либо языков программирования.
 
-* Текущая версия: **[1.1-r12](https://github.com/ufna/VaRest/releases/tag/v1.1-r12)** (5 Декабря 2015)
-* Поддерживаемые версии: **UE 4.7-4.10**
-* Репозиторий: https://github.com/ufna/VaRest
-
 Плагин доступен по **MIT лицензии**.
 
 ![SCREENSHOT](https://raw.githubusercontent.com/ufna/VaRest/develop/SCREENSHOT.jpg)
