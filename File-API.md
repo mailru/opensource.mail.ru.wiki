@@ -9,7 +9,8 @@
 
 ## jQuery.FileAPI
 
-Плагин для jQuery, с гибкими настройками и простой загрузкой файлов. 
+Плагин для jQuery, с гибкими настройками и простой загрузкой файлов.
+
 - Загрузка одной кнопкой.
 - Сортировка и фильтрация очереди загрузки файлов.
 - Изображения — предпросмотр, поворот и кадрирование.
@@ -18,6 +19,8 @@
 - Загрузка Drag’n’Drop.
 - Загрузка изображений с веб-камеры.
 
-Попробовать плагин можно [здесь](http://rubaxa.github.io/jquery.fileapi/).
+## Ссылки
 
-Документация по File API доступна на [GitHub](http://mailru.github.io/FileAPI/).
+- [Исходный код File API](https://github.com/mailru/FileAPI)
+- [Документация](http://mailru.github.io/FileAPI/)
+- [Пример использования jQuery.FileAPI](http://rubaxa.github.io/jquery.fileapi/)
