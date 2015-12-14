@@ -4,7 +4,6 @@
 
 ![SCREENSHOT](https://raw.githubusercontent.com/ufna/VaRest/develop/SCREENSHOT.jpg)
 
-
 ### Ключевые фичи
 
 * Гибкий менеджмент Http/Https запросов с поддержкой различных Verbs и Content Types
@@ -13,17 +12,16 @@
 * Управление асинхронными запросами реализовано как по событийной модели (Events), так и через **латентные функции**
 * Встроенный [Parse](https://parse.com) REST API менеджер для начала работы с сервисом за пару минут!
 
-
 ### Поддерживаемые платформы
 
 Работа плагина была успешно проверена на платформах:
+
 * Windows
 * Mac (OSX)
 * Linux
 * HTML5
 * iOS
 * Android
-
 
 ### Ссылки
 
