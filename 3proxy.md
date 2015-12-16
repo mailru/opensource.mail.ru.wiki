@@ -1,1 +1,31 @@
--
+**3proxy** реализует конпецию "маршрутизации" прикладного уровня и позволяет управлять трафиком различных протоколов. Поддерживается проксирование всех версий [SOCKS](https://ru.wikipedia.org/wiki/SOCKS), [HTTP](https://ru.wikipedia.org/wiki/HTTP), [FTP](https://ru.wikipedia.org/wiki/FTP), [DNS](https://ru.wikipedia.org/wiki/DNS)-проксирование, почтовые протоколы ([POP3](https://ru.wikipedia.org/wiki/POP3), [SMTP](https://ru.wikipedia.org/wiki/SMTP)), [OSCAR](https://ru.wikipedia.org/wiki/OSCAR) (ICQ) и маппинги [TCP](https://ru.wikipedia.org/wiki/TCP)/[UDP](https://ru.wikipedia.org/wiki/UDP) портов как со стороны сервера, так и со стороны клиента. Позволяет управлять доступом к сети, перенаправлять трафик через внешние серверы и цепочки прокси, преобразовывать запросы между протоколами.
+
+Написан на [C](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8_%28%D1%8F%D0%B7%D1%8B%D0%BA_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%29).
+
+Основные возможности: 
+* SOCKSv4, SOCKSv4+, SOCKSv5 (включая поддержку SOCKS BIND, UDP и IPv6), проксирование HTTP, FTP (FTP over HTTP и native), SMTP, POP3, OSCAR/ICQ, TCP и UDP портмаппинг, DNS-прокси
+* транспарентное проксирование
+* аутентификация
+* контроль доступа, ограничения пропускной способности и лимитирование трафика по множеству критериев
+* учет трафика
+* поддержка регулярных выражений
+* IPv4 и IPv6 (с версии 0.8)
+* перехват SSL (с подменой сертификата)
+* интерфейс плагинов
+* настраиваемое журналирование, в т.ч. через ODBC.
+* работа как служба Windows
+
+Собирается под все основные версии Unix, Linux, Mac OS X, Windows.
+
+
+## Ссылки:
+* [Сайт](http://3proxy.ru/) 
+* [Статья в Wikipedia](https://ru.wikipedia.org/wiki/3proxy)
+* [Загрузки](http://3proxy.ru/downloads/) 
+(антивирусы могут ругаться, т.к. прокси-сервер часто ставится на взломанные компьютеры и потому определяется как [Riskware](https://en.wikipedia.org/wiki/Riskware))
+* [Документация](http://3proxy.ru/documents/)
+* [Репозиторий](https://github.com/z3APA3A/3proxy/)
+
+
+
+
