@@ -28,5 +28,5 @@
 * [Сайт проекта](http://3proxy.ru/) 
 * [Документация](http://3proxy.ru/documents/)
 * [Загрузки](http://3proxy.ru/downloads/) 
-(антивирусы могут ругаться, т.к. прокси-сервер часто ставится на взломанные компьютеры и потому определяется как [Riskware](https://securelist.ru/threats/riskware/))
+(антивирусы могут определять как Riskware, т.к. прокси-сервер часто ставится на взломанные компьютеры, [подробнее на Securelist](https://securelist.ru/threats/riskware/))
 * [Статья в Wikipedia](https://ru.wikipedia.org/wiki/3proxy)
