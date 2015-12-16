@@ -18,7 +18,7 @@
 Собирается под все основные версии Unix, Linux, Mac OS X, Windows.
 
 ## Лицензия:
-BSD-лицензия, допускается распространение с лицензиями Apache и GPL/LGPL.
+[BSD-лицензия](https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F_BSD), допускается распространение с лицензиями [Apache](https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F_Apache) и [GPL](https://ru.wikipedia.org/wiki/GNU_General_Public_License)/[LGPL](https://ru.wikipedia.org/wiki/GNU_Lesser_General_Public_License).
 
 ## Ссылки:
 * [Сайт](http://3proxy.ru/) 
