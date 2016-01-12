@@ -25,6 +25,9 @@
 **[[Mail.Ru Agent Notifications|Mail.Ru-Agent-Notifications]]**  
 Плагин для JIRA, позволяющий отправлять уведомления в Mail.Ru Агент.
 
+**[[Jam]]**  
+Менеджер клиентских пакетов.
+
 **[[Mail.Ru Calendar|Mail.Ru-Calendar]]**  
 Плагин для JIRA, отображающий запросы в виде календаря.
 
