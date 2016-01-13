@@ -122,8 +122,8 @@
 ## Ссылки
 
 * [Репозиторий на GitHub](https://github.com/bozaro/git-as-svn)
-* Документация: 
-    - [HTML multipage](https://bozaro.github.io/git-as-svn/html/ru_RU/),
-    - [HTML single page](https://bozaro.github.io/git-as-svn/htmlsingle/ru_RU/),
-    - [PDF](https://bozaro.github.io/git-as-svn/pdf/git-as-svn.ru_RU.pdf),
-    - [EPUB](https://bozaro.github.io/git-as-svn/epub/git-as-svn.ru_RU.epub)
+* Документация:
+[HTML multipage](https://bozaro.github.io/git-as-svn/html/ru_RU/),
+[HTML single page](https://bozaro.github.io/git-as-svn/htmlsingle/ru_RU/),
+[PDF](https://bozaro.github.io/git-as-svn/pdf/git-as-svn.ru_RU.pdf),
+[EPUB](https://bozaro.github.io/git-as-svn/epub/git-as-svn.ru_RU.epub)
