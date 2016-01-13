@@ -1,4 +1,4 @@
-*Git as Subversion* — это реализация Subversion-сервера (по протоколу svn) для Git-репозиториев.
+**Git as Subversion** — это реализация Subversion-сервера (по протоколу svn) для Git-репозиториев.
 
 Он позволяет работать с Git-репозиторием, используя консольный Subversion-клиент, TortoiseSVN, SvnKit и подобный инструментарий.
 
