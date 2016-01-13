@@ -24,7 +24,7 @@ Git as Subversion — это реализация Subversion-сервера (п�
 Как оно работает?
 =================
 
-![](images/git-as-svn.png)
+![](https://bozaro.github.io/git-as-svn/htmlsingle/ru_RU/images/git-as-svn.png)
 
 Где хранятся Subversion-данные репозитория?
 -------------------------------------------
@@ -68,7 +68,7 @@ Git as Subversion — это реализация Subversion-сервера (п�
 
 ### Поддержка Subversion у GitHub
 
-![](images/github.png)
+![](https://bozaro.github.io/git-as-svn/htmlsingle/ru_RU/images/github.png)
 
 Это, наверное, самый близкий аналог.
 
@@ -78,7 +78,7 @@ Git as Subversion — это реализация Subversion-сервера (п�
 
 ### SubGit
 
-![](images/subgit.png)
+![](https://bozaro.github.io/git-as-svn/htmlsingle/ru_RU/images/subgit.png)
 
 Сайт: <http://www.subgit.com/>
 
@@ -86,7 +86,7 @@ Git as Subversion — это реализация Subversion-сервера (п�
 
 ### Subversion репозиторий и git svn
 
-![](images/git-svn.png)
+![](https://bozaro.github.io/git-as-svn/htmlsingle/ru_RU/images/git-svn.png)
 
 Данный способ позволяет использовать Git при работе с Subversion-репозиторием, но использование общего Git-репозитория между несколькими разработчиками сильно затруднено.
 
