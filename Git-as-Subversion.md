@@ -127,3 +127,13 @@ Git as Subversion — это реализация Subversion-сервера (п�
 
 1.  Нельзя средствами Subversion менять svn properties;
 2.  Нельзя создавать пустые директории.
+
+Ссылки
+====================
+
+1. Исходный код: https://github.com/bozaro/git-as-svn
+2. Документация: 
+   [HTML multipage](https://bozaro.github.io/git-as-svn/html/ru_RU/),
+   [HTML single page](https://bozaro.github.io/git-as-svn/htmlsingle/ru_RU/),
+   [PDF](https://bozaro.github.io/git-as-svn/pdf/git-as-svn.ru_RU.pdf),
+   [EPUB](https://bozaro.github.io/git-as-svn/epub/git-as-svn.ru_RU.epub)
