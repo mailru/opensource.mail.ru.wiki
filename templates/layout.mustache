@@ -78,6 +78,22 @@ _tmr.push({id: "2711058", type: "pageView", start: (new Date()).getTime()});
 </div></noscript>
 <!-- //Rating@Mail.ru counter -->
 
+<!-- Publish project button -->
+<a href="https://confluence.mail.ru/pages/viewpage.action?pageId=91198645" id="mailru-publish-project" target="_blank">Как опубликовать свой проект?</a>
+<script type="text/javascript">
+(function (d) {
+    function getCookie(name) {
+        var matches = d.cookie.match(new RegExp("(?:^|; )" + name.replace(/([\.$?*|{}\(\)\[\]\\\/\+^])/g, '\\$1') + "=([^;]*)"));
+        return matches ? decodeURIComponent(matches[1]) : undefined;
+    }
+
+    var mpopCookie = getCookie('Mpop');
+    if (mpopCookie != null && mpopCookie.indexOf('@corp.mail.ru') > -1)
+        d.getElementById('mailru-publish-project').style.display = 'inline-block';
+})(document);
+</script>
+<!-- //Publish project button -->
+
 {{{yield}}}
 
 </body>
