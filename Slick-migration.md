@@ -25,10 +25,35 @@
  * Для тестирования большого приложения полезно создавать тестовые базы данных, содержащие только часть таблиц и данных. При этом необходимо производить миграции этих неполных по схеме баз данных. 
  * Также это свойство позволяет создавать различные варианты deployment'а. Например, у одного клиента все модули базы развёрнуты в одной физической БД, а у другого, более крупного клиента, для каждого модуля создана отдельная БД.
 
+### Использование библиотеки
+
+Программист в коде объявляет миграции, например
+
+    val personTableCreated = migration("JIRA-1234", "personTableCreated").
+      comment("create person table").
+      sql("""CREATE TABLE person (id SERIAL, name TEXT);
+            |CREATE INDEX person_name_idx ON person(name);
+            |""".stripMargin)
+    val personTableAlterAddAge = migration("JIRA-1234", "personTableAlterAddAge").
+      comment("add column age to person table").
+      dependsOn(personTableCreated).
+      sql("""ALTER TABLE person 
+            |ADD COLUMN age INTEGER;
+            |""".stripMargin)
+
+и собирает все миграции в одну коллекцию:
+
+    val all = Seq(personTableAlterAddAge, personTableCreated)
+
+После этого достаточно вызвать процесс миграций, чтобы привести БД в текущее состояние:
+
+    val migrationManager = createMigrationManager(all)
+    Await.result(Database.fromDatasource(...).run(migrationManager.upgradeDbio), 5.minutes)
+
+### Что есть, чего нет, что планируется
 
 
-Лицензия
---------
+### Лицензия
 
 Лицензия MIT.
 
