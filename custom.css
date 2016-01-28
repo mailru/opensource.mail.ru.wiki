@@ -151,7 +151,7 @@ only screen and (                min-resolution: 2dppx) {
 /* Banner */
 
 #mailru-banner {
-    background: #1d617d url("images/banner.jpg") no-repeat center;
+    background: #1d617d url("images/banner.png") no-repeat center;
     color: #FFFFFF;
     display: none;
     font-size: 15px;
