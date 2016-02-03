@@ -24,6 +24,11 @@ body, input {
     font-family: 'Roboto', Arial, sans-serif !important;
 }
 
+.portal-menu_width {
+    max-width: 920px;
+    padding: 0 20px;
+}
+
 .mailru-container {
     margin: 0 auto;
     max-width: 920px;
@@ -151,12 +156,11 @@ only screen and (                min-resolution: 2dppx) {
 /* Banner */
 
 #mailru-banner {
-    background: #1d617d url("images/banner.png") no-repeat center;
+    background: #000000 url("images/banner.png") no-repeat center;
     color: #FFFFFF;
     display: none;
     font-size: 15px;
-    height: 400px;
-    text-align: center;
+    height: 350px;
 }
 
 .mailru-page-home #mailru-banner {
@@ -164,7 +168,8 @@ only screen and (                min-resolution: 2dppx) {
 }
 
 #mailru-banner h1 {
-    font-size: 60px;
+    font-size: 44px;
+    line-height: 52px;
     font-weight: normal;
     padding-top: 105px;
 }
@@ -177,15 +182,6 @@ only screen and (                min-resolution: 2dppx) {
 
 #mailru-banner h1 a.anchor {
     display: none;
-}
-
-#mailru-banner a {
-    color: #FFFFFF;
-    border: 2px solid #FFFFFF;
-    display: inline-block;
-    padding: 10px 80px;
-    margin-top: 40px;
-    text-transform: uppercase;
 }
 
 /* Content */
