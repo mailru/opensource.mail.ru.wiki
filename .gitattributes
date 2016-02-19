@@ -1,3 +1,6 @@
 *.css binary
 *.ico binary
 *.mustache binary
+*.eot binary
+*.ttf binary
+*.woff binary
