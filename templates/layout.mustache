@@ -61,40 +61,43 @@
   <link rel="shortcut icon" type="image/x-icon" href="{{base_url}}/favicon.ico">
 </head>
 <body>
-
 <!-- Rating@Mail.ru counter -->
 <script type="text/javascript">
-var _tmr = window._tmr || (window._tmr = []);
-_tmr.push({id: "2711058", type: "pageView", start: (new Date()).getTime()});
-(function (d, w, id) {
-  if (d.getElementById(id)) return;
-  var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
-  ts.src = (d.location.protocol == "https:" ? "https:" : "http:") + "//top-fwz1.mail.ru/js/code.js";
-  var f = function () {var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);};
-  if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); }
-})(document, window, "topmailru-code");
+    var _tmr = window._tmr || (window._tmr = []);
+    _tmr.push({id: "2711058", type: "pageView", start: (new Date()).getTime()});
+    (function (d, w, id) {
+        if (d.getElementById(id)) return;
+        var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+        ts.src = (d.location.protocol == "https:" ? "https:" : "http:") + "//top-fwz1.mail.ru/js/code.js";
+        var f = function () {var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);};
+        if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); }
+    })(document, window, "topmailru-code");
 </script><noscript><div style="position:absolute;left:-10000px;">
-<img src="//top-fwz1.mail.ru/counter?id=2711058;js=na" style="border:0;" height="1" width="1" alt="Рейтинг@Mail.ru" />
+    <img src="//top-fwz1.mail.ru/counter?id=2711058;js=na" style="border:0;" height="1" width="1" alt="Рейтинг@Mail.ru" />
 </div></noscript>
 <!-- //Rating@Mail.ru counter -->
 
 <!-- Publish project button -->
 <a href="https://confluence.mail.ru/pages/viewpage.action?pageId=91198645" id="mailru-publish-project" target="_blank">Как опубликовать свой проект?</a>
 <script type="text/javascript">
-(function (d) {
-    function getCookie(name) {
-        var matches = d.cookie.match(new RegExp("(?:^|; )" + name.replace(/([\.$?*|{}\(\)\[\]\\\/\+^])/g, '\\$1') + "=([^;]*)"));
-        return matches ? decodeURIComponent(matches[1]) : undefined;
-    }
+    (function (d) {
+        function getCookie(name) {
+            var matches = d.cookie.match(new RegExp("(?:^|; )" + name.replace(/([\.$?*|{}\(\)\[\]\\\/\+^])/g, '\\$1') + "=([^;]*)"));
+            return matches ? decodeURIComponent(matches[1]) : undefined;
+        }
 
-    var mpopCookie = getCookie('Mpop');
-    if (mpopCookie != null && mpopCookie.indexOf('@corp.mail.ru') > -1)
-        d.getElementById('mailru-publish-project').style.display = 'inline-block';
-})(document);
+        var mpopCookie = getCookie('Mpop');
+        if (mpopCookie != null && mpopCookie.indexOf('@corp.mail.ru') > -1)
+            d.getElementById('mailru-publish-project').style.display = 'inline-block';
+    })(document);
 </script>
 <!-- //Publish project button -->
+<div id="mailru-wrapper">
+    {{>header}}
 
-{{{yield}}}
+    {{{yield}}}
 
+    {{>footer}}
+</div>
 </body>
 </html>

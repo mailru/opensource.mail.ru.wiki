@@ -1,4 +1,23 @@
 /* Core */
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 100;
+    src: url("fonts/roboto_100.eot");
+    src: url("fonts/roboto_100.eot?#iefix") format('embedded-opentype'),
+    url("fonts/roboto_100.woff") format('woff'),
+    url("fonts/roboto_100.ttf") format('truetype');
+}
+
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 300;
+    src: url("fonts/roboto_300.eot");
+    src: url("fonts/roboto_300.eot?#iefix") format('embedded-opentype'),
+    url("fonts/roboto_300.woff") format('woff'),
+    url("fonts/roboto_300.ttf") format('truetype');
+}
 
 @font-face {
     font-family: 'Roboto';
@@ -6,8 +25,8 @@
     font-weight: 400;
     src: url("fonts/roboto_400.eot");
     src: url("fonts/roboto_400.eot?#iefix") format('embedded-opentype'),
-         url("fonts/roboto_400.woff") format('woff'),
-         url("fonts/roboto_400.ttf") format('truetype');
+    url("fonts/roboto_400.woff") format('woff'),
+    url("fonts/roboto_400.ttf") format('truetype');
 }
 
 @font-face {
@@ -16,12 +35,28 @@
     font-weight: 700;
     src: url("fonts/roboto_700.eot");
     src: url("fonts/roboto_700.eot?#iefix") format('embedded-opentype'),
-         url("fonts/roboto_700.woff") format('woff'),
-         url("fonts/roboto_700.ttf") format('truetype');
+    url("fonts/roboto_700.woff") format('woff'),
+    url("fonts/roboto_700.ttf") format('truetype');
 }
 
 body, input {
     font-family: 'Roboto', Arial, sans-serif !important;
+}
+
+html, body {
+    height: 100%;
+}
+
+#mailru-wrapper {
+    min-height: 100%;
+    position: relative;
+}
+
+#mailru-footer {
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
 }
 
 .portal-menu_width {
@@ -44,122 +79,12 @@ a:visited {
     min-height: 0;
 }
 
-@media
-only screen and (-webkit-min-device-pixel-ratio: 2),
-only screen and (   min--moz-device-pixel-ratio: 2),
-only screen and (     -o-min-device-pixel-ratio: 2/1),
-only screen and (        min-device-pixel-ratio: 2),
-only screen and (                min-resolution: 192dpi),
-only screen and (                min-resolution: 2dppx) {
-    #mailru-logo {
-        background-image: url("images/logo@2x.png") !important;
-    }
-
-    #mailru-projects-link {
-        background-image: url("images/projects-link-arrow@2x.png") !important;
-    }
-
-    #mailru-head #search-submit {
-        background-image: url("images/search@2x.png") !important;
-    }
-
-    #mailru-footer {
-        background-image: url("images/footer-logo@2x.png") !important;
-    }
-}
-
-@media print {
-    #mailru-head,
-    #mailru-footer {
-        display: none;
-    }
-}
-
-/* Header */
-
-#mailru-head {
-    background-color: #2E95C0;
-    border-bottom: 1px solid #FFFFFF;
-    height: 48px;
-    overflow: hidden;
-}
-
-#mailru-logo {
-    background: url("images/logo.png") no-repeat 0 18px;
-    background-size: 190px 12px;
-    float: left;
-    height: 48px;
-    margin-right: 20px;
-    width: 190px;
-}
-
-#mailru-projects-link {
-    background: #247799 url("images/projects-link-arrow.png") no-repeat 15px 20px;
-    background-size: 7px 10px;
-    color: #FFFFFF;
-    float: left;
-    font-size: 14px;
-    line-height: 45px;
-    padding: 3px 15px 0 32px;
-    text-transform: uppercase;
-    white-space: nowrap;
-}
-
-.mailru-page-home #mailru-projects-link {
-    display: none;
-}
-
-#mailru-head #searchbar {
-    float: right;
-    vertical-align: top;
-    width: 353px;
-}
-
-#mailru-head #search-query {
-    background-color: #6CB5D2;
-    border: 1px solid #FFFFFF;
-    border-top: none;
-    border-bottom: none;
-    color: #FFFFFF;
-    float: left;
-    font-size: 14px;
-    height: 46px;
-    line-height: 46px;
-    outline: none;
-    padding: 2px 20px 0;
-    width: 250px;
-}
-
-#mailru-head #search-query::-ms-clear {
-    display: none;
-}
-
-#mailru-head #search-submit {
-    background: url("images/search.png") no-repeat center;
-    background-size: 21px 23px;
-    border: none;
-    border-radius: 0;
-    border-right: 1px solid #FFFFFF;
-    filter: none;
-    float: left;
-    height: 48px;
-    padding: 0;
-    width: 60px;
-}
-
-#mailru-projects-link:hover,
-#mailru-head #search-submit:hover {
-    background-color: #1f6885;
-    text-decoration: none;
-}
-
-/* Banner */
+/* Home page */
 
 #mailru-banner {
     background: #000000 url("images/banner.png") no-repeat center;
     color: #FFFFFF;
     display: none;
-    font-size: 15px;
     height: 350px;
 }
 
@@ -170,8 +95,8 @@ only screen and (                min-resolution: 2dppx) {
 #mailru-banner h1 {
     font-size: 44px;
     line-height: 52px;
-    font-weight: normal;
-    padding-top: 105px;
+    font-weight: 100;
+    padding-top: 51px;
 }
 
 @media all and (max-width: 640px) {
@@ -182,6 +107,68 @@ only screen and (                min-resolution: 2dppx) {
 
 #mailru-banner h1 a.anchor {
     display: none;
+}
+
+.mailru-banner-title-first {
+    padding-top: 21px;
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 24px;
+}
+
+.mailru-banner-title-second {
+    padding-top: 33px;
+    font-size: 15px;
+    font-weight: 300;
+    color: #999;
+    line-height: 20px;
+}
+
+#mailru-content h2.mailru-home-header {
+    margin: 8px 0;
+    text-align: center;
+    font-size: 32px;
+    line-height: 40px;
+}
+
+.mailru-page-home #mailru-content .markdown-body {
+    color: #333333;
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 24px;
+}
+
+.mailru-projects-container {
+    display: table;
+}
+
+.mailru-projects-column-1 {
+    display: table-cell;
+    width: 50%;
+    padding-right: 20px;
+}
+
+.mailru-projects-column-2 {
+    display: table-cell;
+    width: 50%;
+}
+
+.mailru-page-home #mailru-content h1 {
+    display: none;
+}
+
+.mailru-projects-container h3 {
+    font-size: 17px;
+    line-height: 24px;
+    margin-bottom: 4px;
+}
+
+#mailru-content .markdown-body .mailru-projects-container p {
+    margin-bottom: 20px;
+}
+
+.mailru-home-links {
+    margin-top: 26px;
 }
 
 /* Content */
@@ -199,20 +186,57 @@ only screen and (                min-resolution: 2dppx) {
 
 #mailru-content h1 {
     border-bottom: none;
-    margin-bottom: 20px;
-    text-align: center;
-    text-transform: uppercase;
+    margin-bottom: 26px;
+    color: #333333;
+    font-size: 32px;
+    font-weight: 300;
+    line-height: 40px;
 }
 
-.mailru-page-home #mailru-content h1 {
-    display: none;
+#mailru-content h2 {
+    border-bottom: none;
+    font-size: 24px;
+    font-weight: 300;
+    line-height: 32px;
+    color: #333333;
+    margin-bottom: 12px;
+    margin-top: 38px;
+}
+
+#mailru-content .markdown-body {
+    color: #333333;
+    font-weight: 300;
+    font-size: 17px;
+    line-height: 24px;
+}
+
+#mailru-content .markdown-body p {
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+#mailru-content .markdown-body p + ul {
+    margin-top: -24px;
+}
+
+#mailru-content .markdown-body ul + h2 {
+    margin-top: 23px;
+}
+
+#mailru-content .markdown-body li > ul {
+    margin-bottom: 0;
+    margin-top: 9px;
+}
+
+#mailru-content .markdown-body li {
+    padding: 0 0 9px 0;
 }
 
 #mailru-content a,
 #mailru-content a:link,
 #mailru-content a:hover,
 #mailru-content a:visited {
-    color: #2D95BF;
+    color: #0077CC;
 }
 
 #mailru-content img {
@@ -227,33 +251,6 @@ only screen and (                min-resolution: 2dppx) {
 
 #mailru-content #results h1 strong {
     text-transform: none;
-}
-
-/* Footer */
-
-html, body {
-    height: 100%;
-}
-
-#mailru-wrapper {
-    min-height: 100%;
-    position: relative;
-}
-
-#mailru-content {
-    padding-bottom: 112px;
-}
-
-#mailru-footer {
-    background: #2E95C0 url("images/footer-logo.png") no-repeat center 20px;
-    background-size: 100px 21px;
-    color: #FFFFFF;
-    padding: 61px 0 15px;
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    text-align: center;
 }
 
 /* Other */
