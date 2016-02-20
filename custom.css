@@ -99,16 +99,6 @@ a:visited {
     padding-top: 51px;
 }
 
-@media all and (max-width: 640px) {
-    #mailru-banner h1 {
-        font-size: 30px;
-    }
-}
-
-#mailru-banner h1 a.anchor {
-    display: none;
-}
-
 .mailru-banner-title-first {
     padding-top: 21px;
     font-size: 17px;
@@ -124,19 +114,12 @@ a:visited {
     line-height: 20px;
 }
 
-#mailru-content h2.mailru-home-header {
-    margin: 8px 0;
-    text-align: center;
-    font-size: 32px;
-    line-height: 40px;
-}
-
-.mailru-page-home #mailru-content .markdown-body {
-    color: #333333;
-    font-size: 17px;
-    font-weight: 300;
-    line-height: 24px;
-}
+.mailru-page-home #mailru-content h2 {
+     margin: 8px 0;
+     text-align: center;
+     font-size: 32px;
+     line-height: 40px;
+ }
 
 .mailru-projects-container {
     display: table;
