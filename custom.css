@@ -50,7 +50,7 @@ html, body {
 #mailru-wrapper {
     min-height: 100%;
     position: relative;
-    min-width: 480px;
+    min-width: 815px;
 }
 
 #mailru-footer {
@@ -61,7 +61,7 @@ html, body {
 }
 
 .portal-menu {
-    min-width: 480px;
+    min-width: 815px;
 }
 
 .portal-menu_width {
@@ -134,32 +134,32 @@ a:visited {
 .mailru-projects-column-1 {
     width: 50%;
     float: left;
+    padding-right: 20px;
 }
 
 .mailru-projects-column-2 {
-    width: 50%;
     overflow: hidden;
 }
 
 @media all and (max-width: 640px) {
-    #mailru-banner h1 {
-        font-size: 32px;
-        line-height: 40px;
-    }
-    .mailru-banner-title-first {
-        font-size: 17px;
-        line-height: 24px;
-    }
-    .mailru-banner-title-second {
-        font-size: 15px;
-        line-height: 20px;
-    }
+    /*#mailru-banner h1 {*/
+        /*font-size: 32px;*/
+        /*line-height: 40px;*/
+    /*}*/
+    /*.mailru-banner-title-first {*/
+        /*font-size: 17px;*/
+        /*line-height: 24px;*/
+    /*}*/
+    /*.mailru-banner-title-second {*/
+        /*font-size: 15px;*/
+        /*line-height: 20px;*/
+    /*}*/
     .mailru-projects-column-1 {
-        width: 100%;
+        /*width: 100%;*/
     }
 
     .mailru-projects-column-2 {
-        width: 100%;
+        /*width: 100%;*/
     }
 }
 
