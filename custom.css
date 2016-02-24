@@ -50,7 +50,7 @@ html, body {
 #mailru-wrapper {
     min-height: 100%;
     position: relative;
-    min-width: 815px;
+    min-width: 830px;
 }
 
 #mailru-footer {
@@ -61,7 +61,7 @@ html, body {
 }
 
 .portal-menu {
-    min-width: 815px;
+    min-width: 830px;
 }
 
 .portal-menu_width {
