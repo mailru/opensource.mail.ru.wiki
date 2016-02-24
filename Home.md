@@ -1,5 +1,5 @@
 <!-- --- class_name: mailru-page-home -->
-# OpenSource.Mail.Ru
+# OpenSource Mail.Ru
 
 <h2 class="mailru-home-header">Список проектов</h2>
 <div class="mailru-projects-container">
