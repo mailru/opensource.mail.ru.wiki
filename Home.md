@@ -61,8 +61,6 @@
 
 # Ссылки
 
-<ul>
-  <li><a href="https://corp.mail.ru">Информация о компании Mail.Ru</a></li>
-  <li><a href="https://it.mail.ru/">Портал IT.Mail.Ru</a></li>
-  <li><a href="https://github.com/mailru">Профиль компании на GitHub</a></li>
-</ul>
+* [[Информация о компании Mail.Ru|https://corp.mail.ru]]
+* [[Портал IT.Mail.Ru|https://it.mail.ru/]]
+* [[Профиль компании на GitHub|https://github.com/mailru]]
