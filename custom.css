@@ -145,8 +145,8 @@ a:visited {
 }
 
 .mailru-projects-container div {
-    float: left;
-    width: 45%;
+    display: inline-block;
+    width: 44%;
     margin-right: 5%;
 }
 
