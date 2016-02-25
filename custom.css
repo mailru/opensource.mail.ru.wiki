@@ -167,12 +167,13 @@ a:visited {
     line-height: 24px;
 }
 
-#mailru-content .markdown-body p {
-    margin-bottom: 30px;
-}
-
-#mailru-content .markdown-body strong {
+#mailru-content h1,
+#mailru-content h2,
+#mailru-content h3,
+#mailru-content h4,
+#mailru-content strong {
     font-weight: 400;
+    border-bottom: none;
 }
 
 #mailru-content a,
@@ -186,36 +187,32 @@ a:visited {
     border-radius: 5px;
 }
 
-#mailru-content h1,
-#mailru-content h2,
-#mailru-content h3,
-#mailru-content h4 {
-    font-weight: 400;
-    border-bottom: none;
+#mailru-content p {
+    margin-bottom: 30px;
 }
 
 #mailru-content h1 {
-    margin-bottom: 26px;
     font-size: 32px;
     line-height: 40px;
+    margin-bottom: 26px;
 }
 
 #mailru-content h2 {
     font-size: 24px;
     line-height: 32px;
-    margin: 38px 0 12px 0;
-
+    margin-bottom: 12px;
 }
 
 #mailru-content h3 {
     font-size: 20px;
     line-height: 28px;
-    margin: 28px 0 12px 0;
+    margin-bottom: 12px;
 }
 
 #mailru-content h4 {
     font-size: 17px;
     line-height: 24px;
+    margin-bottom: 12px;
 }
 
 #mailru-content .markdown-body p + ul {
