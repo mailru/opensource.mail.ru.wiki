@@ -141,9 +141,12 @@ a:visited {
     width: 44%;
 }
 
+.mailru-projects-container h3 {
+    font-weight: bold !important;
+}
+
 .mailru-projects-container h3,
 .mailru-projects-container h4 {
-    font-weight: bold !important;
     margin: 0 !important;
 }
 
