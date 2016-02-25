@@ -113,7 +113,7 @@ a:visited {
 }
 
 .mailru-banner-title-second {
-    padding-top: 33px;
+    padding-top: 25px;
     font-size: 15px;
     font-weight: 300;
     color: #999;
@@ -124,6 +124,7 @@ a:visited {
     margin: 8px 0;
     text-align: center;
     font-size: 32px;
+    font-weight: 300;
     line-height: 40px;
 }
 
@@ -145,10 +146,16 @@ a:visited {
     display: none;
 }
 
-.mailru-projects-container h3 {
+#mailru-content .mailru-projects-container h3 {
     font-size: 17px;
     line-height: 24px;
     margin-bottom: 4px;
+    font-weight: bold;
+}
+
+.mailru-projects-container h4 {
+    margin-bottom: 4px;
+    font-size: 1em;
 }
 
 #mailru-content .markdown-body .mailru-projects-container p {
@@ -186,18 +193,28 @@ a:visited {
     margin-bottom: 26px;
     color: #333333;
     font-size: 32px;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 40px;
 }
 
 #mailru-content h2 {
     border-bottom: none;
     font-size: 24px;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 32px;
     color: #333333;
     margin-bottom: 12px;
     margin-top: 38px;
+}
+
+#mailru-content h3 {
+    border-bottom: none;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #333333;
+    margin-bottom: 12px;
+    margin-top: 28px;
 }
 
 #mailru-content .markdown-body p {
