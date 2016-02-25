@@ -187,7 +187,8 @@ a:visited {
     border-radius: 5px;
 }
 
-#mailru-content p {
+#mailru-content p,
+#mailru-content ul {
     margin-bottom: 30px;
 }
 
@@ -217,10 +218,6 @@ a:visited {
 
 #mailru-content .markdown-body p + ul {
     margin-top: -20px;
-}
-
-#mailru-content .markdown-body ul + h2 {
-    margin-top: 23px;
 }
 
 #mailru-content .markdown-body p + pre {
