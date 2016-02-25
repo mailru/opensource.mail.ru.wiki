@@ -221,11 +221,11 @@ a:visited {
 #mailru-content .markdown-body p + ul,
 #mailru-content .markdown-body p + ol,
 #mailru-content .markdown-body p + pre {
-    margin-top: -15px;
+    margin-top: -20px;
 }
 
-#mailru-content .markdown-body li {
-    margin: 15px 0;
+#mailru-content li {
+    margin-top: 10px;
 }
 
 /* Other */
