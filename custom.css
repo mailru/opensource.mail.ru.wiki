@@ -143,18 +143,11 @@ a:visited {
 .mailru-projects-container h3,
 .mailru-projects-container h4 {
     font-weight: bold !important;
-}
-
-.mailru-projects-container h3 {
-    margin: 15px 0 4px 0;             //todo
-}
-
-.mailru-projects-container h4 {
-    margin-bottom: 4px;
+    margin: 0;
 }
 
 .mailru-projects-container p {
-    margin: 0 0 20px 0;
+    margin: 10px 0 0;
 }
 
 /* Wiki Content */
