@@ -126,16 +126,17 @@ a:visited {
 
 .mailru-page-home #mailru-content h1 {
     font-weight: 300;
-    margin: 0 0 30px;
+    margin: 20px;
+    text-align: center;
 }
 
 .mailru-page-home a.anchor {
     display: none;
 }
 
-#mailru-content .mailru-projects-container div {
+.mailru-projects-container div {
     display: inline-block;
-    margin: 30px 4% 0 0;
+    margin: 10px 4% 20px 0;
     vertical-align: top;
     width: 45%;
 }
