@@ -148,6 +148,7 @@ a:visited {
     display: inline-block;
     width: 44%;
     margin-right: 5%;
+    vertical-align: top;
 }
 
 #mailru-content .mailru-projects-container h3 {
