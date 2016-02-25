@@ -87,7 +87,7 @@ a:visited {
     min-height: 0;
 }
 
-/* Home page */
+/* Home Page */
 
 #mailru-banner {
     background: #060d1e url("images/banner.png") no-repeat center;
@@ -123,20 +123,14 @@ a:visited {
     line-height: 20px;
 }
 
-/* Home headers */
+/* Home Headers */
 
 .mailru-page-home #mailru-content h1 {
-    display: none;
-}
-
-.mailru-page-home #mailru-content h1.mailru-home-header {
-    margin: 0;
     text-align: center;
-    display: block;
     font-weight: 300;
 }
 
-.mailru-home-header a.anchor {
+.mailru-page-home a.anchor {
     display: none;
 }
 
@@ -152,7 +146,8 @@ a:visited {
 
 .mailru-projects-container div {
     float: left;
-    width: 50%;
+    width: 45%;
+    margin-right: 5%;
 }
 
 #mailru-content .mailru-projects-container h3 {
@@ -168,7 +163,7 @@ a:visited {
 }
 
 #mailru-content .markdown-body .mailru-projects-container p {
-    margin-bottom: 20px;
+    margin: 0 0 20px 0;
     min-height: 48px;
 }
 
@@ -183,8 +178,15 @@ a:visited {
 }
 
 #mailru-content .markdown-body p {
-    margin-top: 0;
-    margin-bottom: 30px;
+    margin: 30px 0;
+}
+
+#mailru-content .markdown-body strong {
+    font-weight: 400;
+}
+
+#mailru-content a.anchor {
+    margin-left: -26px;
 }
 
 #mailru-content a,
@@ -198,7 +200,7 @@ a:visited {
     border-radius: 5px;
 }
 
-/* Content headers */
+/* Content Headers */
 
 #mailru-content h1,
 #mailru-content h2,
@@ -216,18 +218,17 @@ a:visited {
 #mailru-content h2 {
     font-size: 24px;
     line-height: 32px;
-    margin-bottom: 12px;
-    margin-top: 38px;
+    margin: 38px 0 12px 0;
+
 }
 
 #mailru-content h3 {
     font-size: 20px;
     line-height: 28px;
-    margin-bottom: 12px;
-    margin-top: 28px;
+    margin: 28px 0 12px 0;
 }
 
-/* Content lists */
+/* Content Lists */
 
 #mailru-content .markdown-body p + ul {
     margin-top: -24px;
@@ -237,19 +238,24 @@ a:visited {
     margin-top: 23px;
 }
 
+#mailru-content .markdown-body p + pre {
+    margin-top: -14px;
+}
+
 #mailru-content .markdown-body li > ul {
     margin-bottom: 0;
     margin-top: 9px;
 }
 
 #mailru-content .markdown-body li {
-    padding: 0 0 9px 0;
+    margin: 0 0 9px 0;
 }
 
 /* Other */
 
 #mailru-publish-project {
     background-color: #f5f5f5;
+    color: #333333;
     border: 1px solid #ccc;
     border-radius: 4px;
     display: none;
