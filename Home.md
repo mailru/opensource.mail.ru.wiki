@@ -3,11 +3,10 @@
 # Список проектов
 
 <div class="mailru-projects-container">
-    <div>
+<div>
         <h3><a class="internal present" href="/MAPS.ME">MAPS.ME</a></h3>
-        <p>Мультиплатформенное приложение для быстрых офлайновых карт из данных OpenStreetMap.</p>
-    </div><!--
-    --><div>
+        <p>Мультиплатформенное приложение для быстрых офлайновых карт из данных OpenStreetMap .</p>
+</div><div>
         <h3><a class="internal present" href="/Tarantool">Tarantool</a></h3>
         <p>Решение, совмещающее неблокирующий сервер приложений на Lua с NoSQL базой данных.</p>
     </div><!--
