@@ -1,4 +1,5 @@
 /* Core */
+
 @font-face {
     font-family: 'Roboto';
     font-style: normal;
@@ -51,15 +52,15 @@ html, body {
 
 #mailru-wrapper {
     min-height: 100%;
-    position: relative;
     min-width: 830px;
+    position: relative;
 }
 
 #mailru-footer {
-    width: 100%;
     position: absolute;
     bottom: 0;
     left: 0;
+    right: 0;
 }
 
 .portal-menu {
@@ -151,19 +152,19 @@ a:visited {
     vertical-align: top;
 }
 
-#mailru-content .mailru-projects-container h3 {
+.mailru-projects-container h3 {
     font-size: 20px;
     line-height: 28px;
     margin: 15px 0 4px 0;
     font-weight: bold;
 }
 
-#mailru-content .mailru-projects-container h4 {
+.mailru-projects-container h4 {
     margin-bottom: 4px;
     font-size: 1em;
 }
 
-#mailru-content .markdown-body .mailru-projects-container p {
+.mailru-projects-container p {
     margin: 0 0 20px 0;
     min-height: 48px;
 }
