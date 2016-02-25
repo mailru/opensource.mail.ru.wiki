@@ -59,7 +59,7 @@
     </div>
 </div>
 
-<h1 class="mailru-home-links">Ссылки</h1>
+# Ссылки
 
 <ul>
   <li><a href="https://corp.mail.ru">Информация о компании Mail.Ru</a></li>
