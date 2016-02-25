@@ -2,10 +2,16 @@
 
 # Список проектов
 
-<span class="a">
-### [[MAPS.ME]]
-Мультиплатформенное приложение для быстрых офлайновых карт из данных OpenStreetMap.
-</span>
+<section id="loremipsum">
+  <div class="page-header">
+
+  # Heading 1 #
+
+  </div>
+
+  Lorem ipsum, blah blah blah, yada yada yada.
+
+</section>
 
 <span>
 ### [[Tarantool]]
