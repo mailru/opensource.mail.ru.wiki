@@ -1,5 +1,7 @@
 <!-- --- class_name: mailru-page-home -->
-<h1>Список проектов</h1>
+
+# Список проектов
+
 <div class="mailru-projects-container">
     <div>
         <h3><a class="internal present" href="/MAPS.ME">MAPS.ME</a></h3>
@@ -59,10 +61,8 @@
     </div>
 </div>
 
-<h1 class="mailru-home-links">Ссылки</h1>
+# Ссылки
 
-<ul>
-  <li><a href="https://corp.mail.ru">Информация о компании Mail.Ru</a></li>
-  <li><a href="https://it.mail.ru/">Портал IT.Mail.Ru</a></li>
-  <li><a href="https://github.com/mailru">Профиль компании на GitHub</a></li>
-</ul>
+* [[Информация о компании Mail.Ru|https://corp.mail.ru]]
+* [[Портал IT.Mail.Ru|https://it.mail.ru/]]
+* [[Профиль компании на GitHub|https://github.com/mailru]]
