@@ -141,9 +141,7 @@ a:visited {
 }
 
 .mailru-projects-container h3 {
-    font-size: 20px;
-    font-weight: bold;
-    line-height: 28px;
+    font-weight: bold !important;
     margin: 15px 0 4px 0;
 }
 
@@ -194,7 +192,8 @@ a:visited {
 
 #mailru-content h1,
 #mailru-content h2,
-#mailru-content h3 {
+#mailru-content h3,
+#mailru-content h4 {
     font-weight: 400;
     border-bottom: none;
 }
@@ -216,6 +215,11 @@ a:visited {
     font-size: 20px;
     line-height: 28px;
     margin: 28px 0 12px 0;
+}
+
+#mailru-content h4 {
+    font-size: 17px;
+    line-height: 24px;
 }
 
 /* Content Lists */
