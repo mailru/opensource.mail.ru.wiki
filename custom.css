@@ -227,6 +227,12 @@ a:visited {
     margin-top: 10px;
 }
 
+/* Search */
+
+.mailru-search-count {
+    color: #999;
+}
+
 /* Other */
 
 #mailru-publish-project {
