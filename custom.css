@@ -187,13 +187,6 @@ a:visited {
     border-radius: 5px;
 }
 
-#mailru-content p,
-#mailru-content ul,
-#mailru-content ol,
-#mailru-content pre {
-    margin-bottom: 30px;
-}
-
 #mailru-content h1 {
     font-size: 32px;
     line-height: 40px;
@@ -218,21 +211,21 @@ a:visited {
     margin-bottom: 12px;
 }
 
-#mailru-content .markdown-body p + ul {
-    margin-top: -20px;
+#mailru-content p,
+#mailru-content ul,
+#mailru-content ol,
+#mailru-content pre {
+    margin-bottom: 30px;
 }
 
+#mailru-content .markdown-body p + ul,
+#mailru-content .markdown-body p + ol,
 #mailru-content .markdown-body p + pre {
-    margin-top: -14px;
-}
-
-#mailru-content .markdown-body li > ul {
-    margin-bottom: 0;
-    margin-top: 9px;
+    margin-top: -15px;
 }
 
 #mailru-content .markdown-body li {
-    margin: 0 0 9px 0;
+    margin: 10px 0;
 }
 
 /* Other */
