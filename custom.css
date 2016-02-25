@@ -162,10 +162,6 @@ a:visited {
     line-height: 24px;
 }
 
-#mailru-content h1,
-#mailru-content h2,
-#mailru-content h3,
-#mailru-content h4,
 #mailru-content strong {
     font-weight: 400;
 }
@@ -179,6 +175,11 @@ a:visited {
 
 #mailru-content img {
     border-radius: 5px;
+}
+
+#mailru-content h1,
+#mailru-content h2 {
+    border-bottom: none;
 }
 
 #mailru-content h1 {
