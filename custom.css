@@ -188,7 +188,9 @@ a:visited {
 }
 
 #mailru-content p,
-#mailru-content ul {
+#mailru-content ul,
+#mailru-content ol,
+#mailru-content pre {
     margin-bottom: 30px;
 }
 
