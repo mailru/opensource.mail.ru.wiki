@@ -43,6 +43,10 @@
         <h4><a class="internal present" href="/Mail.Ru-Calendar">Mail.Ru Calendar</a></h4>
         <p>Плагин для JIRA, отображающий запросы в виде календаря.</p>
     </div>
+    <div>
+        <h4><a class="internal present" href="/redisclient">redisclient</a></h4>
+        <p>Простая клиентская библиотека для Redis.</p>
+    </div>
     <div>    
         <h4><a class="internal present" href="/Slick-migration">Slick-migration</a></h4>
         <p>Библиотека, предназначенная для декларативного описания миграций схемы БД.</p>
