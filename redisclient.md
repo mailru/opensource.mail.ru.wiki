@@ -1,4 +1,4 @@
-**redisclient** — это простая клиентская библиотека для [Redis](http://redis.io/), выполненная в виде [header-only](https://en.wikipedia.org/wiki/Header-only) библиотеки на C++.
+**redisclient** — это простой клиент для [Redis](http://redis.io/), выполненный в виде [header-only](https://en.wikipedia.org/wiki/Header-only) библиотеки на C++.
 
 У Redis есть отличный официальный клиент [hiredis](https://github.com/redis/hiredis) и множество C++ оберток над ним. Но если приложение является асинхронным и асинхронность реализована с помощью [boost::asio](http://www.boost.org/doc/libs/1_60_0/doc/html/boost_asio.html), становится невозможным одновременное использование hiredis. Так появилась библиотека под названием [redisclient](https://github.com/nekipelov/redisclient).
 
