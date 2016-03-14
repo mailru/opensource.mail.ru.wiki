@@ -24,4 +24,4 @@
 
 ## Ссылки
 
-- [Исходный код redisclient](https://github.com/nekipelov/redisclient)
+- [Репозиторий redisclient](https://github.com/nekipelov/redisclient)
