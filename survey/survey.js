@@ -20,13 +20,14 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
 })(document, window, "topmailru-code");
 
 (function($, window) {
+    $('head').append('<link rel="stylesheet" href="https://opensource.mail.ru/survey/survey.css" type="text/css" />');
+
     window._SV = {
-        header: 'Чтобы продолжить чтение - пройдите опрос',
         questions: [
             {
                 question: 'Вы пользуетесь ICQ?',
                 answers: ['Да', 'Нет', 'Не уверен'],
-                threshold: 'Да'
+                threshold: 'Да' // Вариант ответа для перехода к следующему вопросу
             },
             {
                 question: 'Какая для вас главная функция в ICQ?',
@@ -53,6 +54,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                 answers: ['Меньше 1', '1-5', '6-20', '21-100', 'Больше 100']
             }
         ],
+        // Стоим ответ для вопроса
         buildAnswer: function(answer, index) {
             return '' +
                 '<div class="survey-multichoice-row">' +
@@ -62,6 +64,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                 '   </button>' +
                 '</div>';
         },
+        // Стоим "выбери один ответ" для вопроса
         buildAnswers: function(answers) {
             var html = '<div class="survey-multichoice">';
             for (var i = 0; i < answers.length; i++)
@@ -69,6 +72,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
             html += '</div>';
             return html;
         },
+        // Показывает вопрос лежащий в массиве _SV.questions по указанным индексом
         showQuestion: function(index) {
             var surveyBody = $('#survey-body').hide().empty();
             var html = '' +
@@ -79,6 +83,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                 _SV.buildAnswers(_SV.questions[index].answers);
             surveyBody.append(html).fadeIn(250);
 
+            // Устанавливаем высоту контейнера с опросом. Меняется в зависимости от кол-во ответов
             surveyBody.height(48 * _SV.questions[index].answers.length + 86);
 
             surveyBody.find('.survey-multichoice-row .survey-radio').click(function() {
@@ -87,6 +92,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                         type: "reachGoal",
                         goal: "survey-question-" + index + '-answer-' + $(this).data('index')
                     });
+                    // проверка ответа и есть ли еще вопросы
                     if (_SV.questions[index].threshold && _SV.questions[index].threshold != $(this).data('value') || index + 1 >= _SV.questions.length) {
                         var tom = new Date();
                         tom.setDate(tom.getDate() + 1);
@@ -97,9 +103,10 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                 }
             );
         },
+        // отображает опрос и скрывает содержимое лежащее ниже опроса
         showSurvey: function(elSelector) {
-            if (true || document.cookie.search('survey_test_done=true') == -1) {// todo
-                $(elSelector).before('' +
+            if (document.cookie.search('survey_test_done=true') == -1) {
+                $(elSelector).after('' +
                     '<p id="survey-start">Чтобы продолжить чтение - пройдите опрос!</p>' +
                     '<div id="survey">' +
                     '   <div class="survey-header">Пожалуйста, пройдите опрос! Это займет у вас всего 5 минут.</div>' +
@@ -122,33 +129,40 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                     '</div>');
 
                 _SV.showQuestion(0);
+                //кнопка "Пропустить"
                 $('.survey-skip').click(function(e) {
                     e.preventDefault();
                     _SV.hideSurvey();
                     _tmr.push({id: "2768115", type: "reachGoal", goal: "survey-hide"});
                 });
+                //кнопка "Информация"
                 $('.survey-link').click(function(e) {
                     e.preventDefault();
                     $('.survey-footer-info').slideDown(250);
                     $(this).hide();
                     _tmr.push({id: "2768115", type: "reachGoal", goal: "survey-info"});
                 });
-                _SV.copy = $('#survey').nextAll().clone(true, true);
 
+                _SV.copy = $('#survey').nextAll().clone(true, true);
                 $('#survey').nextAll().addClass('survey-blanket').contents().each(function() {
                     $(this).html('<span class="survey-blanket-text">' + $(this).text().replace(/\S/gi, '–') + '</span>');
                 });
             }
         },
+        // удаляет опрос и показывает скрытый контент
         hideSurvey: function() {
             var surveyEl = $('#survey');
             surveyEl.nextAll().remove();
             surveyEl.after(_SV.copy);
             surveyEl.fadeOut(250, function() {
                 _SV.copy = undefined;
+                $('#survey-start').remove();
                 surveyEl.remove();
             });
         }
     };
-    _SV.showSurvey('.article__item');// todo
+
+    $(document).ready(function() {
+        _SV.showSurvey('#survey-script');
+    });
 })(window.jQuery, window);
