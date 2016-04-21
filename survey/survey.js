@@ -180,4 +180,4 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
     $(document).ready(function() {
         _SV.showSurvey('#survey-script');
     });
-})(window.jQuery, window);
+})(window.jQuery || $, window);
