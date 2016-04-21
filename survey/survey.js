@@ -143,19 +143,14 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                     _tmr.push({id: "2768115", type: "reachGoal", goal: "survey-info"});
                 });
 
-                _SV.copy = $('#survey').nextAll().clone(true, true);
-                $('#survey').nextAll().addClass('survey-blanket').contents().each(function() {
-                    $(this).html('<span class="survey-blanket-text">' + $(this).text().replace(/\S/gi, '–') + '</span>');
-                });
+                $('#survey').nextAll().addClass('survey-blanket');
             }
         },
         // удаляет опрос и показывает скрытый контент
         hideSurvey: function() {
             var surveyEl = $('#survey');
-            surveyEl.nextAll().remove();
-            surveyEl.after(_SV.copy);
+            $('.survey-blanket').removeClass('survey-blanket');
             surveyEl.fadeOut(250, function() {
-                _SV.copy = undefined;
                 $('#survey-start').remove();
                 surveyEl.remove();
             });
