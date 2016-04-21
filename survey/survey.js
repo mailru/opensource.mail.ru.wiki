@@ -143,7 +143,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                     _tmr.push({id: "2768115", type: "reachGoal", goal: "survey-info"});
                 });
 
-                $('#survey').nextAll().addClass('survey-blanket');
+                $('#survey').closest('.article-embed.article-embed_various').nextAll().addClass('survey-blanket');
             }
         },
         // удаляет опрос и показывает скрытый контент
