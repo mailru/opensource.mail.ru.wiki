@@ -39,7 +39,13 @@
 .survey-blanket.article-embed, .survey-blanket .article-embed,
 .survey-blanket.article-photo, .survey-blanket .article-photo,
 .survey-blanket.article-incut, .survey-blanket .article-incut {
-    display: none;
+    display: none !important;
+}
+
+.survey-blanket a {
+    pointer-events: none !important;
+    color: #ddd !important;
+    text-decoration: none !important;
 }
 
 #survey {
