@@ -113,10 +113,12 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
         },
         checkSurveyVisible: function() {
             var surveyEl = $('#survey');
-            if (surveyEl.length && _SV.isVisibleInViewport(surveyEl[0])) {
+            if (surveyEl.length && !_SV.isViewCount && _SV.isVisibleInViewport(surveyEl[0])) {
                 _tmr.push({id: "2768115", type: "reachGoal", goal: "survey-" + _SV.surveyId + "-view"});
-                $(window).off('scroll', _SV.checkSurveyVisible);
+                _SV.isViewCount = true;
             }
+            if (!surveyEl.length || _SV.isViewCount)
+                $(window).off('scroll', _SV.checkSurveyVisible);
         },
         // отображает опрос и скрывает содержимое лежащее ниже опроса
         showSurvey: function(elSelector) {
