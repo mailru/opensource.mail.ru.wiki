@@ -183,13 +183,13 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
             $('.survey-blanket').removeClass('survey-blanket');
             surveyEl.fadeOut(250, function() {
                 $('#survey-start').text('Спасибо за прохождение опроса!').fadeOut(3000, function() {
-                    $('#survey-start').remove();
+                    $('#survey-start').closest('.article-embed.article-embed_various').remove();
                 });
                 surveyEl.remove();
             });
             //surveyEl.fadeOut(250, function() {
             //    $('#survey-start').remove();
-            //    surveyEl.remove();
+            //    surveyEl.closest('.article-embed.article-embed_various').remove();
             //});
         }
     };
