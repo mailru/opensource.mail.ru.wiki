@@ -185,10 +185,8 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                 $('#survey-start').text('Спасибо за прохождение опроса!').fadeOut(3000, function() {
                     $('#survey-start').closest('.article-embed.article-embed_various').remove();
                 });
-                surveyEl.remove();
             });
             //surveyEl.fadeOut(250, function() {
-            //    $('#survey-start').remove();
             //    surveyEl.closest('.article-embed.article-embed_various').remove();
             //});
         }
