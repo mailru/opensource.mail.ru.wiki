@@ -217,7 +217,8 @@ button.survey-radio {
 
 .survey-answer {
     display: block;
-    margin: 3px 0 0 48px
+    line-height: normal;
+    margin: 0 16px 0 48px
 }
 
 .survey-link, .survey-link:hover, .survey-link:active, .survey-link:visited {

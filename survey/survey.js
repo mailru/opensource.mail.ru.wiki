@@ -26,33 +26,60 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
         surveyId: 'test',
         questions: [
             {
-                question: 'Вы пользуетесь ICQ?',
-                answers: ['Да', 'Нет', 'Не уверен'],
-                threshold: 'Да' // Вариант ответа для перехода к следующему вопросу
+                question: 'Сколько детей должно быть в семье, если позволяют материальные возможности?',
+                answers: ['Один', 'Два', 'Три', 'Четыре', 'Пять', 'Шесть и более', 'Затрудняюсь ответить']
             },
             {
-                question: 'Какая для вас главная функция в ICQ?',
-                answers: ['Чаты', 'Смайлики', 'Голосовые сообщения']
+                question: 'В каком возрасте следует вступать в брак?',
+                answers: ['До 18 лет', '18 - 21 год', '22 - 24 года', '25 - 29 лет', 'Не ранее 30 лет', 'Не имеет никакого значения', 'Вступать в брак вовсе не обязательно', 'Затрудняюсь ответить']
             },
             {
-                question: 'Сколько сообщений вы отправляете ежедневно в ICQ?',
-                answers: ['Меньше 1', '1-5', '6-20', '21-100', 'Больше 100']
+                question: 'Как вы относитесь к так называемому гражданскому браку (совместное проживание без официальной регистрации брака)?',
+                answers: ['Отношусь к этому отрицательно - считаю это недопустимым и безнравственным ', 'Отношусь к этому спокойно – это возможность проверить чувства и совместимость', 'Полностью поддерживаю – официальный брак необязателен, достаточно внутренних договоренностей в паре', 'Затрудняюсь ответить']
             },
             {
-                question: 'Сколько у контактов в ICQ?',
-                answers: ['Меньше 1', '1-5', '6-20', '21-100', 'Больше 100']
+                question: 'Кто в Вашей семье в первую очередь ведет домашнее хозяйство?',
+                answers: ['Муж', 'Жена', 'Совместно', 'Старшее поколение (бабушка, дедушка)', 'Взрослые дети', 'Другое', 'Затрудняюсь ответить']
             },
             {
-                question: 'Сколько сообщений вы получаете в ICQ?',
-                answers: ['Меньше 1', '1-5', '6-20', '21-100', 'Больше 100']
+                question: 'Сколько человек в Вашей семье, т.е. тех, кто живет вместе с Вами?',
+                answers: ['Один', 'Два', 'Три', 'Четыре', 'Пять', 'Шесть и более']
             },
             {
-                question: 'В скольки общих чатов вы участвуете в ICQ?',
-                answers: ['Меньше 1', '1-5', '6-20', '21-100', 'Больше 100']
+                question: 'Каково Ваше семейное положение?',
+                answers: ['Женат/замужем, зарегистрированный брак', 'Гражданский брак', 'Разведен/разведена', 'Вдовец/вдова', 'Холост/не замужем', 'Отказ от ответа']
             },
             {
-                question: 'В скольких общих чатов вы участвуете в ICQ?',
-                answers: ['Меньше 1', '1-5', '6-20', '21-100', 'Больше 100']
+                question: 'Сколько в Вашей семье детей в возрасте до 16 лет?',
+                answers: ['Один', 'Два', 'Три', 'Четыре', 'Пять', 'Шесть и более', 'Ни одного']
+            },
+            {
+                question: 'А каким был Ваш личный доход за месяц?',
+                answers: ['До 5000 рублей', 'От 5001 до 10000 рублей', 'От 10001 до 15000 рублей',
+                    'От 15001 до 20000 рублей', 'От 20001 до 25000 рублей', 'От 25001 до 30000 рублей',
+                    'От 30001 до 50000 рублей', 'От 50001 до 80000 рублей', 'От 80001 до 100000 рублей',
+                    'От 100001 до 150000 рублей', 'Более 150000 рублей', 'Не было личн. дохода', 'Отказ от ответа']
+            },
+            {
+                question: 'В данный момент Вы...',
+                answers: ['Работаете полный рабочий день (более 30 часов в неделю)', 'Работаете неполный рабочий день (менее 30 часов в неделю)', 'Не работаете'],
+                goto: {
+                    0: 10
+                }
+            },
+            {
+                question: 'К какой группе неработающих Вы относитесь?',
+                answers: ['Пенсионер (по возрасту или инвалидности)', 'Домохозяйка, временно неработающий', 'Зарегистрированный безработный', 'Учащийся, студент', 'Другое'],
+                end: {
+                    0: true
+                }
+            },
+            {
+                question: 'Кем Вы работаете?',
+                answers: ['Руководитель высшего звена (генеральный директор, президент)', 'Заместитель руководителя, главный специалист',
+                    'Руководитель среднего звена (руководитель отдела, подразделения, цеха, смены, или сектора)', 'Военнослужащий/сотрудник правоохранительных органов (полиция, суд, прокуратура или подобное)',
+                    'Квалифицированный специалист с высшим образованием (врач, юрист, бухгалтер, инженер…)', 'Служащий без высшего образования (секретарь, кассир, машинистка, продавец и т.д)',
+                    'Технический или обслуживающий персонал', 'Квалифицированный рабочий, мастер, бригадир', 'Подсобный рабочий', 'Другое']
             }
         ],
         // Стоим ответ для вопроса
@@ -84,23 +111,26 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                 _SV.buildAnswers(_SV.questions[index].answers);
             surveyBody.append(html).fadeIn(250);
 
-            // Устанавливаем высоту контейнера с опросом. Меняется в зависимости от кол-во ответов
-            surveyBody.height(48 * _SV.questions[index].answers.length + 86);
-
             surveyBody.find('.survey-multichoice-row .survey-radio').click(function() {
+                    var answerIndex = $(this).data('index');
                     _tmr.push({
                         id: "2768115",
                         type: "reachGoal",
-                        goal: "survey-" + _SV.surveyId + "-question-" + index + '-answer-' + $(this).data('index')
+                        goal: "survey-" + _SV.surveyId + "-question-" + index + '-answer-' + answerIndex
                     });
                     // проверка ответа и есть ли еще вопросы
-                    if (_SV.questions[index].threshold && _SV.questions[index].threshold != $(this).data('value') || index + 1 >= _SV.questions.length) {
-                        var tom = new Date();
-                        tom.setDate(tom.getDate() + 1);
-                        document.cookie = 'survey_' + _SV.surveyId + '_done=true; path=/; expires=' + tom.toGMTString();
-                        _SV.hideSurvey();
-                    } else
-                        _SV.showQuestion(++index);
+                    if (_SV.questions[index].threshold && _SV.questions[index].threshold != $(this).data('value') || index + 1 >= _SV.questions.length)
+                        _SV.endSurvey();
+                    else {
+                        if (_SV.questions[index].goto && _SV.questions[index].goto[answerIndex]) {
+                            index = _SV.questions[index].goto[answerIndex];
+                        } else if (_SV.questions[index].end && _SV.questions[index].end[answerIndex]) {
+                            _SV.endSurvey();
+                        } else
+                            index++;
+
+                        _SV.showQuestion(index);
+                    }
                 }
             );
         },
@@ -120,13 +150,19 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
             if (!surveyEl.length || _SV.isViewCount)
                 $(window).off('scroll', _SV.checkSurveyVisible);
         },
+        endSurvey: function() {
+            var tom = new Date();
+            tom.setDate(tom.getDate() + 1);
+            document.cookie = 'survey_' + _SV.surveyId + '_done=true; path=/; expires=' + tom.toGMTString();
+            _SV.hideSurvey();
+        },
         // отображает опрос и скрывает содержимое лежащее ниже опроса
         showSurvey: function(elSelector) {
             if (document.cookie.search('survey_test_done=true') == -1) {
                 $(elSelector).after('' +
-                    '<p id="survey-start">Чтобы продолжить чтение - пройдите опрос!</p>' +
+                    '<p id="survey-start">Чтобы продолжить чтение — пройдите опрос от Mail.Ru</p>' +
                     '<div id="survey">' +
-                    '   <div class="survey-header">Пожалуйста, пройдите опрос! Это займет у вас всего 5 минут.</div>' +
+                    '   <div class="survey-header">Пожалуйста, пройдите наш опрос! Это займет всего минуту.</div>' +
                     '   <div class="survey-content">' +
                     '       <div id="survey-body"></div>' +
                     '       <div class="survey-rhs">' +
@@ -177,7 +213,9 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
         }
     };
 
-    $(document).ready(function() {
-        _SV.showSurvey('#survey-script');
-    });
-})(window.jQuery || $, window);
+    var $html = $('html');
+    if (!$html.hasClass('ie8') && !$html.hasClass('ie7') && !$html.hasClass('ie6') && !$html.hasClass('cpf-touch'))
+        $(document).ready(function() {
+            _SV.showSurvey('#survey-script');
+        });
+})(window.jQuery || window.$);
