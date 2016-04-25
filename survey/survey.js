@@ -23,7 +23,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
     $('head').append('<link rel="stylesheet" href="https://opensource.mail.ru/survey/survey.css" type="text/css" />');
 
     var _SV = {
-        surveyId: 'test',
+        surveyId: 'deti',
         questions: [
             {
                 question: 'Сколько детей должно быть в семье, если позволяют материальные возможности?',
@@ -161,7 +161,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                     _tmr.push({
                         id: "2768115",
                         type: "reachGoal",
-                        goal: 'survey-' + _SV.surveyId + '-' + $('#survey .survey-question').data('index') + '-hide'
+                        goal: 'survey-' + _SV.surveyId + '-' + ($('#survey .survey-question').data('index') + 1) + '-hide'
                     });
                 });
                 //кнопка "Информация"
