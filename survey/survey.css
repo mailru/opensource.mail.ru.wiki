@@ -115,10 +115,6 @@
     margin-top: -15px
 }
 
-.survey-radio:active {
-    filter: progid:DXImageTransform.Microsoft.Gradient(EndColorstr='#fefefe', StartColorstr='#dddddd', GradientType=0)
-}
-
 .survey-radio {
     display: block;
     cursor: pointer;
@@ -144,10 +140,6 @@
     -webkit-box-shadow: none;
     box-shadow: none;
     width: 100%;
-}
-
-.survey-radio {
-    filter: progid:DXImageTransform.Microsoft.Gradient(EndColorstr='#dddddd', StartColorstr='#fefefe', GradientType=0)
 }
 
 .survey-radio:focus, .survey-radio:hover, .survey-radio:active {
