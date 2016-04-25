@@ -55,8 +55,8 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
             },
             {
                 question: 'А каким был Ваш личный доход за месяц?',
-                answers: ['До 15 000 рублей', 'От 15 001 до 30 000 рублей', 'От 30 001 до 50 000 рублей',
-                    'От 50 001 до 80 000 рублей', 'От 80 001 до 120 000 рублей', 'Более 120 001 рублей',
+                answers: ['До 15 000 рублей', 'От 15 000 до 30 000 рублей', 'От 30 000 до 50 000 рублей',
+                    'От 50 000 до 80 000 рублей', 'От 80 000 до 120 000 рублей', 'Более 120 000 рублей',
                     'Не было личного дохода', 'Затрудняюсь ответить']
             },
             {
@@ -90,7 +90,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                 '<div class="survey-question-compound-c">' +
                 '   <span class="survey-question-compound-position">Вопрос ' + (index + 1) + ' из ' + _SV.questions.length + '</span>' +
                 '</div>' +
-                '<div class="survey-question" role="group">' + _SV.questions[index].question + '</div>' +
+                '<div class="survey-question" data-index="' + index + '" role="group">' + _SV.questions[index].question + '</div>' +
                 _SV.buildAnswers(_SV.questions[index].answers);
             surveyBody.append(html).fadeIn(250);
 
@@ -109,12 +109,9 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                 }
             );
         },
-        isVisibleInViewport: function(elem) {
-            var y = elem.offsetTop;
-            var height = elem.offsetHeight;
-            while (elem = elem.offsetParent)
-                y += elem.offsetTop;
-            return ( y < ( window.pageYOffset + window.innerHeight ) ) && ( y + height >= window.pageYOffset );
+        isVisibleInViewport: function(element) {
+            var bounds = element.getBoundingClientRect();
+            return bounds.top < window.innerHeight && bounds.bottom > 0;
         },
         checkSurveyVisible: function() {
             var surveyEl = $('#survey');
@@ -133,7 +130,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
         },
         // отображает опрос и скрывает содержимое лежащее ниже опроса
         showSurvey: function(elSelector) {
-            if (document.cookie.search('survey_test_done=true') == -1) {
+            if (document.cookie.search('survey_' + _SV.surveyId + '_done=true') == -1) {
                 $(elSelector).after('' +
                     '<p id="survey-start">Чтобы продолжить чтение — пройдите опрос от Mail.Ru</p>' +
                     '<div id="survey">' +
@@ -161,7 +158,11 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                 $('.survey-skip').click(function(e) {
                     e.preventDefault();
                     _SV.hideSurvey();
-                    _tmr.push({id: "2768115", type: "reachGoal", goal: "survey-" + _SV.surveyId + "-hide"});
+                    _tmr.push({
+                        id: "2768115",
+                        type: "reachGoal",
+                        goal: 'survey-' + _SV.surveyId + '-' + $('#survey .survey-question').data('index') + '-hide'
+                    });
                 });
                 //кнопка "Информация"
                 $('.survey-link').click(function(e) {
@@ -172,6 +173,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                 });
                 _SV.checkSurveyVisible();
                 $(window).on('scroll', _SV.checkSurveyVisible);
+                $(window).on('resize', _SV.checkSurveyVisible);
 
                 $('#survey').closest('.article-embed.article-embed_various').nextAll().addClass('survey-blanket');
             }
@@ -180,15 +182,11 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
         hideSurvey: function() {
             var surveyEl = $('#survey');
             $(window).off('scroll', _SV.checkSurveyVisible);
-            $('.survey-blanket').removeClass('survey-blanket');
+            $(window).off('resize', _SV.checkSurveyVisible);
             surveyEl.fadeOut(250, function() {
-                $('#survey-start').text('Спасибо за прохождение опроса!').fadeOut(3000, function() {
-                    $('#survey-start').closest('.article-embed.article-embed_various').remove();
-                });
+                $('.survey-blanket').removeClass('survey-blanket');
+                surveyEl.closest('.article-embed.article-embed_various').remove();
             });
-            //surveyEl.fadeOut(250, function() {
-            //    surveyEl.closest('.article-embed.article-embed_various').remove();
-            //});
         }
     };
 
