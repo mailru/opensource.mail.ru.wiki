@@ -28,7 +28,7 @@
 }
 
 .survey-blanket {
-    font-family: 'BLOKKNeue-Regular';
+    font-family: 'BLOKKNeue-Regular' !important;
     color: #ddd !important;
     cursor: default !important;
     text-decoration: none !important;
