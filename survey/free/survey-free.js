@@ -169,7 +169,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
             var surveyBody = $('#survey-body').hide().empty();
             var html = '' +
                 '<div class="survey-end">' +
-                '   Спасибо за прохождение опроса.' +
+                '   Спасибо за прохождение опроса!' +
                 '</div>';
             surveyBody.append(html).fadeIn(250);
         }
