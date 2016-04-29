@@ -8,12 +8,12 @@
 #survey-start:before {
     content: '';
     background-color: rgba(255, 255, 255, 0);
-    background-image: -webkit-linear-gradient(rgba(255, 255, 255, 0.3), #fff);
-    background-image: linear-gradient(rgba(255, 255, 255, 0.3), #fff);
-    height: 150px;
+    background-image: -webkit-linear-gradient(rgba(255, 255, 255, 0.5), #fff);
+    background-image: linear-gradient(rgba(255, 255, 255, 0.5), #fff);
+    height: 250px;
     display: block;
     position: absolute;
-    top: -175px;
+    top: -200px;
     left: 0;
     width: 100%;
     pointer-events: none;
@@ -22,8 +22,8 @@
 .survey-gradient-hide:before {
     content: '';
     background-color: rgba(255, 255, 255, 0);
-    background-image: -webkit-linear-gradient(rgba(255, 255, 255, 0.3), #fff);
-    background-image: linear-gradient(rgba(255, 255, 255, 0.3), #fff);
+    background-image: -webkit-linear-gradient(rgba(255, 255, 255, 0.5), #fff);
+    background-image: linear-gradient(rgba(255, 255, 255, 0.5), #fff);
     height: 250px;
     display: block;
     position: absolute;
@@ -36,8 +36,8 @@
 .survey-gradient-bottom-hide:before {
     content: '';
     background-color: rgba(255, 255, 255, 0);
-    background-image: -webkit-linear-gradient(to top, rgba(255, 255, 255, 0), #fff);
-    background-image: linear-gradient(to top, rgba(255, 255, 255, 0), #fff);
+    background-image: -webkit-linear-gradient(to top, rgba(255, 255, 255, 0.5), #fff);
+    background-image: linear-gradient(to top, rgba(255, 255, 255, 0.5), #fff);
     height: 250px;
     display: block;
     position: absolute;
