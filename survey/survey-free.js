@@ -150,16 +150,6 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                     '</div>');
 
                 _SV.showQuestion(0);
-                //кнопка "Пропустить"
-                $('.survey-skip').click(function(e) {
-                    e.preventDefault();
-                    _SV.hideSurvey();
-                    _tmr.push({
-                        id: "2768115",
-                        type: "reachGoal",
-                        goal: 'survey-' + _SV.surveyId + '-' + ($('#survey .survey-question').data('index') + 1) + '-hide'
-                    });
-                });
                 //кнопка "Информация"
                 $('.survey-link').click(function(e) {
                     e.preventDefault();
@@ -174,12 +164,14 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
         },
         // удаляет опрос и показывает скрытый контент
         hideSurvey: function() {
-            var surveyEl = $('#survey');
             $(window).off('scroll', _SV.checkSurveyVisible);
             $(window).off('resize', _SV.checkSurveyVisible);
-            surveyEl.fadeOut(250, function() {
-                surveyEl.closest('.article-embed.article-embed_various').remove();
-            });
+            var surveyBody = $('#survey-body').hide().empty();
+            var html = '' +
+                '<div class="survey-end">' +
+                '   Спасибо за прохождение опроса.' +
+                '</div>';
+            surveyBody.append(html).fadeIn(250);
         }
     };
 
