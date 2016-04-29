@@ -20,7 +20,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
 })(document, window, "topmailru-code");
 
 (function($) {
-    $('head').append('<link rel="stylesheet" href="survey.css" type="text/css" />');
+    $('head').append('<link rel="stylesheet" href="survey-hidden.css" type="text/css" />');
 
     var _SV = {
         surveyId: 'deti',
@@ -133,7 +133,10 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
             if (document.cookie.search('survey_' + _SV.surveyId + '_done=true') == -1) {
                 $(elSelector).after('' +
                     '<div id="survey">' +
-                    '   <div class="survey-header">Пожалуйста, пройдите наш опрос! Это займет всего минуту.</div>' +
+                    '   <div class="survey-header">' +
+                    '       Пожалуйста, пройдите наш опрос! Это займет всего минуту.' +
+                    '       <div class="close black rounded"></div>' +
+                    '   </div>' +
                     '   <div class="survey-content">' +
                     '       <div id="survey-body"></div>' +
                     '       <div class="survey-rhs">' +
@@ -146,7 +149,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                     '           Опрос не основан на вашей личной информации и не используется для анализа вашего профиля.' +
                     '       </div>' +
                     '       <div class="survey-footer">' +
-                    '           <a href="#" class="survey-link">Информация</a>' +
+                    '           <a href="#" class="survey-link">Что это такое?</a>' +
                     '           <div class="footer-logo"></div>' +
                     '       </div>' +
                     '   </div>' +
