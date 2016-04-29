@@ -132,38 +132,24 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
         showSurvey: function(elSelector) {
             if (document.cookie.search('survey_' + _SV.surveyId + '_done=true') == -1) {
                 $(elSelector).after('' +
-                    '<p id="survey-start">Чтобы продолжить чтение — пройдите опрос от Mail.Ru</p>' +
                     '<div id="survey">' +
-                    '   <div class="survey-header">Пожалуйста, пройдите наш опрос! Это займет всего минуту.</div>' +
+                    '   <div class="survey-header">' +
+                    '       Пожалуйста, пройдите наш опрос! Это займет всего минуту.' +
+                    '   </div>' +
                     '   <div class="survey-content">' +
                     '       <div id="survey-body"></div>' +
-                    '       <div class="survey-rhs">' +
-                    '           <div class="survey-rhs-circle"></div>' +
-                    '           <div class="survey-rhs-or">или</div>' +
-                    '           <div class="survey-skip-c"><a href="#" class="survey-skip survey-action-text">Пропустить опрос</a></div>' +
-                    '       </div>' +
                     '       <div class="survey-footer-info" style="display: none;">' +
                     '           Данный опрос содержит вопросы для проведения маркетинговых исследований. Ваши ответы анонимны и агрегируются со всеми анонимными ответами от других пользователей.' +
                     '           Опрос не основан на вашей личной информации и не используется для анализа вашего профиля.' +
                     '       </div>' +
                     '       <div class="survey-footer">' +
-                    '           <a href="#" class="survey-link">Информация</a>' +
+                    '           <a href="#" class="survey-link">Что это такое?</a>' +
                     '           <div class="footer-logo"></div>' +
                     '       </div>' +
                     '   </div>' +
                     '</div>');
 
                 _SV.showQuestion(0);
-                //кнопка "Пропустить"
-                $('.survey-skip').click(function(e) {
-                    e.preventDefault();
-                    _SV.hideSurvey();
-                    _tmr.push({
-                        id: "2768115",
-                        type: "reachGoal",
-                        goal: 'survey-' + _SV.surveyId + '-' + ($('#survey .survey-question').data('index') + 1) + '-hide'
-                    });
-                });
                 //кнопка "Информация"
                 $('.survey-link').click(function(e) {
                     e.preventDefault();
@@ -174,19 +160,18 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                 _SV.checkSurveyVisible();
                 $(window).on('scroll', _SV.checkSurveyVisible);
                 $(window).on('resize', _SV.checkSurveyVisible);
-
-                $('#survey').closest('.article-embed.article-embed_various').nextAll().addClass('survey-blanket');
             }
         },
         // удаляет опрос и показывает скрытый контент
         hideSurvey: function() {
-            var surveyEl = $('#survey');
             $(window).off('scroll', _SV.checkSurveyVisible);
             $(window).off('resize', _SV.checkSurveyVisible);
-            surveyEl.fadeOut(250, function() {
-                $('.survey-blanket').removeClass('survey-blanket');
-                surveyEl.closest('.article-embed.article-embed_various').remove();
-            });
+            var surveyBody = $('#survey-body').hide().empty();
+            var html = '' +
+                '<div class="survey-end">' +
+                '   Спасибо за прохождение опроса.' +
+                '</div>';
+            surveyBody.append(html).fadeIn(250);
         }
     };
 
