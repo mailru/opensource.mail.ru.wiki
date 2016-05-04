@@ -8,8 +8,8 @@
 #survey-start:before {
     content: '';
     background-color: rgba(255, 255, 255, 0);
-    background-image: -webkit-linear-gradient(rgba(255, 255, 255, 0.5), #fff);
-    background-image: linear-gradient(rgba(255, 255, 255, 0.5), #fff);
+    background-image: -webkit-linear-gradient(rgba(255, 255, 255, 0), #fff);
+    background-image: linear-gradient(rgba(255, 255, 255, 0), #fff);
     height: 250px;
     display: block;
     position: absolute;
@@ -23,8 +23,8 @@
 .survey-gradient-hide:before {
     content: '';
     background-color: rgba(255, 255, 255, 0);
-    background-image: -webkit-linear-gradient(rgba(255, 255, 255, 0.5), #fff);
-    background-image: linear-gradient(rgba(255, 255, 255, 0.5), #fff);
+    background-image: -webkit-linear-gradient(rgba(255, 255, 255, 0), #fff);
+    background-image: linear-gradient(rgba(255, 255, 255, 0), #fff);
     height: 250px;
     display: block;
     position: absolute;
@@ -38,8 +38,8 @@
 .survey-gradient-bottom-hide:before {
     content: '';
     background-color: rgba(255, 255, 255, 0);
-    background-image: -webkit-linear-gradient(to top, rgba(255, 255, 255, 0.5), #fff);
-    background-image: linear-gradient(to top, rgba(255, 255, 255, 0.5), #fff);
+    background-image: -webkit-linear-gradient(to top, rgba(255, 255, 255, 0), #fff);
+    background-image: linear-gradient(to top, rgba(255, 255, 255, 0), #fff);
     height: 250px;
     display: block;
     position: absolute;
@@ -230,13 +230,22 @@
 .survey-radio:focus .checkbox__field,
 .survey-radio:hover .checkbox__field,
 .survey-radio:active .checkbox__field {
-    border-color: #ca9cf4;
-    background: #ca9cf4;
+    /*border-color: #ca9cf4;*/
+    /*background: #ca9cf4;*/
     color: #fff;
 }
 
 .survey-radio .checkbox__html {
     margin-top: 2px
+}
+
+.checkbox_radio .checkbox__field_dot:after {
+    background: #000 !important;
+    -webkit-transition: none !important;
+    -moz-transition: none !important;;
+    -o-transition: none !important;;
+    -ms-transition: none !important;;
+    transition: none !important;;
 }
 
 .survey-link, .survey-link:hover, .survey-link:active, .survey-link:visited {
