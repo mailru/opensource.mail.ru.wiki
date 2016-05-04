@@ -20,7 +20,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
 })(document, window, "topmailru-code");
 
 (function($) {
-    $('head').append('<link rel="stylesheet" href="survey.css" type="text/css" />');
+    $('head').append('<link rel="stylesheet" href="https://opensource.mail.ru/survey/survey.css" type="text/css" />');
 
     var _SV = {
         surveyId: 'deti-test',
@@ -70,7 +70,10 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
             return '' +
                 '<div class="survey-multichoice-row">' +
                 '   <button data-value="' + answer + '" data-index="' + index + '" class="survey-radio">' +
-                '       <span class="survey-radio-selector"></span>' +
+                '       <label class="checkbox__side checkbox__label valign_middle">' +
+                '           <input type="radio" class="checkbox__real js-poll__input">' +
+                '           <span class="checkbox__field checkbox__field_dot"></span>' +
+                '       </label>' +
                 '       <span class="survey-answer">' + answer + '</span>' +
                 '   </button>' +
                 '</div>';
