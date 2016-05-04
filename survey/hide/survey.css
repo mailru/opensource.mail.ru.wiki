@@ -248,12 +248,9 @@
     transition: none !important;;
 }
 
-.survey-link, .survey-link:hover, .survey-link:active, .survey-link:visited {
+#survey a, #survey a:hover, #survey a:active, #survey a:visited {
     text-decoration: none;
-    float: right;
     color: #2196f3;
-    /*font-size: 16px;*/
-    padding: 0 16px;
     line-height: 48px;
     font-weight: 500
 }
@@ -323,19 +320,34 @@
 }
 
 .survey-footer {
-    display: block;
+    display: table;
+    width: 100%;
     background-color: #f3f2f2;
     height: 48px;
     line-height: 48px;
-    border-top: 1px solid #f3f2f2;
     overflow: hidden
 }
 
+.survey-footer-left {
+    display: table-cell;
+    padding: 0 16px;
+    width: 105px;
+}
+
+.survey-footer-center {
+    display: table-cell;
+}
+
+.survey-footer-right {
+    display: table-cell;
+    padding: 0 16px;
+    width: 60px;
+}
+
 .footer-logo {
-    float: left;
     width: 100px;
     height: 21px;
-    margin: 12px 0 0 16px;
+    margin: -4px auto;
     opacity: 0.5;
     background-size: 100% 100%;
     background-image: url("../footer-logo.png");
