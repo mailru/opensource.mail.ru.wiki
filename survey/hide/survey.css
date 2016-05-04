@@ -216,7 +216,6 @@
     -moz-box-sizing: none;
     -webkit-box-shadow: none;
     box-shadow: none;
-    width: 100%;
 }
 
 .survey-radio:focus, .survey-radio:hover, .survey-radio:active {
