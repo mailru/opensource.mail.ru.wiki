@@ -27,6 +27,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
         questions: [
             {
                 question: 'Вы пользуетесь Instagram?',
+                threshold: 'Да',
                 answers: ['Да', 'Нет', 'Затрудняюсь ответить']
             },
             {
