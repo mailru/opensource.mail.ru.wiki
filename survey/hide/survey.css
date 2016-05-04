@@ -17,6 +17,7 @@
     left: 0;
     width: 100%;
     pointer-events: none;
+    z-index: 3;
 }
 
 .survey-gradient-hide:before {
@@ -31,6 +32,7 @@
     left: 0;
     width: 100%;
     pointer-events: none;
+    z-index: 3;
 }
 
 .survey-gradient-bottom-hide:before {
@@ -41,10 +43,11 @@
     height: 250px;
     display: block;
     position: absolute;
-    top: 0;
+    top: -20px;
     left: 0;
     width: 100%;
     pointer-events: none;
+    z-index: 3;
 }
 
 .survey-gradient-hide,
@@ -121,7 +124,7 @@
     position: absolute;
     height: 3px;
     width: 100%;
-    top: 8px;
+    top: 9px;
     left: 0;
     background: #f3f2f2;
     border-radius: 5px;
@@ -222,10 +225,8 @@
 .survey-radio:focus .checkbox__field,
 .survey-radio:hover .checkbox__field,
 .survey-radio:active .checkbox__field {
-    border-color: #1271b5;
-    background: #168de2;
-    -webkit-box-shadow: 0 2px 4px rgba(22, 141, 226, 0.7);
-    box-shadow: 0 2px 4px rgba(22, 141, 226, 0.7);
+    border-color: #ca9cf4;
+    background: #ca9cf4;
     color: #fff;
 }
 
