@@ -154,14 +154,14 @@
 .survey-radio-selector {
     width: 24px;
     height: 24px;
-    background-image: url('../2x_web_ic_radio_button_off_grey600_24dp.png');
+    background-image: url('2x_web_ic_radio_button_off_grey600_24dp.png');
     background-size: 100% 100%;
     float: left;
     margin: -3px 0 -3px 16px
 }
 
 .survey-radio:active .survey-radio-selector {
-    background-image: url('../2x_web_ic_radio_button_on_grey600_24dp.png')
+    background-image: url('2x_web_ic_radio_button_on_grey600_24dp.png')
 }
 
 .survey-answer {
@@ -235,7 +235,7 @@
 }
 
 .survey-skip::before {
-    background-image: url('../2x_web_ic_redo_grey600_24dp.png')
+    background-image: url('2x_web_ic_redo_grey600_24dp.png')
 }
 
 .survey-footer-info {
@@ -260,11 +260,11 @@
     margin: 12px 0 0 16px;
     opacity: 0.5;
     background-size: 100% 100%;
-    background-image: url("../footer-logo.png");
+    background-image: url("footer-logo.png");
 }
 
 @media only screen and (-webkit-min-device-pixel-ratio: 2), only screen and (min--moz-device-pixel-ratio: 2), only screen and (-o-min-device-pixel-ratio: 2/1), only screen and (min-device-pixel-ratio: 2), only screen and (min-resolution: 192dpi), only screen and (min-resolution: 2dppx) {
     .footer-logo {
-        background-image: url("../footer-logo@2x.png");
+        background-image: url("footer-logo@2x.png");
     }
 }

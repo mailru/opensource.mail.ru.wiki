@@ -69,10 +69,15 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
         buildAnswer: function(answer, index) {
             return '' +
                 '<div class="survey-multichoice-row">' +
-                '   <button data-value="' + answer + '" data-index="' + index + '" class="survey-radio">' +
-                '       <span class="survey-radio-selector"></span>' +
-                '       <span class="survey-answer">' + answer + '</span>' +
-                '   </button>' +
+                '   <div dtat-value="' + answer + '" data-index="' + index + '" class="checkbox checkbox_block checkbox_radio checkbox_colored survey-radio">' +
+                '       <label class="checkbox__side checkbox__label valign_middle">' +
+                '           <input type="radio" class="checkbox__real js-poll__input">' +
+                '           <span class="checkbox__field checkbox__field_dot"></span>' +
+                '       </label>' +
+                '       <div class="checkbox__inner">' +
+                '           <span class="checkbox__html">' + answer + '</span>' +
+                '       </div>' +
+                '   </div>' +
                 '</div>';
         },
         // Стоим "выбери один ответ" для вопроса
