@@ -23,7 +23,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
     $('head').append('<link rel="stylesheet" href="https://opensource.mail.ru/survey/free/survey.css" type="text/css" />');
 
     var _SV = {
-        surveyId: 'deti',
+        surveyId: 'deti-free',
         questions: [
             {
                 question: 'Сколько детей должно быть в семье, если позволяют материальные возможности?',
@@ -134,7 +134,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                 $(elSelector).after('' +
                     '<div id="survey">' +
                     '   <div class="survey-header">' +
-                    '       Пожалуйста, пройдите наш опрос! Это займет всего минуту.' +
+                    '       Пожалуйста, пройдите опрос от Mail.Ru! Это займет всего минуту.' +
                     '   </div>' +
                     '   <div class="survey-content">' +
                     '       <div id="survey-body"></div>' +

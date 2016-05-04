@@ -105,7 +105,7 @@
     padding: 16px;
 }
 
-.close {
+.survey-close {
     float:right;
     position: relative;
     display: inline-block;
@@ -115,23 +115,22 @@
     cursor: pointer;
 }
 
-.close:hover::before, .close:hover::after {
+.survey-close:hover::before, .survey-close:hover::after {
     background: #fff;
 }
 
-.close::before, .close::after {
+.survey-close::before, .survey-close::after {
     content: '';
     position: absolute;
     height: 3px;
     width: 100%;
-    top: 50%;
+    top: 8px;
     left: 0;
-    margin-top: -1px;
     background: #f3f2f2;
     border-radius: 5px;
 }
 
-.close::before {
+.survey-close::before {
     -webkit-transform: rotate(45deg);
     -moz-transform: rotate(45deg);
     -ms-transform: rotate(45deg);
@@ -139,7 +138,7 @@
     transform: rotate(45deg);
 }
 
-.close::after {
+.survey-close::after {
     -webkit-transform: rotate(-45deg);
     -moz-transform: rotate(-45deg);
     -ms-transform: rotate(-45deg);
@@ -202,11 +201,9 @@
     background: none;
     filter: none;
     text-align: left;
-    text-shadow: 0 1px 1px rgba(255, 255, 255, 1);
     text-decoration: none;
     line-height: 13px;
-    color: rgb(117, 117, 117);
-    color: rgba(0, 0, 0, 0.54);
+    color: #000;
     font-size: 14px;
     font-weight: 400;
     text-transform: none;
@@ -220,7 +217,6 @@
 .survey-radio:focus, .survey-radio:hover, .survey-radio:active {
     box-shadow: none;
     border-color: #a2aab3;
-    color: #000;
     background: #f3f3f3;
     text-decoration: none;
     -webkit-box-shadow: none;
