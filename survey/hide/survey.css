@@ -84,6 +84,11 @@
     text-decoration: none !important;
 }
 
+.survey-article-text {
+    z-index: 4;
+    position: relative;
+}
+
 #survey {
     padding: 0;
     background-color: #fff;

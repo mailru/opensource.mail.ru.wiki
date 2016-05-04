@@ -179,6 +179,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
 
                 $('#survey').closest('.article-embed__content').addClass('survey-gradient-hide');
                 $('#survey').closest('.article-embed.article-embed_various').next().addClass('survey-gradient-bottom-hide');
+                $('#survey').closest('.article-embed.article-embed_various').prev('p').append('<span class="survey-article-text">Вы прочитали только половину! Для продолжения пройдите опрос или просто прокрутите ниже.</span>');
             }
         },
         // удаляет опрос и показывает скрытый контент
