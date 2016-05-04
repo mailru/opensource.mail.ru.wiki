@@ -85,10 +85,7 @@
     padding: 0;
     background-color: #fff;
     border: 1px solid #f3f2f2;
-    /*max-width: 640px;*/
-    margin: 4px auto 32px;
     overflow: hidden;
-    /*font-size: 14px;*/
     font-weight: 400;
 }
 
@@ -165,6 +162,10 @@
     line-height: normal;
     color: rgba(0, 0, 0, 0.87);
     padding: 0 16px 12px
+}
+
+#survey-body {
+    margin-bottom: 14px;
 }
 
 .survey-content {

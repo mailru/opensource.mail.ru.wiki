@@ -20,10 +20,10 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
 })(document, window, "topmailru-code");
 
 (function($) {
-    $('head').append('<link rel="stylesheet" href="https://opensource.mail.ru/survey/hide/survey.css" type="text/css" />');
+    $('head').append('<link rel="stylesheet" href="survey.css" type="text/css" />');
 
     var _SV = {
-        surveyId: 'deti-hide',
+        surveyId: 'deti-test',
         questions: [
             {
                 question: 'Сколько детей должно быть в семье, если позволяют материальные возможности?',
@@ -139,11 +139,6 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
                     '   </div>' +
                     '   <div class="survey-content">' +
                     '       <div id="survey-body"></div>' +
-                    '       <div class="survey-rhs">' +
-                    '           <div class="survey-rhs-circle"></div>' +
-                    '           <div class="survey-rhs-or">или</div>' +
-                    '           <div class="survey-skip-c"><a href="#" class="survey-skip survey-action-text">Пропустить опрос</a></div>' +
-                    '       </div>' +
                     '       <div class="survey-footer-info" style="display: none;">' +
                     '           Данный опрос содержит вопросы для проведения маркетинговых исследований. Ваши ответы анонимны и агрегируются со всеми анонимными ответами от других пользователей.' +
                     '           Опрос не основан на вашей личной информации и не используется для анализа вашего профиля.' +
