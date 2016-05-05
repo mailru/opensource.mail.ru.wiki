@@ -2,8 +2,11 @@
     padding: 0;
     background-color: #fff;
     border: 1px solid #f3f2f2;
+    /*max-width: 640px;*/
     margin: 0 auto 0;
     overflow: hidden;
+    /*font-size: 14px;*/
+    font-weight: 400;
 }
 
 #survey > * {
@@ -35,6 +38,10 @@
     margin-bottom: 8px;
     color: #757575;
     /*font-size: 14px;*/
+    font-weight: 400;
+}
+
+.article__container .survey-question-compound-position {
     font-weight: 300;
 }
 
@@ -42,7 +49,6 @@
     margin: 0;
     text-align: left;
     /*font-size: 18px;*/
-    font-weight: 400;
     line-height: normal;
     color: rgba(0, 0, 0, 0.87);
     padding: 0 16px 12px
@@ -90,12 +96,17 @@
     line-height: 13px;
     color: #000;
     font-size: 14px;
+    font-weight: 400;
     text-transform: none;
     outline-style: none;
     -moz-box-sizing: none;
     -webkit-box-shadow: none;
     box-shadow: none;
     width: 100%;
+}
+
+.article__container .survey-radio {
+    font-weight: 300;
 }
 
 .survey-radio:focus, .survey-radio:hover, .survey-radio:active {
@@ -121,9 +132,13 @@
 
 .survey-answer {
     display: block;
-    font-weight: 300;
     line-height: normal;
-    margin: 2px 16px 0 48px;
+    margin: 0 16px 0 48px
+}
+
+.article__container .survey-answer {
+    font-weight: 300;
+    margin-top: 2px;
 }
 
 .survey-link, .survey-link:hover, .survey-link:active, .survey-link:visited {
@@ -197,6 +212,10 @@
 .survey-footer-info {
     border-top: 1px solid #f3f2f2;
     padding: 14px 10px 14px 16px;
+}
+
+.article__container .survey-footer-info {
+    font-weight: 300;
 }
 
 .survey-footer {
