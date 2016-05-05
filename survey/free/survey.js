@@ -23,7 +23,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
         $('head').append('<link rel="stylesheet" href="https://opensource.mail.ru/survey/free/survey.css" type="text/css" />');
 
         var _SV = {
-            surveyId: 'auto-instagram',
+            surveyId: 'deti-free-instagram',
             questions: [
                 {
                     question: 'Вы пользуетесь Instagram?',
