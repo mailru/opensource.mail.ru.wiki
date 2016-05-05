@@ -41,6 +41,10 @@
     font-weight: 400;
 }
 
+.article__container .survey-question-compound-position {
+    font-weight: 300;
+}
+
 .survey-question {
     margin: 0;
     text-align: left;
@@ -101,6 +105,10 @@
     width: 100%;
 }
 
+.article__container .survey-radio {
+    font-weight: 300;
+}
+
 .survey-radio:focus, .survey-radio:hover, .survey-radio:active {
     box-shadow: none;
     border-color: #a2aab3;
@@ -126,6 +134,11 @@
     display: block;
     line-height: normal;
     margin: 0 16px 0 48px
+}
+
+.article__container .survey-answer {
+    font-weight: 300;
+    margin-top: 2px;
 }
 
 .survey-link, .survey-link:hover, .survey-link:active, .survey-link:visited {
