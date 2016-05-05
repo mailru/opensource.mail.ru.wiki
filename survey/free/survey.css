@@ -214,6 +214,10 @@
     padding: 14px 10px 14px 16px;
 }
 
+.article__container .survey-footer-info {
+    font-weight: 300;
+}
+
 .survey-footer {
     display: block;
     background-color: #f3f2f2;
