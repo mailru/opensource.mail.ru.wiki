@@ -35,7 +35,7 @@
     margin-bottom: 8px;
     color: #757575;
     /*font-size: 14px;*/
-    font-weight: 400;
+    font-weight: 300;
 }
 
 .survey-question {
@@ -121,8 +121,9 @@
 
 .survey-answer {
     display: block;
+    font-weight: 300;
     line-height: normal;
-    margin: 2px 16px 0 48px
+    margin: 2px 16px 0 48px;
 }
 
 .survey-link, .survey-link:hover, .survey-link:active, .survey-link:visited {
