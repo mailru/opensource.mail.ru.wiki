@@ -20,7 +20,7 @@ _tmr.push({id: "2768115", type: "pageView", start: (new Date()).getTime()});
 })(document, window, "topmailru-code");
 
 (function($) {
-    $('head').append('<link rel="stylesheet" href="https://opensource.mail.ru/survey/free-insta/survey.css" type="text/css" />');
+    $('head').append('<link rel="stylesheet" href="https://opensource.mail.ru/survey/auto-insta/survey.css" type="text/css" />');
 
     var _SV = {
         surveyId: 'free-insta_test',
