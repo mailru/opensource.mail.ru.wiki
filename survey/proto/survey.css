@@ -1,0 +1,165 @@
+#survey {
+    padding: 0;
+    background-color: #fff;
+    border: 1px solid #f3f2f2;
+    overflow: hidden;
+    font-weight: 400;
+}
+
+#survey .survey-header {
+    background: #65b9ee;
+    color: #fff;
+    text-align: left;
+    font-weight: 400;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+#survey .survey-content {
+    margin: 0 auto;
+    background-color: #fff;
+    border: none;
+    position: relative;
+}
+
+#survey .survey-question-compound-c {
+    margin: 14px 16px 16px;
+}
+
+#survey .survey-question-compound-position {
+    margin-bottom: 8px;
+    color: #757575;
+    font-weight: 400;
+}
+
+#survey .survey-question-text {
+    margin: 0;
+    text-align: left;
+    line-height: normal;
+    color: rgba(0, 0, 0, 0.87);
+    padding: 0 16px 12px
+}
+
+#survey .survey-body {
+    margin-bottom: 14px;
+}
+
+#survey .survey-end {
+    margin: 30px 16px;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+#survey .checkbox {
+    display: block;
+    cursor: pointer;
+    height: auto;
+    padding: 16px 16px 14px 16px;
+    margin: 0;
+    border-radius: 0;
+    border: none;
+    background: none;
+    filter: none;
+    text-align: left;
+    text-decoration: none;
+    color: #000;
+    text-transform: none;
+    outline-style: none;
+    -moz-box-sizing: none;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+}
+
+#survey .checkbox:focus, #survey .checkbox:hover, #survey .checkbox:active {
+    box-shadow: none;
+    border-color: #a2aab3;
+    background: #f3f3f3;
+    text-decoration: none;
+    -webkit-box-shadow: none;
+}
+
+#survey.checkbox:focus .checkbox__field,
+#survey.checkbox:hover .checkbox__field,
+#survey.checkbox:active .checkbox__field {
+    color: #fff;
+}
+
+#survey .checkbox__html {
+    margin-top: 2px
+}
+
+#survey .checkbox__field_dot:after {
+    background: #000 !important;
+    -webkit-transition: none !important;
+    -moz-transition: none !important;;
+    -o-transition: none !important;;
+    -ms-transition: none !important;;
+    transition: none !important;;
+}
+
+#survey .survey-multichoice-submit {
+    padding: 16px 16px 14px 16px;
+}
+
+#survey .button {
+    padding: 0 15px;
+    line-height: 40px;
+    -webkit-border-radius: 4px;
+    border-radius: 4px;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+}
+
+#survey .button:hover {
+    -webkit-box-shadow: none;
+    box-shadow: none;
+}
+
+#survey .button:hover:after {
+    -webkit-box-shadow: none;
+    box-shadow: none;
+}
+
+#survey .button__text {
+    position: relative;
+    z-index: 3;
+}
+
+#survey .survey-link, #survey .survey-link:hover, #survey .survey-link:active, #survey .survey-link:visited {
+    text-decoration: none;
+    float: right;
+    color: #2196f3;
+    padding: 0 16px;
+    line-height: 48px;
+    font-weight: 500
+}
+
+#survey .survey-footer-info {
+    border-top: 1px solid #f3f2f2;
+    padding: 14px 10px 14px 16px;
+}
+
+#survey .survey-footer {
+    display: block;
+    border-top: 1px solid #f3f2f2;
+    background-color: #f3f2f2;
+    height: 48px;
+    line-height: 48px;
+    overflow: hidden
+}
+
+#survey .survey-footer-logo {
+    float: left;
+    width: 100px;
+    height: 21px;
+    margin: 12px 0 0 16px;
+    opacity: 0.5;
+    background-size: 100% 100%;
+    background-image: url("../footer-logo.png");
+}
+
+@media only screen and (-webkit-min-device-pixel-ratio: 2), only screen and (min--moz-device-pixel-ratio: 2), only screen and (-o-min-device-pixel-ratio: 2/1), only screen and (min-device-pixel-ratio: 2), only screen and (min-resolution: 192dpi), only screen and (min-resolution: 2dppx) {
+    #survey .survey-footer-logo {
+        background-image: url("../footer-logo@2x.png");
+    }
+}
