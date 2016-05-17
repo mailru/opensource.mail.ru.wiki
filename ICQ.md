@@ -2,9 +2,8 @@
 
 ![](/uploads/mailru-agent-notifications.png)
 
-Приложение можно скачать в [Google Play](http://app.appsflyer.com/com.icq.mobile.client?pid=icq_site) и [App Store](http://app.appsflyer.com/id302707408?pid=icq_site), а также на [официальном сайте](https://icq.com).
-
 Исходный код клиентов для Windows, MacOS и Linux является открытым и распространяется под Apache Public License 2.0.
 
 ## Ссылки
 * [Репозиторий на GitHub](https://github.com/mailru/icqdesktop)
+* [Официальный сайт](https://icq.com)
