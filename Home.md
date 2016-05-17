@@ -4,6 +4,10 @@
 
 <div class="mailru-projects-container">
     <div>
+        <h3><a class="internal present" href="/ICQ">ICQ</a></h3>
+        <p>Клиент мессенджера для всех популярных мобильных и десктопных платформ.</p>
+    </div>
+    <div>
         <h3><a class="internal present" href="/MAPS.ME">MAPS.ME</a></h3>
         <p>Мультиплатформенное приложение для быстрых офлайновых карт из данных OpenStreetMap.</p>
     </div>
