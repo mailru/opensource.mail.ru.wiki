@@ -133,7 +133,7 @@
     };
 
     // Ждем загрузки всего контента, так как jQuery подключается ниже
-    window.addEventListener('DOMContentLoaded', function() {
+    addEventListener(window, 'DOMContentLoaded', function() {
         if (!hasClass(document.getElementsByTagName('html'), 'cpf-touch'))
             _SV.initSurvey();
     });
