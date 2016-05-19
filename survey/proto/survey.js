@@ -43,27 +43,26 @@
             var checkEls = nextQuestionEl.querySelectorAll('.survey-multichoice .survey-choice-row input');
             for (var i = 0; i < checkEls.length; i++) {
                 addEventListener(checkEls[i], 'change', function() {
+                    var re = new RegExp('(^|\\s)selected(\\s|$)', 'g');
+                    this.parentNode.className = this.parentNode.className.replace(re, '$1').replace(/\s+/g, ' ').replace(/(^ | $)/g, '');
                     if (this.checked)
                         this.parentNode.className += ' selected';
-                    else {
-                        var re = new RegExp('(^|\\s)selected(\\s|$)', 'g')
-                        this.parentNode.className = this.parentNode.className.replace(re, '$1').replace(/\s+/g, ' ').replace(/(^ | $)/g, '');
-                    }
                 });
                 if (document.querySelectorAll('.ie.ie8').length)
                     addEventListener(checkEls[i], 'click', function() {
+                        var re = new RegExp('(^|\\s)selected(\\s|$)', 'g');
+                        this.parentNode.className = this.parentNode.className.replace(re, '$1').replace(/\s+/g, ' ').replace(/(^ | $)/g, '');
                         if (this.checked)
                             this.parentNode.className += ' selected';
-                        else {
-                            var re = new RegExp('(^|\\s)selected(\\s|$)', 'g')
-                            this.parentNode.className = this.parentNode.className.replace(re, '$1').replace(/\s+/g, ' ').replace(/(^ | $)/g, '');
-                        }
                     });
             }
 
             var radioEls = nextQuestionEl.querySelectorAll('.survey-singlechoice .survey-choice-row input');
-            for (var i = 0; i < radioEls.length; i++)
+            for (var i = 0; i < radioEls.length; i++) {
                 addEventListener(radioEls[i], 'change', _SV.handleAnswer);
+                if (document.querySelectorAll('.ie.ie8').length)
+                    addEventListener(radioEls[i], 'click', _SV.handleAnswer);
+            }
         },
         handleAnswer: function() {
             var currentQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + _SV.currentQuestionId);
