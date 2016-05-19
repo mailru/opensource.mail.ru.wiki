@@ -54,7 +54,7 @@
             for (var i = 0; i < checkedEls.length; i++)
                 if (checkedEls[i].checked) {
                     answers.push(+checkedEls[i].value);
-                    isEnd = !!checkedEls[i].getAttribute('data-is-end');
+                    isEnd = checkedEls[i].getAttribute('data-is-end') === 'True';
                 }
             _SV.sendAnswer(_SV.currentQuestionId, answers);
             if (isEnd)
@@ -111,8 +111,9 @@
             pixelNode.style.width = 0;
             pixelNode.style.height = 0;
             pixelNode.style.position = 'absolute';
+            pixelNode.style.left = '-10000px';
             pixelNode.alt = '';
-            _SV.surveyEl.appendChild(pixelNode);
+            document.body.appendChild(pixelNode);
         },
         // отображает опрос и скрывает содержимое лежащее ниже опроса
         initSurvey: function() {

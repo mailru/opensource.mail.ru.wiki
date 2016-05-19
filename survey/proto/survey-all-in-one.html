@@ -308,10 +308,11 @@
                             surveyEndEl.style.display = 'block';
                         //пиксель клик
                         var pixelNode = document.createElement('img');
-                        pixelNode.src = 'https://rs.mail.ru/sb%ID.gif';
+                        pixelNode.src = 'https://rs.mail.ru/sb%ID.gif'.indexOf('%') > -1 ? 'https://rs.mail.ru/sb1.gif' : 'https://rs.mail.ru/sb%ID.gif';
                         pixelNode.style.width = 0;
                         pixelNode.style.height = 0;
                         pixelNode.style.position = 'absolute';
+                        pixelNode.style.left = '-10000px';
                         pixelNode.alt = '';
                         _SV.surveyEl.appendChild(pixelNode);
                     },
