@@ -5,6 +5,10 @@
         }, 9) : f()
     }
 
+    function hasClass(elem, className) {
+        return new RegExp(' ' + className + ' ').test(' ' + elem.className + ' ');
+    }
+
     function addEventListener(el, event, handler) {
         if (el)
             if (el.attachEvent)
@@ -54,6 +58,15 @@
                         this.parentNode.className = this.parentNode.className.replace(re, '$1').replace(/\s+/g, ' ').replace(/(^ | $)/g, '');
                     }
                 });
+                if (hasClass(document.getElementsByTagName('html'), 'ie8'))
+                    addEventListener(checkEls[i], 'click', function() {
+                        if (this.checked)
+                            this.parentNode.className += ' selected';
+                        else {
+                            var re = new RegExp('(^|\\s)selected(\\s|$)', 'g')
+                            this.parentNode.className = this.parentNode.className.replace(re, '$1').replace(/\s+/g, ' ').replace(/(^ | $)/g, '');
+                        }
+                    });
             }
 
             var radioEls = nextQuestionEl.querySelectorAll('.survey-singlechoice .survey-choice-row input');
