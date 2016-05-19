@@ -200,6 +200,10 @@
         </style>
         <script type="text/javascript">
             (function() {
+                function ready(f) {
+                    /in/.test(document.readyState) ? setTimeout('ready(' + f + ')', 9) : f()
+                }
+
                 function addEventListener(el, event, handler) {
                     if (el)
                         if (el.attachEvent)
@@ -339,10 +343,16 @@
                 };
 
                 // Ждем загрузки всего контента, так как jQuery подключается ниже
-                addEventListener(window, 'DOMContentLoaded', function() {
-                    if (!hasClass(document.getElementsByTagName('html'), 'cpf-touch'))
-                        _SV.initSurvey();
-                });
+                if (window.attachEvent)
+                    ready(function() {
+                        if (!hasClass(document.getElementsByTagName('html'), 'cpf-touch'))
+                            _SV.initSurvey();
+                    })
+                else
+                    addEventListener(window, 'DOMContentLoaded', function() {
+                        if (!hasClass(document.getElementsByTagName('html'), 'cpf-touch'))
+                            _SV.initSurvey();
+                    });
             })(window);
         </script>
         <div id="survey" data-poll-id="123123123" data-age="25" data-gender="m" data-region="77" data-first="123">

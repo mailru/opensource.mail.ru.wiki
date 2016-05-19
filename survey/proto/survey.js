@@ -1,4 +1,8 @@
 (function() {
+    function ready(f) {
+        /in/.test(document.readyState) ? setTimeout('ready(' + f + ')', 9) : f()
+    }
+
     function addEventListener(el, event, handler) {
         if (el)
             if (el.attachEvent)
