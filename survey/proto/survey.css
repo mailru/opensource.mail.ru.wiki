@@ -97,6 +97,17 @@
     background-image: url('//www.google.com/insights/consumersurveys/static/2x_web_ic_radio_button_on_grey600_24dp.png');
 }
 
+.ie.ie8 #survey .survey-singlechoice .survey-choice-row label:before {
+    background-image: url('https://www.gstatic.com/images/icons/material/system/1x/radio_button_off_grey600_24dp.png')
+}
+
+.ie.ie8 #survey .survey-singlechoice .survey-choice-row:hover label:before,
+.ie.ie8 #survey .survey-singlechoice .survey-choice-row:active label:before,
+.ie.ie8 #survey .survey-singlechoice .survey-choice-row:focus label:before,
+.ie.ie8 #survey .survey-singlechoice .survey-choice-row.selected label:before {
+    background-image: url('https://www.gstatic.com/images/icons/material/system/1x/radio_button_on_grey600_24dp.png')
+}
+
 #survey .survey-multichoice label:before {
     content: '';
     position: absolute;
@@ -111,6 +122,14 @@
 
 #survey .survey-multichoice .survey-choice-row.selected label:before {
     background-image: url('//www.google.com/insights/consumersurveys/static/2x_web_ic_check_box_grey600_24dp.png');
+}
+
+.ie.ie8 #survey .survey-multichoice label:before {
+    background-image: url('https://www.gstatic.com/images/icons/material/system/1x/check_box_outline_blank_grey600_24dp.png')
+}
+
+.ie.ie8 #survey .survey-multichoice .survey-choice-row.selected label:before {
+    background-image: url('https://www.gstatic.com/images/icons/material/system/1x/check_box_grey600_24dp.png')
 }
 
 #survey .button {
