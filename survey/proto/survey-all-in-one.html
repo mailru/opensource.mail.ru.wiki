@@ -255,7 +255,7 @@
                         for (var i = 0; i < checkedEls.length; i++)
                             if (checkedEls[i].checked) {
                                 answers.push(+checkedEls[i].value);
-                                isEnd = !!checkedEls[i].getAttribute('data-is-end');
+                                isEnd = checkedEls[i].getAttribute('data-is-end') === 'True';
                             }
                         _SV.sendAnswer(_SV.currentQuestionId, answers);
                         if (isEnd)

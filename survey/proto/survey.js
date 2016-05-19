@@ -8,7 +8,9 @@
     function addEventListener(el, event, handler) {
         if (el)
             if (el.attachEvent)
-                el.attachEvent('on' + event, handler);
+                el.attachEvent('on' + event, el == window ? handler : function() {
+                    handler.call(el)
+                });
             else if (el.addEventListener)
                 el.addEventListener(event, handler, true);
     }
@@ -42,19 +44,31 @@
 
             addEventListener(nextQuestionEl.querySelector('.survey-multichoice-submit .button'), 'click', _SV.handleAnswer);
 
-            var radioEls = nextQuestionEl.querySelectorAll('.survey-singlechoice .checkbox__real');
+            var checkEls = nextQuestionEl.querySelectorAll('.survey-multichoice .survey-choice-row input');
+            for (var i = 0; i < checkEls.length; i++) {
+                addEventListener(checkEls[i], 'change', function() {
+                    if (this.checked)
+                        this.parentNode.className += ' selected';
+                    else {
+                        var re = new RegExp('(^|\\s)selected(\\s|$)', 'g')
+                        this.parentNode.className = this.parentNode.className.replace(re, '$1').replace(/\s+/g, ' ').replace(/(^ | $)/g, '');
+                    }
+                });
+            }
+
+            var radioEls = nextQuestionEl.querySelectorAll('.survey-singlechoice .survey-choice-row input');
             for (var i = 0; i < radioEls.length; i++)
                 addEventListener(radioEls[i], 'change', _SV.handleAnswer);
         },
         handleAnswer: function() {
             var currentQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + _SV.currentQuestionId);
-            var checkedEls = currentQuestionEl.querySelectorAll('.checkbox__real');
+            var inputEls = currentQuestionEl.querySelectorAll('input');
             var answers = [];
             var isEnd = false;
-            for (var i = 0; i < checkedEls.length; i++)
-                if (checkedEls[i].checked) {
-                    answers.push(+checkedEls[i].value);
-                    isEnd = checkedEls[i].getAttribute('data-is-end') === 'True';
+            for (var i = 0; i < inputEls.length; i++)
+                if (inputEls[i].checked) {
+                    answers.push(+inputEls[i].value);
+                    isEnd = inputEls[i].getAttribute('data-is-end') === 'True';
                 }
             _SV.sendAnswer(_SV.currentQuestionId, answers);
             if (isEnd)
@@ -107,13 +121,13 @@
                 surveyEndEl.style.display = 'block';
             //пиксель клик
             var pixelNode = document.createElement('img');
-            pixelNode.src = 'https://rs.mail.ru/sb%ID.gif';
+            pixelNode.src = 'https://rs.mail.ru/sb%ID.gif'.indexOf('%') > -1 ? 'https://rs.mail.ru/sb1.gif' : 'https://rs.mail.ru/sb%ID.gif';
             pixelNode.style.width = 0;
             pixelNode.style.height = 0;
             pixelNode.style.position = 'absolute';
             pixelNode.style.left = '-10000px';
             pixelNode.alt = '';
-            document.body.appendChild(pixelNode);
+            _SV.surveyEl.appendChild(pixelNode);
         },
         // отображает опрос и скрывает содержимое лежащее ниже опроса
         initSurvey: function() {

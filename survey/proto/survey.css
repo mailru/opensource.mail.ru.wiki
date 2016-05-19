@@ -50,55 +50,67 @@
     font-weight: 400;
 }
 
-#survey .checkbox {
-    display: block;
+#survey .survey-choice-row {
     cursor: pointer;
-    height: auto;
-    padding: 16px 16px 14px 16px;
-    margin: 0;
-    border-radius: 0;
-    border: none;
-    background: none;
-    filter: none;
     text-align: left;
-    text-decoration: none;
-    color: #000;
-    text-transform: none;
-    outline-style: none;
-    -moz-box-sizing: none;
-    -webkit-box-shadow: none;
-    box-shadow: none;
+    padding: 0 16px;
 }
 
-#survey .checkbox:focus, #survey .checkbox:hover, #survey .checkbox:active {
-    box-shadow: none;
-    border-color: #a2aab3;
+#survey .survey-choice-row:focus, #survey .survey-choice-row:hover, #survey .survey-choice-row:active {
     background: #f3f3f3;
-    text-decoration: none;
-    -webkit-box-shadow: none;
 }
 
-#survey.checkbox:focus .checkbox__field,
-#survey.checkbox:hover .checkbox__field,
-#survey.checkbox:active .checkbox__field {
-    color: #fff;
+#survey .survey-choice-row input {
+    -webkit-appearance: none;
+    outline: none;
+    position: absolute;
+    height: 0;
+    opacity: 0;
+    margin: 0 8px 0 0;
 }
 
-#survey .checkbox__html {
-    margin-top: 2px
+#survey .survey-choice-row label {
+    cursor: pointer;
+    display: block;
+    margin-left: 32px;
+    padding: 15px 0;
+    position: relative;
 }
 
-#survey .checkbox__field_dot:after {
-    background: #000 !important;
-    -webkit-transition: none !important;
-    -moz-transition: none !important;;
-    -o-transition: none !important;;
-    -ms-transition: none !important;;
-    transition: none !important;;
+#survey .survey-singlechoice .survey-choice-row label:before {
+    cursor: pointer;
+    content: '';
+    position: absolute;
+    display: block;
+    margin-left: -32px;
+    margin-top: -4px;
+    width: 24px;
+    height: 24px;
+    background-image: url('//www.google.com/insights/consumersurveys/static/2x_web_ic_radio_button_off_grey600_24dp.png');
+    background-size: 100% 100%;
 }
 
-#survey .survey-multichoice-submit {
-    padding: 16px 16px 14px 16px;
+#survey .survey-singlechoice .survey-choice-row:hover label:before,
+#survey .survey-singlechoice .survey-choice-row:active label:before,
+#survey .survey-singlechoice .survey-choice-row:focus label:before,
+#survey .survey-singlechoice .survey-choice-row.selected label:before {
+    background-image: url('//www.google.com/insights/consumersurveys/static/2x_web_ic_radio_button_on_grey600_24dp.png');
+}
+
+#survey .survey-multichoice label:before {
+    content: '';
+    position: absolute;
+    display: block;
+    margin-left: -32px;
+    margin-top: -4px;
+    width: 24px;
+    height: 24px;
+    background-image: url('//www.google.com/insights/consumersurveys/static/2x_web_ic_check_box_outline_blank_grey600_24dp.png');
+    background-size: 100% 100%;
+}
+
+#survey .survey-multichoice .survey-choice-row.selected label:before {
+    background-image: url('//www.google.com/insights/consumersurveys/static/2x_web_ic_check_box_grey600_24dp.png');
 }
 
 #survey .button {
