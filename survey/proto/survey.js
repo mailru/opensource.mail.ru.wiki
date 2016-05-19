@@ -5,10 +5,6 @@
         }, 9) : f()
     }
 
-    function hasClass(elem, className) {
-        return new RegExp(' ' + className + ' ').test(' ' + elem.className + ' ');
-    }
-
     function addEventListener(el, event, handler) {
         if (el)
             if (el.attachEvent)
@@ -25,10 +21,6 @@
                 el.detachEvent('on' + event, handler);
             else if (el.removeEventListener)
                 el.removeEventListener(event, handler);
-    }
-
-    function hasClass(el, selector) {
-        return el.className && (" " + el.className + " ").replace(/[\n\t\r]/g, " ").indexOf(" " + selector + " ") > -1;
     }
 
     var _SV = {
@@ -58,7 +50,7 @@
                         this.parentNode.className = this.parentNode.className.replace(re, '$1').replace(/\s+/g, ' ').replace(/(^ | $)/g, '');
                     }
                 });
-                if (hasClass(document.getElementsByTagName('html'), 'ie8'))
+                if (document.querySelectorAll('.ie.ie8').length)
                     addEventListener(checkEls[i], 'click', function() {
                         if (this.checked)
                             this.parentNode.className += ' selected';
@@ -144,6 +136,9 @@
         },
         // отображает опрос и скрывает содержимое лежащее ниже опроса
         initSurvey: function() {
+            if (document.querySelectorAll('.cpf-touch').length)
+                return;
+
             _SV.surveyEl = document.getElementById('survey');
             _SV.user = _SV.getCookie('VID');
             _SV.poll = _SV.surveyEl.getAttribute('data-poll-id');
@@ -170,13 +165,7 @@
 
     // Ждем загрузки всего контента, так как jQuery подключается ниже
     if (window.attachEvent)
-        ready(function() {
-            if (!hasClass(document.getElementsByTagName('html'), 'cpf-touch'))
-                _SV.initSurvey();
-        })
+        ready(_SV.initSurvey);
     else
-        addEventListener(window, 'DOMContentLoaded', function() {
-            if (!hasClass(document.getElementsByTagName('html'), 'cpf-touch'))
-                _SV.initSurvey();
-        });
+        addEventListener(window, 'DOMContentLoaded', _SV.initSurvey);
 })(window);
