@@ -1,6 +1,8 @@
 (function() {
     function ready(f) {
-        /in/.test(document.readyState) ? setTimeout('ready(' + f + ')', 9) : f()
+        /in/.test(document.readyState) ? setTimeout(function() {
+            ready(f)
+        }, 9) : f()
     }
 
     function addEventListener(el, event, handler) {
@@ -105,9 +107,11 @@
                 surveyEndEl.style.display = 'block';
             //пиксель клик
             var pixelNode = document.createElement('img');
-            pixelNode.setAttribute('src', 'https://rs.mail.ru/sb%ID.gif');
-            pixelNode.setAttribute('style', 'width:0;height:0;position:absolute;');
-            pixelNode.setAttribute('alt', '');
+            pixelNode.src = 'https://rs.mail.ru/sb%ID.gif';
+            pixelNode.style.width = 0;
+            pixelNode.style.height = 0;
+            pixelNode.style.position = 'absolute';
+            pixelNode.alt = '';
             _SV.surveyEl.appendChild(pixelNode);
         },
         // отображает опрос и скрывает содержимое лежащее ниже опроса
@@ -137,8 +141,14 @@
     };
 
     // Ждем загрузки всего контента, так как jQuery подключается ниже
-    addEventListener(window, 'DOMContentLoaded', function() {
-        if (!hasClass(document.getElementsByTagName('html'), 'cpf-touch'))
-            _SV.initSurvey();
-    });
+    if (window.attachEvent)
+        ready(function() {
+            if (!hasClass(document.getElementsByTagName('html'), 'cpf-touch'))
+                _SV.initSurvey();
+        })
+    else
+        addEventListener(window, 'DOMContentLoaded', function() {
+            if (!hasClass(document.getElementsByTagName('html'), 'cpf-touch'))
+                _SV.initSurvey();
+        });
 })(window);

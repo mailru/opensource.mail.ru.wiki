@@ -209,9 +209,7 @@
                 function addEventListener(el, event, handler) {
                     if (el)
                         if (el.attachEvent)
-                            el.attachEvent('on' + event, el != window ? function() {
-                                handler.call(el)
-                            } : handler);
+                            el.attachEvent('on' + event, handler);
                         else if (el.addEventListener)
                             el.addEventListener(event, handler, true);
                 }
@@ -231,7 +229,7 @@
                 var _SV = {
                     showQuestion: function(questionId) {
                         var currentQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + _SV.currentQuestionId);
-                        currentQuestionEl && (currentQuestionEl.style.display = 'none');
+                        currentQuestionEl && (currentQuestionEl.parentElement.removeChild(currentQuestionEl));
                         var nextQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + questionId);
                         if (!nextQuestionEl) {
                             _SV.endSurvey();
@@ -243,32 +241,29 @@
                         else
                             nextQuestionEl.style.display = 'block';
 
-                        addEventListener(nextQuestionEl.querySelector('.survey-multichoice-submit .button'), 'click', function() {
-                            var currentQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + _SV.currentQuestionId);
-                            var checkedEls = currentQuestionEl.querySelectorAll('.checkbox__real');
-                            var answers = [];
-                            for (var i = 0; i < checkedEls.length; i++)
-                                if (checkedEls[i].checked)
-                                    answers.push(+checkedEls[i].value);
+                        addEventListener(nextQuestionEl.querySelector('.survey-multichoice-submit .button'), 'click', _SV.handleAnswer);
 
-                            _SV.sendAnswer(_SV.currentQuestionId, answers);
-                            _SV.showQuestion(currentQuestionEl.getAttribute('data-next'));
-                        });
-                        var radioEls = nextQuestionEl.querySelectorAll('.survey-singlechoice .checkbox_radio');
-
+                        var radioEls = nextQuestionEl.querySelectorAll('.survey-singlechoice .checkbox__real');
                         for (var i = 0; i < radioEls.length; i++)
-                            addEventListener(radioEls[i], 'click', function(e) {
-                                e.preventDefault();
-                                var currentQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + _SV.currentQuestionId);
-
-                                _SV.sendAnswer(currentQuestionEl.getAttribute('data-id'), [+this.getAttribute('data-index')]);
-                                if (this.getAttribute('data-is-end'))
-                                    _SV.endSurvey();
-                                else
-                                    _SV.showQuestion(currentQuestionEl.getAttribute('data-next'));
-                            });
+                            addEventListener(radioEls[i], 'change', _SV.handleAnswer);
                     },
-                    sendAnswer: function(quenstionId, answers) {
+                    handleAnswer: function() {
+                        var currentQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + _SV.currentQuestionId);
+                        var checkedEls = currentQuestionEl.querySelectorAll('.checkbox__real');
+                        var answers = [];
+                        var isEnd = false;
+                        for (var i = 0; i < checkedEls.length; i++)
+                            if (checkedEls[i].checked) {
+                                answers.push(+checkedEls[i].value);
+                                isEnd = !!checkedEls[i].getAttribute('data-is-end');
+                            }
+                        _SV.sendAnswer(_SV.currentQuestionId, answers);
+                        if (isEnd)
+                            _SV.endSurvey();
+                        else
+                            _SV.showQuestion(currentQuestionEl.getAttribute('data-next'));
+                    },
+                    sendAnswer: function(questionId, answers) {
                         var xhr = new XMLHttpRequest();
                         xhr.open('post', '/surveys/answer', true);
                         xhr.setRequestHeader('Content-Type', 'application/json');
@@ -278,7 +273,7 @@
                             user: _SV.user,
                             region: _SV.region,
                             poll: _SV.poll,
-                            question: quenstionId,
+                            question: questionId,
                             answers: answers,
                             response_time: _SV.timer ? new Date().getTime() - _SV.timer : 0
                         }));
@@ -313,15 +308,17 @@
                             surveyEndEl.style.display = 'block';
                         //пиксель клик
                         var pixelNode = document.createElement('img');
-                        pixelNode.setAttribute('src', 'https://rs.mail.ru/sb%ID.gif');
-                        pixelNode.setAttribute('style', 'width:0;height:0;position:absolute;');
-                        pixelNode.setAttribute('alt', '');
+                        pixelNode.src = 'https://rs.mail.ru/sb%ID.gif';
+                        pixelNode.style.width = 0;
+                        pixelNode.style.height = 0;
+                        pixelNode.style.position = 'absolute';
+                        pixelNode.alt = '';
                         _SV.surveyEl.appendChild(pixelNode);
                     },
                     // отображает опрос и скрывает содержимое лежащее ниже опроса
                     initSurvey: function() {
                         _SV.surveyEl = document.getElementById('survey');
-                        _SV.user = this.getCookie('VID');
+                        _SV.user = _SV.getCookie('VID');
                         _SV.poll = _SV.surveyEl.getAttribute('data-poll-id');
                         _SV.gender = _SV.surveyEl.getAttribute('data-gender');
                         _SV.age = _SV.surveyEl.getAttribute('data-age');
