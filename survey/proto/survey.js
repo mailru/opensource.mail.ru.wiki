@@ -38,31 +38,27 @@
             else
                 nextQuestionEl.style.display = 'block';
 
-            addEventListener(nextQuestionEl.querySelector('.survey-multichoice-submit .button'), 'click', _SV.handleAnswer);
+            addEventListener(nextQuestionEl.querySelector('.survey-multichoice-submit'), 'click', _SV.handleAnswer);
 
             var checkEls = nextQuestionEl.querySelectorAll('.survey-multichoice .survey-choice-row input');
             for (var i = 0; i < checkEls.length; i++) {
-                addEventListener(checkEls[i], 'change', function() {
-                    var re = new RegExp('(^|\\s)selected(\\s|$)', 'g');
-                    this.parentNode.className = this.parentNode.className.replace(re, '$1').replace(/\s+/g, ' ').replace(/(^ | $)/g, '');
-                    if (this.checked)
-                        this.parentNode.className += ' selected';
-                });
+                addEventListener(checkEls[i], 'change', _SV.handleCheckboxChange);
                 if (document.querySelectorAll('.ie.ie8').length)
-                    addEventListener(checkEls[i], 'click', function() {
-                        var re = new RegExp('(^|\\s)selected(\\s|$)', 'g');
-                        this.parentNode.className = this.parentNode.className.replace(re, '$1').replace(/\s+/g, ' ').replace(/(^ | $)/g, '');
-                        if (this.checked)
-                            this.parentNode.className += ' selected';
-                    });
+                    addEventListener(checkEls[i], 'click', _SV.handleCheckboxChange);
             }
 
             var radioEls = nextQuestionEl.querySelectorAll('.survey-singlechoice .survey-choice-row input');
-            for (var i = 0; i < radioEls.length; i++) {
-                addEventListener(radioEls[i], 'change', _SV.handleAnswer);
+            for (var j = 0; j < radioEls.length; j++) {
+                addEventListener(radioEls[j], 'change', _SV.handleAnswer);
                 if (document.querySelectorAll('.ie.ie8').length)
                     addEventListener(radioEls[i], 'click', _SV.handleAnswer);
             }
+        },
+        handleCheckboxChange: function() {
+            var re = new RegExp('(^|\\s)selected(\\s|$)', 'g');
+            this.parentNode.className = this.parentNode.className.replace(re, '$1').replace(/\s+/g, ' ').replace(/(^ | $)/g, '');
+            if (this.checked)
+                this.parentNode.className += ' selected';
         },
         handleAnswer: function() {
             var currentQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + _SV.currentQuestionId);
@@ -133,7 +129,6 @@
             pixelNode.alt = '';
             _SV.surveyEl.appendChild(pixelNode);
         },
-        // отображает опрос и скрывает содержимое лежащее ниже опроса
         initSurvey: function() {
             if (document.querySelectorAll('.cpf-touch').length)
                 return;
@@ -148,7 +143,7 @@
             _SV.showQuestion(_SV.surveyEl.getAttribute('data-first'));
             //кнопка "Что это такое?"
             addEventListener(_SV.surveyEl.querySelector('.survey-link'), 'click', function(e) {
-                e.preventDefault();
+                e.preventDefault ? e.preventDefault() : (e.returnValue = false);
                 var footerInfoEl = _SV.surveyEl.querySelector('.survey-footer-info');
                 if (window.$)
                     window.$(footerInfoEl).slideDown(250);
@@ -162,7 +157,7 @@
         }
     };
 
-    // Ждем загрузки всего контента, так как jQuery подключается ниже
+    // Ждем загрузки всего контента
     if (window.attachEvent)
         ready(_SV.initSurvey);
     else

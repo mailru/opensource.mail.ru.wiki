@@ -86,7 +86,7 @@
     margin-top: -4px;
     width: 24px;
     height: 24px;
-    background-image: url('//www.google.com/insights/consumersurveys/static/2x_web_ic_radio_button_off_grey600_24dp.png');
+    background-image: url('2x_radiobutton_off.png');
     background-size: 100% 100%;
 }
 
@@ -94,18 +94,18 @@
 #survey .survey-singlechoice .survey-choice-row:active label:before,
 #survey .survey-singlechoice .survey-choice-row:focus label:before,
 #survey .survey-singlechoice .survey-choice-row.selected label:before {
-    background-image: url('//www.google.com/insights/consumersurveys/static/2x_web_ic_radio_button_on_grey600_24dp.png');
+    background-image: url('2x_radiobutton_on.png');
 }
 
 .ie.ie8 #survey .survey-singlechoice .survey-choice-row label:before {
-    background-image: url('https://www.gstatic.com/images/icons/material/system/1x/radio_button_off_grey600_24dp.png')
+    background-image: url('1x_radiobutton_off.png')
 }
 
 .ie.ie8 #survey .survey-singlechoice .survey-choice-row:hover label:before,
 .ie.ie8 #survey .survey-singlechoice .survey-choice-row:active label:before,
 .ie.ie8 #survey .survey-singlechoice .survey-choice-row:focus label:before,
 .ie.ie8 #survey .survey-singlechoice .survey-choice-row.selected label:before {
-    background-image: url('https://www.gstatic.com/images/icons/material/system/1x/radio_button_on_grey600_24dp.png')
+    background-image: url('1x_radiobutton_on.png')
 }
 
 #survey .survey-multichoice label:before {
@@ -116,44 +116,55 @@
     margin-top: -4px;
     width: 24px;
     height: 24px;
-    background-image: url('//www.google.com/insights/consumersurveys/static/2x_web_ic_check_box_outline_blank_grey600_24dp.png');
+    background-image: url('2x_checkbox_off.png');
     background-size: 100% 100%;
 }
 
 #survey .survey-multichoice .survey-choice-row.selected label:before {
-    background-image: url('//www.google.com/insights/consumersurveys/static/2x_web_ic_check_box_grey600_24dp.png');
+    background-image: url('2x_checkbox_on.png');
 }
 
 .ie.ie8 #survey .survey-multichoice label:before {
-    background-image: url('https://www.gstatic.com/images/icons/material/system/1x/check_box_outline_blank_grey600_24dp.png')
+    background-image: url('1x_checkbox_off.png')
 }
 
 .ie.ie8 #survey .survey-multichoice .survey-choice-row.selected label:before {
-    background-image: url('https://www.gstatic.com/images/icons/material/system/1x/check_box_grey600_24dp.png')
+    background-image: url('1x_checkbox_on.png')
 }
 
-#survey .button {
-    padding: 0 15px;
-    line-height: 40px;
-    -webkit-border-radius: 4px;
-    border-radius: 4px;
-    -webkit-box-shadow: none;
-    box-shadow: none;
-}
-
-#survey .button:hover {
-    -webkit-box-shadow: none;
-    box-shadow: none;
-}
-
-#survey .button:hover:after {
-    -webkit-box-shadow: none;
-    box-shadow: none;
-}
-
-#survey .button__text {
+#survey .survey-multichoice-submit {
+    -webkit-border-radius: 3px;
+    border-radius: 3px;
+    display: inline-block;
+    cursor: pointer;
     position: relative;
-    z-index: 3;
+    vertical-align: middle;
+    outline: none;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    min-height: 40px;
+    margin: 14px 0 0 16px;
+    padding: 7px 15px;
+    text-align: center;
+    border: 1px solid #137cc7;
+    background: #168de2;
+    color: #fff;
+    line-height: 23px;
+}
+
+#survey .survey-multichoice-submit:active {
+    top: 1px;
+}
+
+#survey .survey-multichoice-submit__inner {
+    display: inline-block;
+    vertical-align: top;
+}
+
+#survey .survey-multichoice-submit__text {
+    vertical-align: middle;
+    display: inline-block;
 }
 
 #survey .survey-link, #survey .survey-link:hover, #survey .survey-link:active, #survey .survey-link:visited {
