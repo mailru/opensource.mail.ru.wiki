@@ -84,79 +84,121 @@
                 font-weight: 400;
             }
 
-            #survey .checkbox {
-                display: block;
+            #survey .survey-choice-row {
                 cursor: pointer;
-                height: auto;
-                padding: 16px 16px 14px 16px;
-                margin: 0;
-                border-radius: 0;
-                border: none;
-                background: none;
-                filter: none;
                 text-align: left;
-                text-decoration: none;
-                color: #000;
-                text-transform: none;
-                outline-style: none;
-                -moz-box-sizing: none;
-                -webkit-box-shadow: none;
-                box-shadow: none;
+                padding: 0 16px;
             }
 
-            #survey .checkbox:focus, #survey .checkbox:hover, #survey .checkbox:active {
-                box-shadow: none;
-                border-color: #a2aab3;
+            #survey .survey-choice-row:focus, #survey .survey-choice-row:hover, #survey .survey-choice-row:active {
                 background: #f3f3f3;
-                text-decoration: none;
-                -webkit-box-shadow: none;
             }
 
-            #survey.checkbox:focus .checkbox__field,
-            #survey.checkbox:hover .checkbox__field,
-            #survey.checkbox:active .checkbox__field {
-                color: #fff;
+            #survey .survey-choice-row input {
+                -webkit-appearance: none;
+                outline: none;
+                position: absolute;
+                height: 0;
+                opacity: 0;
+                margin: 0 8px 0 0;
             }
 
-            #survey .checkbox__html {
-                margin-top: 2px
+            #survey .survey-choice-row label {
+                cursor: pointer;
+                display: block;
+                margin-left: 32px;
+                padding: 15px 0;
+                position: relative;
             }
 
-            #survey .checkbox__field_dot:after {
-                background: #000 !important;
-                -webkit-transition: none !important;
-                -moz-transition: none !important;;
-                -o-transition: none !important;;
-                -ms-transition: none !important;;
-                transition: none !important;;
+            #survey .survey-singlechoice .survey-choice-row label:before {
+                cursor: pointer;
+                content: '';
+                position: absolute;
+                display: block;
+                margin-left: -32px;
+                margin-top: -4px;
+                width: 24px;
+                height: 24px;
+                background-image: url('2x_radiobutton_off.png');
+                background-size: 100% 100%;
+            }
+
+            #survey .survey-singlechoice .survey-choice-row:hover label:before,
+            #survey .survey-singlechoice .survey-choice-row:active label:before,
+            #survey .survey-singlechoice .survey-choice-row:focus label:before,
+            #survey .survey-singlechoice .survey-choice-row.selected label:before {
+                background-image: url('2x_radiobutton_on.png');
+            }
+
+            .ie.ie8 #survey .survey-singlechoice .survey-choice-row label:before {
+                background-image: url('1x_radiobutton_off.png')
+            }
+
+            .ie.ie8 #survey .survey-singlechoice .survey-choice-row:hover label:before,
+            .ie.ie8 #survey .survey-singlechoice .survey-choice-row:active label:before,
+            .ie.ie8 #survey .survey-singlechoice .survey-choice-row:focus label:before,
+            .ie.ie8 #survey .survey-singlechoice .survey-choice-row.selected label:before {
+                background-image: url('1x_radiobutton_on.png')
+            }
+
+            #survey .survey-multichoice label:before {
+                content: '';
+                position: absolute;
+                display: block;
+                margin-left: -32px;
+                margin-top: -4px;
+                width: 24px;
+                height: 24px;
+                background-image: url('2x_checkbox_off.png');
+                background-size: 100% 100%;
+            }
+
+            #survey .survey-multichoice .survey-choice-row.selected label:before {
+                background-image: url('2x_checkbox_on.png');
+            }
+
+            .ie.ie8 #survey .survey-multichoice label:before {
+                background-image: url('1x_checkbox_off.png')
+            }
+
+            .ie.ie8 #survey .survey-multichoice .survey-choice-row.selected label:before {
+                background-image: url('1x_checkbox_on.png')
             }
 
             #survey .survey-multichoice-submit {
-                padding: 16px 16px 14px 16px;
-            }
-
-            #survey .button {
-                padding: 0 15px;
-                line-height: 40px;
-                -webkit-border-radius: 4px;
-                border-radius: 4px;
-                -webkit-box-shadow: none;
-                box-shadow: none;
-            }
-
-            #survey .button:hover {
-                -webkit-box-shadow: none;
-                box-shadow: none;
-            }
-
-            #survey .button:hover:after {
-                -webkit-box-shadow: none;
-                box-shadow: none;
-            }
-
-            #survey .button__text {
+                -webkit-border-radius: 3px;
+                border-radius: 3px;
+                display: inline-block;
+                cursor: pointer;
                 position: relative;
-                z-index: 3;
+                vertical-align: middle;
+                outline: none;
+                -webkit-box-sizing: border-box;
+                -moz-box-sizing: border-box;
+                box-sizing: border-box;
+                min-height: 40px;
+                margin: 14px 0 0 16px;
+                padding: 7px 15px;
+                text-align: center;
+                border: 1px solid #137cc7;
+                background: #168de2;
+                color: #fff;
+                line-height: 23px;
+            }
+
+            #survey .survey-multichoice-submit:active {
+                top: 1px;
+            }
+
+            #survey .survey-multichoice-submit__inner {
+                display: inline-block;
+                vertical-align: top;
+            }
+
+            #survey .survey-multichoice-submit__text {
+                vertical-align: middle;
+                display: inline-block;
             }
 
             #survey .survey-link, #survey .survey-link:hover, #survey .survey-link:active, #survey .survey-link:visited {
@@ -175,10 +217,10 @@
 
             #survey .survey-footer {
                 display: block;
+                border-top: 1px solid #f3f2f2;
                 background-color: #f3f2f2;
                 height: 48px;
                 line-height: 48px;
-                border-top: 1px solid #f3f2f2;
                 overflow: hidden
             }
 
@@ -209,7 +251,9 @@
                 function addEventListener(el, event, handler) {
                     if (el)
                         if (el.attachEvent)
-                            el.attachEvent('on' + event, handler);
+                            el.attachEvent('on' + event, el == window ? handler : function() {
+                                handler.call(el, arguments)
+                            });
                         else if (el.addEventListener)
                             el.addEventListener(event, handler, true);
                 }
@@ -220,10 +264,6 @@
                             el.detachEvent('on' + event, handler);
                         else if (el.removeEventListener)
                             el.removeEventListener(event, handler);
-                }
-
-                function hasClass(el, selector) {
-                    return el.className && (" " + el.className + " ").replace(/[\n\t\r]/g, " ").indexOf(" " + selector + " ") > -1;
                 }
 
                 var _SV = {
@@ -241,21 +281,47 @@
                         else
                             nextQuestionEl.style.display = 'block';
 
-                        addEventListener(nextQuestionEl.querySelector('.survey-multichoice-submit .button'), 'click', _SV.handleAnswer);
+                        addEventListener(nextQuestionEl.querySelector('.survey-multichoice-submit'), 'click', _SV.handleMultiAnswer);
 
-                        var radioEls = nextQuestionEl.querySelectorAll('.survey-singlechoice .checkbox__real');
-                        for (var i = 0; i < radioEls.length; i++)
-                            addEventListener(radioEls[i], 'change', _SV.handleAnswer);
+                        var checkEls = nextQuestionEl.querySelectorAll('.survey-multichoice .survey-choice-row input');
+                        for (var i = 0; i < checkEls.length; i++) {
+                            addEventListener(checkEls[i], 'change', _SV.handleCheckboxChange);
+                            if (document.querySelectorAll('.ie.ie8').length)
+                                addEventListener(checkEls[i], 'click', _SV.handleCheckboxChange);
+                        }
+
+                        var singleChoiceEls = nextQuestionEl.querySelectorAll('.survey-singlechoice .survey-choice-row');
+                        for (var j = 0; j < singleChoiceEls.length; j++) {
+                            addEventListener(singleChoiceEls[j], 'click', _SV.handleSingleAnswer);
+                        }
                     },
-                    handleAnswer: function() {
+                    handleCheckboxChange: function() {
+                        var re = new RegExp('(^|\\s)selected(\\s|$)', 'g');
+                        this.parentNode.className = this.parentNode.className.replace(re, '$1').replace(/\s+/g, ' ').replace(/(^ | $)/g, '');
+                        if (this.checked)
+                            this.parentNode.className += ' selected';
+                    },
+                    handleSingleAnswer: function() {
                         var currentQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + _SV.currentQuestionId);
-                        var checkedEls = currentQuestionEl.querySelectorAll('.checkbox__real');
+                        var inputEl = this.querySelector('input');
+                        var answers = [+inputEl.value];
+                        var isEnd = inputEl.getAttribute('data-is-end') === 'True';
+
+                        _SV.sendAnswer(_SV.currentQuestionId, answers);
+                        if (isEnd)
+                            _SV.endSurvey();
+                        else
+                            _SV.showQuestion(currentQuestionEl.getAttribute('data-next'));
+                    },
+                    handleMultiAnswer: function() {
+                        var currentQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + _SV.currentQuestionId);
+                        var inputEls = currentQuestionEl.querySelectorAll('input');
                         var answers = [];
                         var isEnd = false;
-                        for (var i = 0; i < checkedEls.length; i++)
-                            if (checkedEls[i].checked) {
-                                answers.push(+checkedEls[i].value);
-                                isEnd = checkedEls[i].getAttribute('data-is-end') === 'True';
+                        for (var i = 0; i < inputEls.length; i++)
+                            if (inputEls[i].checked) {
+                                answers.push(+inputEls[i].value);
+                                isEnd = inputEls[i].getAttribute('data-is-end') === 'True';
                             }
                         _SV.sendAnswer(_SV.currentQuestionId, answers);
                         if (isEnd)
@@ -299,7 +365,8 @@
                         removeEventListener(window, 'resize', _SV.checkSurveyVisible);
                         var questionEls = _SV.surveyEl.querySelectorAll('.survey-question');
                         for (var i = 0; i < questionEls.length; i++) {
-                            questionEls[i].style.display = 'none';
+                            var questionEl = questionEls[i];
+                            questionEl.parentElement.removeChild(questionEl);
                         }
                         var surveyEndEl = _SV.surveyEl.querySelector('.survey-end');
                         if (window.$)
@@ -316,8 +383,10 @@
                         pixelNode.alt = '';
                         _SV.surveyEl.appendChild(pixelNode);
                     },
-                    // отображает опрос и скрывает содержимое лежащее ниже опроса
                     initSurvey: function() {
+                        if (document.querySelectorAll('.cpf-touch').length)
+                            return;
+
                         _SV.surveyEl = document.getElementById('survey');
                         _SV.user = _SV.getCookie('VID');
                         _SV.poll = _SV.surveyEl.getAttribute('data-poll-id');
@@ -328,7 +397,7 @@
                         _SV.showQuestion(_SV.surveyEl.getAttribute('data-first'));
                         //кнопка "Что это такое?"
                         addEventListener(_SV.surveyEl.querySelector('.survey-link'), 'click', function(e) {
-                            e.preventDefault();
+                            e.preventDefault ? e.preventDefault() : (e.returnValue = false);
                             var footerInfoEl = _SV.surveyEl.querySelector('.survey-footer-info');
                             if (window.$)
                                 window.$(footerInfoEl).slideDown(250);
@@ -342,17 +411,11 @@
                     }
                 };
 
-                // Ждем загрузки всего контента, так как jQuery подключается ниже
+                // Ждем загрузки всего контента
                 if (window.attachEvent)
-                    ready(function() {
-                        if (!hasClass(document.getElementsByTagName('html'), 'cpf-touch'))
-                            _SV.initSurvey();
-                    })
+                    ready(_SV.initSurvey);
                 else
-                    addEventListener(window, 'DOMContentLoaded', function() {
-                        if (!hasClass(document.getElementsByTagName('html'), 'cpf-touch'))
-                            _SV.initSurvey();
-                    });
+                    addEventListener(window, 'DOMContentLoaded', _SV.initSurvey);
             })(window);
         </script>
         <div id="survey" data-poll-id="123123123" data-age="25" data-gender="m" data-region="77" data-first="123">
@@ -367,41 +430,30 @@
                             (совместное проживание без официальной регистрации брака)?
                         </div>
                         <div class="survey-singlechoice">
-                            <div class="checkbox checkbox_block checkbox_radio checkbox_colored"><label
-                                    class="checkbox__side checkbox__label valign_middle"> <input type="radio"
-                                                                                                 class="checkbox__real js-poll__input"
-                                                                                                 value="0"
-                                                                                                 data-is-end="true">
-                                <span class="checkbox__field checkbox__field_dot"></span> </label>
-                                <div class="checkbox__inner"><span class="checkbox__html">Отношусь к этому отрицательно - считаю это недопустимым и безнравственным </span>
-                                </div>
+                            <div class="survey-choice-row">
+                                <input type="radio" id="survey-singlechoice-check-0"
+                                       value="0" data-is-end="True">
+                                <label class="survey-singlechoice-label" for="survey-singlechoice-check-0">Отношусь к
+                                    этому отрицательно - считаю это недопустимым и безнравственным </label>
                             </div>
-                            <div
-                                    class="checkbox checkbox_block checkbox_radio checkbox_colored"><label
-                                    class="checkbox__side checkbox__label valign_middle"> <input type="radio"
-                                                                                                 class="checkbox__real js-poll__input"
-                                                                                                 value="1">
-                                <span class="checkbox__field checkbox__field_dot"></span> </label>
-                                <div class="checkbox__inner"><span class="checkbox__html">Отношусь к этому спокойно – это возможность проверить чувства и совместимость</span>
-                                </div>
+                            <div class="survey-choice-row">
+                                <input type="radio" id="survey-singlechoice-check-1"
+                                       value="1" data-is-end="False">
+                                <label class="survey-singlechoice-label" for="survey-singlechoice-check-1">Отношусь к
+                                    этому спокойно – это возможность проверить чувства и совместимость </label>
                             </div>
-                            <div
-                                    class="checkbox checkbox_block checkbox_radio checkbox_colored"><label
-                                    class="checkbox__side checkbox__label valign_middle"> <input type="radio"
-                                                                                                 class="checkbox__real js-poll__input"
-                                                                                                 value="2">
-                                <span class="checkbox__field checkbox__field_dot"></span> </label>
-                                <div class="checkbox__inner"><span class="checkbox__html">Полностью поддерживаю – официальный брак необязателен, достаточно внутренних договоренностей в паре</span>
-                                </div>
+                            <div class="survey-choice-row">
+                                <input type="radio" id="survey-singlechoice-check-2"
+                                       value="2" data-is-end="False">
+                                <label class="survey-singlechoice-label" for="survey-singlechoice-check-2">Полностью
+                                    поддерживаю – официальный брак необязателен, достаточно внутренних договоренностей в
+                                    паре</label>
                             </div>
-                            <div
-                                    class="checkbox checkbox_block checkbox_radio checkbox_colored"><label
-                                    class="checkbox__side checkbox__label valign_middle"> <input type="radio"
-                                                                                                 class="checkbox__real js-poll__input"
-                                                                                                 value="3">
-                                <span class="checkbox__field checkbox__field_dot"></span> </label>
-                                <div class="checkbox__inner"><span class="checkbox__html">Затрудняюсь ответить</span>
-                                </div>
+                            <div class="survey-choice-row">
+                                <input type="radio" id="survey-singlechoice-check-3"
+                                       value="3" data-is-end="False">
+                                <label class="survey-singlechoice-label" for="survey-singlechoice-check-3">Затрудняюсь
+                                    ответить </label>
                             </div>
                         </div>
                     </div>
@@ -412,68 +464,29 @@
                             (совместное проживание без официальной регистрации брака)?
                         </div>
                         <div class="survey-multichoice">
-                            <div
-                                    data-index="0" class="checkbox checkbox_block checkbox_colored"><label
-                                    class="checkbox__side checkbox__label valign_middle"> <input type="checkbox"
-                                                                                                 class="checkbox__real"
-                                                                                                 value="0"> <span
-                                    class="checkbox__field">           <i class="checkbox__icon">
-                                <svg width="8px" height="8px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8">
-                                    <path id="Shape" class="cls-1"
-                                          d="M7.7,0.3A1,1,0,0,0,6.3.3L3,3.6,1.7,2.3a1,1,0,0,0-1.4,0,1,1,0,0,0,0,1.4l2,2A0.91,0.91,0,0,0,3,6a0.91,0.91,0,0,0,.7-0.3l4-4A1,1,0,0,0,7.7.3h0Z"
-                                          transform="translate(0 0)"></path>
-                                </svg>
-                            </i>       </span> </label>
-                                <div class="checkbox__inner"><span class="checkbox__html">Отношусь к этому отрицательно - считаю это недопустимым и безнравственным </span>
-                                </div>
+                            <div class="survey-choice-row">
+                                <input type="checkbox" class="survey-multichoice-check" id="survey-multichoice-check-0"
+                                       value="1">
+                                <label class="survey-multichoice-label" for="survey-multichoice-check-0">Отношусь к
+                                    этому отрицательно - считаю это недопустимым и безнравственным </label>
                             </div>
-                            <div
-                                    data-index="1" class="checkbox checkbox_block checkbox_colored"><label
-                                    class="checkbox__side checkbox__label valign_middle"> <input type="checkbox"
-                                                                                                 class="checkbox__real"
-                                                                                                 value="1"> <span
-                                    class="checkbox__field">           <i class="checkbox__icon">
-                                <svg width="8px" height="8px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8">
-                                    <path id="Shape" class="cls-1"
-                                          d="M7.7,0.3A1,1,0,0,0,6.3.3L3,3.6,1.7,2.3a1,1,0,0,0-1.4,0,1,1,0,0,0,0,1.4l2,2A0.91,0.91,0,0,0,3,6a0.91,0.91,0,0,0,.7-0.3l4-4A1,1,0,0,0,7.7.3h0Z"
-                                          transform="translate(0 0)"></path>
-                                </svg>
-                            </i>       </span> </label>
-                                <div class="checkbox__inner"><span class="checkbox__html">Отношусь к этому спокойно – это возможность проверить чувства и совместимость</span>
-                                </div>
+                            <div class="survey-choice-row">
+                                <input type="checkbox" class="survey-multichoice-check" id="survey-multichoice-check-1"
+                                       value="2">
+                                <label class="survey-multichoice-label" for="survey-multichoice-check-1">Отношусь к
+                                    этому отрицательно - считаю это недопустимым и безнравственным </label>
                             </div>
-                            <div
-                                    data-index="2" class="checkbox checkbox_block checkbox_colored"><label
-                                    class="checkbox__side checkbox__label valign_middle"> <input type="checkbox"
-                                                                                                 class="checkbox__real"
-                                                                                                 value="2"> <span
-                                    class="checkbox__field">           <i class="checkbox__icon">
-                                <svg width="8px" height="8px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8">
-                                    <path id="Shape" class="cls-1"
-                                          d="M7.7,0.3A1,1,0,0,0,6.3.3L3,3.6,1.7,2.3a1,1,0,0,0-1.4,0,1,1,0,0,0,0,1.4l2,2A0.91,0.91,0,0,0,3,6a0.91,0.91,0,0,0,.7-0.3l4-4A1,1,0,0,0,7.7.3h0Z"
-                                          transform="translate(0 0)"></path>
-                                </svg>
-                            </i>       </span> </label>
-                                <div class="checkbox__inner"><span class="checkbox__html">Полностью поддерживаю – официальный брак необязателен, достаточно внутренних договоренностей в паре</span>
-                                </div>
+                            <div class="survey-choice-row">
+                                <input type="checkbox" class="survey-multichoice-check" id="survey-multichoice-check-2"
+                                       value="4">
+                                <label class="survey-multichoice-label" for="survey-multichoice-check-2">Отношусь к
+                                    этому отрицательно - считаю это недопустимым и безнравственным </label>
                             </div>
-                            <div
-                                    class="checkbox checkbox_block checkbox_colored"><label
-                                    class="checkbox__side checkbox__label valign_middle"> <input type="checkbox"
-                                                                                                 class="checkbox__real"
-                                                                                                 value="3"> <span
-                                    class="checkbox__field">           <i class="checkbox__icon">
-                                <svg width="8px" height="8px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8">
-                                    <path id="Shape" class="cls-1"
-                                          d="M7.7,0.3A1,1,0,0,0,6.3.3L3,3.6,1.7,2.3a1,1,0,0,0-1.4,0,1,1,0,0,0,0,1.4l2,2A0.91,0.91,0,0,0,3,6a0.91,0.91,0,0,0,.7-0.3l4-4A1,1,0,0,0,7.7.3h0Z"
-                                          transform="translate(0 0)"></path>
-                                </svg>
-                            </i>       </span> </label>
-                                <div class="checkbox__inner"><span class="checkbox__html">Затрудняюсь ответить</span>
-                                </div>
+                            <div class="survey-multichoice-submit">
+                                <span class="survey-multichoice-submit__inner">
+                                    <div class="survey-multichoice-submit__text">Ответить</div>
+                                </span>
                             </div>
-                            <div class="survey-multichoice-submit"><a class="button grey noline"> <span
-                                    class="button__text">Следующий</span> </a></div>
                         </div>
                     </div>
                     <div class="survey-end" style="display: none;">Спасибо за прохождение опроса!</div>

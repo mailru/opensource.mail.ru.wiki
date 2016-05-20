@@ -38,7 +38,7 @@
             else
                 nextQuestionEl.style.display = 'block';
 
-            addEventListener(nextQuestionEl.querySelector('.survey-multichoice-submit'), 'click', _SV.handleAnswer);
+            addEventListener(nextQuestionEl.querySelector('.survey-multichoice-submit'), 'click', _SV.handleMultiAnswer);
 
             var checkEls = nextQuestionEl.querySelectorAll('.survey-multichoice .survey-choice-row input');
             for (var i = 0; i < checkEls.length; i++) {
@@ -47,11 +47,9 @@
                     addEventListener(checkEls[i], 'click', _SV.handleCheckboxChange);
             }
 
-            var radioEls = nextQuestionEl.querySelectorAll('.survey-singlechoice .survey-choice-row input');
-            for (var j = 0; j < radioEls.length; j++) {
-                addEventListener(radioEls[j], 'change', _SV.handleAnswer);
-                if (document.querySelectorAll('.ie.ie8').length)
-                    addEventListener(radioEls[i], 'click', _SV.handleAnswer);
+            var singleChoiceEls = nextQuestionEl.querySelectorAll('.survey-singlechoice .survey-choice-row');
+            for (var j = 0; j < singleChoiceEls.length; j++) {
+                addEventListener(singleChoiceEls[j], 'click', _SV.handleSingleAnswer);
             }
         },
         handleCheckboxChange: function() {
@@ -60,7 +58,19 @@
             if (this.checked)
                 this.parentNode.className += ' selected';
         },
-        handleAnswer: function() {
+        handleSingleAnswer: function() {
+            var currentQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + _SV.currentQuestionId);
+            var inputEl = this.querySelector('input');
+            var answers = [+inputEl.value];
+            var isEnd = inputEl.getAttribute('data-is-end') === 'True';
+
+            _SV.sendAnswer(_SV.currentQuestionId, answers);
+            if (isEnd)
+                _SV.endSurvey();
+            else
+                _SV.showQuestion(currentQuestionEl.getAttribute('data-next'));
+        },
+        handleMultiAnswer: function() {
             var currentQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + _SV.currentQuestionId);
             var inputEls = currentQuestionEl.querySelectorAll('input');
             var answers = [];
@@ -112,7 +122,8 @@
             removeEventListener(window, 'resize', _SV.checkSurveyVisible);
             var questionEls = _SV.surveyEl.querySelectorAll('.survey-question');
             for (var i = 0; i < questionEls.length; i++) {
-                questionEls[i].style.display = 'none';
+                var questionEl = questionEls[i];
+                questionEl.parentElement.removeChild(questionEl);
             }
             var surveyEndEl = _SV.surveyEl.querySelector('.survey-end');
             if (window.$)
