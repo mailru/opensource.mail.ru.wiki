@@ -1,4 +1,4 @@
-#survey {
+#survoll {
     padding: 0;
     background-color: #fff;
     border: 1px solid #f3f2f2;
@@ -6,7 +6,7 @@
     font-weight: 400;
 }
 
-#survey .survey-header {
+#survoll .survoll-header {
     background: #65b9ee;
     color: #fff;
     text-align: left;
@@ -15,24 +15,24 @@
     padding: 16px;
 }
 
-#survey .survey-content {
+#survoll .survoll-content {
     margin: 0 auto;
     background-color: #fff;
     border: none;
     position: relative;
 }
 
-#survey .survey-question-compound-c {
+#survoll .survoll-question-compound-c {
     margin: 14px 16px 16px;
 }
 
-#survey .survey-question-compound-position {
+#survoll .survoll-question-compound-position {
     margin-bottom: 8px;
     color: #757575;
     font-weight: 400;
 }
 
-#survey .survey-question-text {
+#survoll .survoll-question-text {
     margin: 0;
     text-align: left;
     line-height: normal;
@@ -40,27 +40,27 @@
     padding: 0 16px 12px
 }
 
-#survey .survey-body {
+#survoll .survoll-body {
     margin-bottom: 14px;
 }
 
-#survey .survey-end {
+#survoll .survoll-end {
     margin: 30px 16px;
     font-size: 18px;
     font-weight: 400;
 }
 
-#survey .survey-choice-row {
+#survoll .survoll-choice-row {
     cursor: pointer;
     text-align: left;
     padding: 0 16px;
 }
 
-#survey .survey-choice-row:focus, #survey .survey-choice-row:hover, #survey .survey-choice-row:active {
+#survoll .survoll-choice-row:focus, #survoll .survoll-choice-row:hover, #survoll .survoll-choice-row:active {
     background: #f3f3f3;
 }
 
-#survey .survey-choice-row input {
+#survoll .survoll-choice-row input {
     -webkit-appearance: none;
     outline: none;
     position: absolute;
@@ -69,7 +69,7 @@
     margin: 0 8px 0 0;
 }
 
-#survey .survey-choice-row label {
+#survoll .survoll-choice-row label {
     cursor: pointer;
     display: block;
     margin-left: 32px;
@@ -77,7 +77,7 @@
     position: relative;
 }
 
-#survey .survey-singlechoice .survey-choice-row label:before {
+#survoll .survoll-singlechoice .survoll-choice-row label:before {
     cursor: pointer;
     content: '';
     position: absolute;
@@ -90,25 +90,25 @@
     background-size: 100% 100%;
 }
 
-#survey .survey-singlechoice .survey-choice-row:hover label:before,
-#survey .survey-singlechoice .survey-choice-row:active label:before,
-#survey .survey-singlechoice .survey-choice-row:focus label:before,
-#survey .survey-singlechoice .survey-choice-row.selected label:before {
+#survoll .survoll-singlechoice .survoll-choice-row:hover label:before,
+#survoll .survoll-singlechoice .survoll-choice-row:active label:before,
+#survoll .survoll-singlechoice .survoll-choice-row:focus label:before,
+#survoll .survoll-singlechoice .survoll-choice-row.selected label:before {
     background-image: url('2x_radiobutton_on.png');
 }
 
-.ie.ie8 #survey .survey-singlechoice .survey-choice-row label:before {
+.ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row label:before {
     background-image: url('1x_radiobutton_off.png')
 }
 
-.ie.ie8 #survey .survey-singlechoice .survey-choice-row:hover label:before,
-.ie.ie8 #survey .survey-singlechoice .survey-choice-row:active label:before,
-.ie.ie8 #survey .survey-singlechoice .survey-choice-row:focus label:before,
-.ie.ie8 #survey .survey-singlechoice .survey-choice-row.selected label:before {
+.ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row:hover label:before,
+.ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row:active label:before,
+.ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row:focus label:before,
+.ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row.selected label:before {
     background-image: url('1x_radiobutton_on.png')
 }
 
-#survey .survey-multichoice label:before {
+#survoll .survoll-multichoice label:before {
     content: '';
     position: absolute;
     display: block;
@@ -120,19 +120,19 @@
     background-size: 100% 100%;
 }
 
-#survey .survey-multichoice .survey-choice-row.selected label:before {
+#survoll .survoll-multichoice .survoll-choice-row.selected label:before {
     background-image: url('2x_checkbox_on.png');
 }
 
-.ie.ie8 #survey .survey-multichoice label:before {
+.ie.ie8 #survoll .survoll-multichoice label:before {
     background-image: url('1x_checkbox_off.png')
 }
 
-.ie.ie8 #survey .survey-multichoice .survey-choice-row.selected label:before {
+.ie.ie8 #survoll .survoll-multichoice .survoll-choice-row.selected label:before {
     background-image: url('1x_checkbox_on.png')
 }
 
-#survey .survey-multichoice-submit {
+#survoll .survoll-multichoice-submit {
     -webkit-border-radius: 3px;
     border-radius: 3px;
     display: inline-block;
@@ -153,21 +153,21 @@
     line-height: 23px;
 }
 
-#survey .survey-multichoice-submit:active {
+#survoll .survoll-multichoice-submit:active {
     top: 1px;
 }
 
-#survey .survey-multichoice-submit__inner {
+#survoll .survoll-multichoice-submit__inner {
     display: inline-block;
     vertical-align: top;
 }
 
-#survey .survey-multichoice-submit__text {
+#survoll .survoll-multichoice-submit__text {
     vertical-align: middle;
     display: inline-block;
 }
 
-#survey .survey-link, #survey .survey-link:hover, #survey .survey-link:active, #survey .survey-link:visited {
+#survoll .survoll-link, #survoll .survoll-link:hover, #survoll .survoll-link:active, #survoll .survoll-link:visited {
     text-decoration: none;
     float: right;
     color: #2196f3;
@@ -176,12 +176,12 @@
     font-weight: 500
 }
 
-#survey .survey-footer-info {
+#survoll .survoll-footer-info {
     border-top: 1px solid #f3f2f2;
     padding: 14px 10px 14px 16px;
 }
 
-#survey .survey-footer {
+#survoll .survoll-footer {
     display: block;
     border-top: 1px solid #f3f2f2;
     background-color: #f3f2f2;
@@ -190,7 +190,7 @@
     overflow: hidden
 }
 
-#survey .survey-footer-logo {
+#survoll .survoll-footer-logo {
     float: left;
     width: 100px;
     height: 21px;
@@ -201,7 +201,7 @@
 }
 
 @media only screen and (-webkit-min-device-pixel-ratio: 2), only screen and (min--moz-device-pixel-ratio: 2), only screen and (-o-min-device-pixel-ratio: 2/1), only screen and (min-device-pixel-ratio: 2), only screen and (min-resolution: 192dpi), only screen and (min-resolution: 2dppx) {
-    #survey .survey-footer-logo {
+    #survoll .survoll-footer-logo {
         background-image: url("../footer-logo@2x.png");
     }
 }

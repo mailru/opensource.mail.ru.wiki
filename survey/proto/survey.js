@@ -25,9 +25,9 @@
 
     var _SV = {
         showQuestion: function(questionId) {
-            var currentQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + _SV.currentQuestionId);
+            var currentQuestionEl = _SV.surveyEl.querySelector('#survoll-question-' + _SV.currentQuestionId);
             currentQuestionEl && (currentQuestionEl.parentElement.removeChild(currentQuestionEl));
-            var nextQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + questionId);
+            var nextQuestionEl = _SV.surveyEl.querySelector('#survoll-question-' + questionId);
             if (!nextQuestionEl) {
                 _SV.endSurvey();
                 return;
@@ -38,16 +38,16 @@
             else
                 nextQuestionEl.style.display = 'block';
 
-            addEventListener(nextQuestionEl.querySelector('.survey-multichoice-submit'), 'click', _SV.handleMultiAnswer);
+            addEventListener(nextQuestionEl.querySelector('.survoll-multichoice-submit'), 'click', _SV.handleMultiAnswer);
 
-            var checkEls = nextQuestionEl.querySelectorAll('.survey-multichoice .survey-choice-row input');
+            var checkEls = nextQuestionEl.querySelectorAll('.survoll-multichoice .survoll-choice-row input');
             for (var i = 0; i < checkEls.length; i++) {
                 addEventListener(checkEls[i], 'change', _SV.handleCheckboxChange);
                 if (document.querySelectorAll('.ie.ie8').length)
                     addEventListener(checkEls[i], 'click', _SV.handleCheckboxChange);
             }
 
-            var singleChoiceEls = nextQuestionEl.querySelectorAll('.survey-singlechoice .survey-choice-row');
+            var singleChoiceEls = nextQuestionEl.querySelectorAll('.survoll-singlechoice .survoll-choice-row');
             for (var j = 0; j < singleChoiceEls.length; j++) {
                 addEventListener(singleChoiceEls[j], 'click', _SV.handleSingleAnswer);
             }
@@ -59,7 +59,7 @@
                 this.parentNode.className += ' selected';
         },
         handleSingleAnswer: function() {
-            var currentQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + _SV.currentQuestionId);
+            var currentQuestionEl = _SV.surveyEl.querySelector('#survoll-question-' + _SV.currentQuestionId);
             var inputEl = this.querySelector('input');
             var answers = [+inputEl.value];
             var isEnd = inputEl.getAttribute('data-is-end') === 'True';
@@ -71,7 +71,7 @@
                 _SV.showQuestion(currentQuestionEl.getAttribute('data-next'));
         },
         handleMultiAnswer: function() {
-            var currentQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + _SV.currentQuestionId);
+            var currentQuestionEl = _SV.surveyEl.querySelector('#survoll-question-' + _SV.currentQuestionId);
             var inputEls = currentQuestionEl.querySelectorAll('input');
             var answers = [];
             var isEnd = false;
@@ -120,12 +120,12 @@
         endSurvey: function() {
             removeEventListener(window, 'scroll', _SV.checkSurveyVisible);
             removeEventListener(window, 'resize', _SV.checkSurveyVisible);
-            var questionEls = _SV.surveyEl.querySelectorAll('.survey-question');
+            var questionEls = _SV.surveyEl.querySelectorAll('.survoll-question');
             for (var i = 0; i < questionEls.length; i++) {
                 var questionEl = questionEls[i];
                 questionEl.parentElement.removeChild(questionEl);
             }
-            var surveyEndEl = _SV.surveyEl.querySelector('.survey-end');
+            var surveyEndEl = _SV.surveyEl.querySelector('.survoll-end');
             if (window.$)
                 window.$(surveyEndEl).fadeIn(250);
             else
@@ -144,7 +144,7 @@
             if (document.querySelectorAll('.cpf-touch').length)
                 return;
 
-            _SV.surveyEl = document.getElementById('survey');
+            _SV.surveyEl = document.getElementById('survoll');
             _SV.user = _SV.getCookie('VID');
             _SV.poll = _SV.surveyEl.getAttribute('data-poll-id');
             _SV.gender = _SV.surveyEl.getAttribute('data-gender');
@@ -153,13 +153,13 @@
 
             _SV.showQuestion(_SV.surveyEl.getAttribute('data-first'));
             //кнопка "Что это такое?"
-            addEventListener(_SV.surveyEl.querySelector('.survey-link'), 'click', function(e) {
-                var footerInfoEl = _SV.surveyEl.querySelector('.survey-footer-info');
+            addEventListener(_SV.surveyEl.querySelector('.survoll-link'), 'click', function(e) {
+                var footerInfoEl = _SV.surveyEl.querySelector('.survoll-footer-info');
                 if (window.$)
                     window.$(footerInfoEl).slideDown(250);
                 else
                     footerInfoEl.style.display = 'block';
-                _SV.surveyEl.querySelector('.survey-link').style.display = 'none';
+                _SV.surveyEl.querySelector('.survoll-link').style.display = 'none';
             });
             _SV.checkSurveyVisible();
             addEventListener(window, 'scroll', _SV.checkSurveyVisible);

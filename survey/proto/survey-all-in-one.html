@@ -32,7 +32,7 @@
 <div class="article-embed article-embed_various">
     <div class="article-embed__content">
         <style>
-            #survey {
+            #survoll {
                 padding: 0;
                 background-color: #fff;
                 border: 1px solid #f3f2f2;
@@ -40,7 +40,7 @@
                 font-weight: 400;
             }
 
-            #survey .survey-header {
+            #survoll .survoll-header {
                 background: #65b9ee;
                 color: #fff;
                 text-align: left;
@@ -49,24 +49,24 @@
                 padding: 16px;
             }
 
-            #survey .survey-content {
+            #survoll .survoll-content {
                 margin: 0 auto;
                 background-color: #fff;
                 border: none;
                 position: relative;
             }
 
-            #survey .survey-question-compound-c {
+            #survoll .survoll-question-compound-c {
                 margin: 14px 16px 16px;
             }
 
-            #survey .survey-question-compound-position {
+            #survoll .survoll-question-compound-position {
                 margin-bottom: 8px;
                 color: #757575;
                 font-weight: 400;
             }
 
-            #survey .survey-question-text {
+            #survoll .survoll-question-text {
                 margin: 0;
                 text-align: left;
                 line-height: normal;
@@ -74,27 +74,27 @@
                 padding: 0 16px 12px
             }
 
-            #survey .survey-body {
+            #survoll .survoll-body {
                 margin-bottom: 14px;
             }
 
-            #survey .survey-end {
+            #survoll .survoll-end {
                 margin: 30px 16px;
                 font-size: 18px;
                 font-weight: 400;
             }
 
-            #survey .survey-choice-row {
+            #survoll .survoll-choice-row {
                 cursor: pointer;
                 text-align: left;
                 padding: 0 16px;
             }
 
-            #survey .survey-choice-row:focus, #survey .survey-choice-row:hover, #survey .survey-choice-row:active {
+            #survoll .survoll-choice-row:focus, #survoll .survoll-choice-row:hover, #survoll .survoll-choice-row:active {
                 background: #f3f3f3;
             }
 
-            #survey .survey-choice-row input {
+            #survoll .survoll-choice-row input {
                 -webkit-appearance: none;
                 outline: none;
                 position: absolute;
@@ -103,7 +103,7 @@
                 margin: 0 8px 0 0;
             }
 
-            #survey .survey-choice-row label {
+            #survoll .survoll-choice-row label {
                 cursor: pointer;
                 display: block;
                 margin-left: 32px;
@@ -111,7 +111,7 @@
                 position: relative;
             }
 
-            #survey .survey-singlechoice .survey-choice-row label:before {
+            #survoll .survoll-singlechoice .survoll-choice-row label:before {
                 cursor: pointer;
                 content: '';
                 position: absolute;
@@ -124,25 +124,25 @@
                 background-size: 100% 100%;
             }
 
-            #survey .survey-singlechoice .survey-choice-row:hover label:before,
-            #survey .survey-singlechoice .survey-choice-row:active label:before,
-            #survey .survey-singlechoice .survey-choice-row:focus label:before,
-            #survey .survey-singlechoice .survey-choice-row.selected label:before {
+            #survoll .survoll-singlechoice .survoll-choice-row:hover label:before,
+            #survoll .survoll-singlechoice .survoll-choice-row:active label:before,
+            #survoll .survoll-singlechoice .survoll-choice-row:focus label:before,
+            #survoll .survoll-singlechoice .survoll-choice-row.selected label:before {
                 background-image: url('2x_radiobutton_on.png');
             }
 
-            .ie.ie8 #survey .survey-singlechoice .survey-choice-row label:before {
+            .ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row label:before {
                 background-image: url('1x_radiobutton_off.png')
             }
 
-            .ie.ie8 #survey .survey-singlechoice .survey-choice-row:hover label:before,
-            .ie.ie8 #survey .survey-singlechoice .survey-choice-row:active label:before,
-            .ie.ie8 #survey .survey-singlechoice .survey-choice-row:focus label:before,
-            .ie.ie8 #survey .survey-singlechoice .survey-choice-row.selected label:before {
+            .ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row:hover label:before,
+            .ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row:active label:before,
+            .ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row:focus label:before,
+            .ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row.selected label:before {
                 background-image: url('1x_radiobutton_on.png')
             }
 
-            #survey .survey-multichoice label:before {
+            #survoll .survoll-multichoice label:before {
                 content: '';
                 position: absolute;
                 display: block;
@@ -154,19 +154,19 @@
                 background-size: 100% 100%;
             }
 
-            #survey .survey-multichoice .survey-choice-row.selected label:before {
+            #survoll .survoll-multichoice .survoll-choice-row.selected label:before {
                 background-image: url('2x_checkbox_on.png');
             }
 
-            .ie.ie8 #survey .survey-multichoice label:before {
+            .ie.ie8 #survoll .survoll-multichoice label:before {
                 background-image: url('1x_checkbox_off.png')
             }
 
-            .ie.ie8 #survey .survey-multichoice .survey-choice-row.selected label:before {
+            .ie.ie8 #survoll .survoll-multichoice .survoll-choice-row.selected label:before {
                 background-image: url('1x_checkbox_on.png')
             }
 
-            #survey .survey-multichoice-submit {
+            #survoll .survoll-multichoice-submit {
                 -webkit-border-radius: 3px;
                 border-radius: 3px;
                 display: inline-block;
@@ -187,21 +187,21 @@
                 line-height: 23px;
             }
 
-            #survey .survey-multichoice-submit:active {
+            #survoll .survoll-multichoice-submit:active {
                 top: 1px;
             }
 
-            #survey .survey-multichoice-submit__inner {
+            #survoll .survoll-multichoice-submit__inner {
                 display: inline-block;
                 vertical-align: top;
             }
 
-            #survey .survey-multichoice-submit__text {
+            #survoll .survoll-multichoice-submit__text {
                 vertical-align: middle;
                 display: inline-block;
             }
 
-            #survey .survey-link, #survey .survey-link:hover, #survey .survey-link:active, #survey .survey-link:visited {
+            #survoll .survoll-link, #survoll .survoll-link:hover, #survoll .survoll-link:active, #survoll .survoll-link:visited {
                 text-decoration: none;
                 float: right;
                 color: #2196f3;
@@ -210,12 +210,12 @@
                 font-weight: 500
             }
 
-            #survey .survey-footer-info {
+            #survoll .survoll-footer-info {
                 border-top: 1px solid #f3f2f2;
                 padding: 14px 10px 14px 16px;
             }
 
-            #survey .survey-footer {
+            #survoll .survoll-footer {
                 display: block;
                 border-top: 1px solid #f3f2f2;
                 background-color: #f3f2f2;
@@ -224,7 +224,7 @@
                 overflow: hidden
             }
 
-            #survey .survey-footer-logo {
+            #survoll .survoll-footer-logo {
                 float: left;
                 width: 100px;
                 height: 21px;
@@ -235,7 +235,7 @@
             }
 
             @media only screen and (-webkit-min-device-pixel-ratio: 2), only screen and (min--moz-device-pixel-ratio: 2), only screen and (-o-min-device-pixel-ratio: 2/1), only screen and (min-device-pixel-ratio: 2), only screen and (min-resolution: 192dpi), only screen and (min-resolution: 2dppx) {
-                #survey .survey-footer-logo {
+                #survoll .survoll-footer-logo {
                     background-image: url("../footer-logo@2x.png");
                 }
             }
@@ -268,9 +268,9 @@
 
                 var _SV = {
                     showQuestion: function(questionId) {
-                        var currentQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + _SV.currentQuestionId);
+                        var currentQuestionEl = _SV.surveyEl.querySelector('#survoll-question-' + _SV.currentQuestionId);
                         currentQuestionEl && (currentQuestionEl.parentElement.removeChild(currentQuestionEl));
-                        var nextQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + questionId);
+                        var nextQuestionEl = _SV.surveyEl.querySelector('#survoll-question-' + questionId);
                         if (!nextQuestionEl) {
                             _SV.endSurvey();
                             return;
@@ -281,16 +281,16 @@
                         else
                             nextQuestionEl.style.display = 'block';
 
-                        addEventListener(nextQuestionEl.querySelector('.survey-multichoice-submit'), 'click', _SV.handleMultiAnswer);
+                        addEventListener(nextQuestionEl.querySelector('.survoll-multichoice-submit'), 'click', _SV.handleMultiAnswer);
 
-                        var checkEls = nextQuestionEl.querySelectorAll('.survey-multichoice .survey-choice-row input');
+                        var checkEls = nextQuestionEl.querySelectorAll('.survoll-multichoice .survoll-choice-row input');
                         for (var i = 0; i < checkEls.length; i++) {
                             addEventListener(checkEls[i], 'change', _SV.handleCheckboxChange);
                             if (document.querySelectorAll('.ie.ie8').length)
                                 addEventListener(checkEls[i], 'click', _SV.handleCheckboxChange);
                         }
 
-                        var singleChoiceEls = nextQuestionEl.querySelectorAll('.survey-singlechoice .survey-choice-row');
+                        var singleChoiceEls = nextQuestionEl.querySelectorAll('.survoll-singlechoice .survoll-choice-row');
                         for (var j = 0; j < singleChoiceEls.length; j++) {
                             addEventListener(singleChoiceEls[j], 'click', _SV.handleSingleAnswer);
                         }
@@ -302,7 +302,7 @@
                             this.parentNode.className += ' selected';
                     },
                     handleSingleAnswer: function() {
-                        var currentQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + _SV.currentQuestionId);
+                        var currentQuestionEl = _SV.surveyEl.querySelector('#survoll-question-' + _SV.currentQuestionId);
                         var inputEl = this.querySelector('input');
                         var answers = [+inputEl.value];
                         var isEnd = inputEl.getAttribute('data-is-end') === 'True';
@@ -314,7 +314,7 @@
                             _SV.showQuestion(currentQuestionEl.getAttribute('data-next'));
                     },
                     handleMultiAnswer: function() {
-                        var currentQuestionEl = _SV.surveyEl.querySelector('#survey-question-' + _SV.currentQuestionId);
+                        var currentQuestionEl = _SV.surveyEl.querySelector('#survoll-question-' + _SV.currentQuestionId);
                         var inputEls = currentQuestionEl.querySelectorAll('input');
                         var answers = [];
                         var isEnd = false;
@@ -363,12 +363,12 @@
                     endSurvey: function() {
                         removeEventListener(window, 'scroll', _SV.checkSurveyVisible);
                         removeEventListener(window, 'resize', _SV.checkSurveyVisible);
-                        var questionEls = _SV.surveyEl.querySelectorAll('.survey-question');
+                        var questionEls = _SV.surveyEl.querySelectorAll('.survoll-question');
                         for (var i = 0; i < questionEls.length; i++) {
                             var questionEl = questionEls[i];
                             questionEl.parentElement.removeChild(questionEl);
                         }
-                        var surveyEndEl = _SV.surveyEl.querySelector('.survey-end');
+                        var surveyEndEl = _SV.surveyEl.querySelector('.survoll-end');
                         if (window.$)
                             window.$(surveyEndEl).fadeIn(250);
                         else
@@ -387,7 +387,7 @@
                         if (document.querySelectorAll('.cpf-touch').length)
                             return;
 
-                        _SV.surveyEl = document.getElementById('survey');
+                        _SV.surveyEl = document.getElementById('survoll');
                         _SV.user = _SV.getCookie('VID');
                         _SV.poll = _SV.surveyEl.getAttribute('data-poll-id');
                         _SV.gender = _SV.surveyEl.getAttribute('data-gender');
@@ -396,13 +396,13 @@
 
                         _SV.showQuestion(_SV.surveyEl.getAttribute('data-first'));
                         //кнопка "Что это такое?"
-                        addEventListener(_SV.surveyEl.querySelector('.survey-link'), 'click', function(e) {
-                            var footerInfoEl = _SV.surveyEl.querySelector('.survey-footer-info');
+                        addEventListener(_SV.surveyEl.querySelector('.survoll-link'), 'click', function(e) {
+                            var footerInfoEl = _SV.surveyEl.querySelector('.survoll-footer-info');
                             if (window.$)
                                 window.$(footerInfoEl).slideDown(250);
                             else
                                 footerInfoEl.style.display = 'block';
-                            _SV.surveyEl.querySelector('.survey-link').style.display = 'none';
+                            _SV.surveyEl.querySelector('.survoll-link').style.display = 'none';
                         });
                         _SV.checkSurveyVisible();
                         addEventListener(window, 'scroll', _SV.checkSurveyVisible);
@@ -417,86 +417,86 @@
                     addEventListener(window, 'DOMContentLoaded', _SV.initSurvey);
             })(window);
         </script>
-        <div id="survey" data-poll-id="123123123" data-age="25" data-gender="m" data-region="77" data-first="123">
-            <div class="survey-header">Пожалуйста, пройдите опрос от Mail.Ru! Это займет всего минуту.</div>
-            <div class="survey-content">
-                <div class="survey-body">
-                    <div id="survey-question-123" class="survey-question" data-next="124" data-id="123"
+        <div id="survoll" data-poll-id="123123123" data-age="25" data-gender="m" data-region="77" data-first="123">
+            <div class="survoll-header">Пожалуйста, пройдите опрос от Mail.Ru! Это займет всего минуту.</div>
+            <div class="survoll-content">
+                <div class="survoll-body">
+                    <div id="survoll-question-123" class="survoll-question" data-next="124" data-id="123"
                          style="display: none;">
-                        <div class="survey-question-compound-c"><span class="survey-question-compound-position">Вопрос 1 из 9</span>
+                        <div class="survoll-question-compound-c"><span class="survoll-question-compound-position">Вопрос 1 из 9</span>
                         </div>
-                        <div class="survey-question-text">Как вы относитесь к так называемому гражданскому браку
+                        <div class="survoll-question-text">Как вы относитесь к так называемому гражданскому браку
                             (совместное проживание без официальной регистрации брака)?
                         </div>
-                        <div class="survey-singlechoice">
-                            <div class="survey-choice-row">
-                                <input type="radio" id="survey-singlechoice-check-0"
+                        <div class="survoll-singlechoice">
+                            <div class="survoll-choice-row">
+                                <input type="radio" id="survoll-singlechoice-check-0"
                                        value="0" data-is-end="True">
-                                <label class="survey-singlechoice-label" for="survey-singlechoice-check-0">Отношусь к
+                                <label class="survoll-singlechoice-label" for="survoll-singlechoice-check-0">Отношусь к
                                     этому отрицательно - считаю это недопустимым и безнравственным </label>
                             </div>
-                            <div class="survey-choice-row">
-                                <input type="radio" id="survey-singlechoice-check-1"
+                            <div class="survoll-choice-row">
+                                <input type="radio" id="survoll-singlechoice-check-1"
                                        value="1" data-is-end="False">
-                                <label class="survey-singlechoice-label" for="survey-singlechoice-check-1">Отношусь к
+                                <label class="survoll-singlechoice-label" for="survoll-singlechoice-check-1">Отношусь к
                                     этому спокойно – это возможность проверить чувства и совместимость </label>
                             </div>
-                            <div class="survey-choice-row">
-                                <input type="radio" id="survey-singlechoice-check-2"
+                            <div class="survoll-choice-row">
+                                <input type="radio" id="survoll-singlechoice-check-2"
                                        value="2" data-is-end="False">
-                                <label class="survey-singlechoice-label" for="survey-singlechoice-check-2">Полностью
+                                <label class="survoll-singlechoice-label" for="survoll-singlechoice-check-2">Полностью
                                     поддерживаю – официальный брак необязателен, достаточно внутренних договоренностей в
                                     паре</label>
                             </div>
-                            <div class="survey-choice-row">
-                                <input type="radio" id="survey-singlechoice-check-3"
+                            <div class="survoll-choice-row">
+                                <input type="radio" id="survoll-singlechoice-check-3"
                                        value="3" data-is-end="False">
-                                <label class="survey-singlechoice-label" for="survey-singlechoice-check-3">Затрудняюсь
+                                <label class="survoll-singlechoice-label" for="survoll-singlechoice-check-3">Затрудняюсь
                                     ответить </label>
                             </div>
                         </div>
                     </div>
-                    <div id="survey-question-124" class="survey-question" data-id="124" style="display:none">
-                        <div class="survey-question-compound-c"><span class="survey-question-compound-position">Вопрос 2 из 9</span>
+                    <div id="survoll-question-124" class="survoll-question" data-id="124" style="display:none">
+                        <div class="survoll-question-compound-c"><span class="survoll-question-compound-position">Вопрос 2 из 9</span>
                         </div>
-                        <div class="survey-question-text">Как вы относитесь к так называемому гражданскому браку
+                        <div class="survoll-question-text">Как вы относитесь к так называемому гражданскому браку
                             (совместное проживание без официальной регистрации брака)?
                         </div>
-                        <div class="survey-multichoice">
-                            <div class="survey-choice-row">
-                                <input type="checkbox" class="survey-multichoice-check" id="survey-multichoice-check-0"
+                        <div class="survoll-multichoice">
+                            <div class="survoll-choice-row">
+                                <input type="checkbox" class="survoll-multichoice-check" id="survoll-multichoice-check-0"
                                        value="1">
-                                <label class="survey-multichoice-label" for="survey-multichoice-check-0">Отношусь к
+                                <label class="survoll-multichoice-label" for="survoll-multichoice-check-0">Отношусь к
                                     этому отрицательно - считаю это недопустимым и безнравственным </label>
                             </div>
-                            <div class="survey-choice-row">
-                                <input type="checkbox" class="survey-multichoice-check" id="survey-multichoice-check-1"
+                            <div class="survoll-choice-row">
+                                <input type="checkbox" class="survoll-multichoice-check" id="survoll-multichoice-check-1"
                                        value="2">
-                                <label class="survey-multichoice-label" for="survey-multichoice-check-1">Отношусь к
+                                <label class="survoll-multichoice-label" for="survoll-multichoice-check-1">Отношусь к
                                     этому отрицательно - считаю это недопустимым и безнравственным </label>
                             </div>
-                            <div class="survey-choice-row">
-                                <input type="checkbox" class="survey-multichoice-check" id="survey-multichoice-check-2"
+                            <div class="survoll-choice-row">
+                                <input type="checkbox" class="survoll-multichoice-check" id="survoll-multichoice-check-2"
                                        value="4">
-                                <label class="survey-multichoice-label" for="survey-multichoice-check-2">Отношусь к
+                                <label class="survoll-multichoice-label" for="survoll-multichoice-check-2">Отношусь к
                                     этому отрицательно - считаю это недопустимым и безнравственным </label>
                             </div>
-                            <div class="survey-multichoice-submit">
-                                <span class="survey-multichoice-submit__inner">
-                                    <div class="survey-multichoice-submit__text">Ответить</div>
+                            <div class="survoll-multichoice-submit">
+                                <span class="survoll-multichoice-submit__inner">
+                                    <div class="survoll-multichoice-submit__text">Ответить</div>
                                 </span>
                             </div>
                         </div>
                     </div>
-                    <div class="survey-end" style="display: none;">Спасибо за прохождение опроса!</div>
+                    <div class="survoll-end" style="display: none;">Спасибо за прохождение опроса!</div>
                 </div>
-                <div class="survey-footer-info" style="display: none;"> Данный опрос содержит вопросы для проведения
+                <div class="survoll-footer-info" style="display: none;"> Данный опрос содержит вопросы для проведения
                     маркетинговых исследований. Ваши ответы анонимны и агрегируются со всеми анонимными ответами от
                     других пользователей. Опрос не основан на вашей личной информации и не используется для анализа
                     вашего профиля.
                 </div>
-                <div class="survey-footer"><a href="javascript:void(0)" class="survey-link">Что это такое?</a>
-                    <div class="survey-footer-logo"></div>
+                <div class="survoll-footer"><a href="javascript:void(0)" class="survoll-link">Что это такое?</a>
+                    <div class="survoll-footer-logo"></div>
                 </div>
             </div>
         </div>
