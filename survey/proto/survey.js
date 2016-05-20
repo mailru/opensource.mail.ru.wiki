@@ -154,14 +154,12 @@
             _SV.showQuestion(_SV.surveyEl.getAttribute('data-first'));
             //кнопка "Что это такое?"
             addEventListener(_SV.surveyEl.querySelector('.survey-link'), 'click', function(e) {
-                e.preventDefault ? e.preventDefault() : (e.returnValue = false);
                 var footerInfoEl = _SV.surveyEl.querySelector('.survey-footer-info');
                 if (window.$)
                     window.$(footerInfoEl).slideDown(250);
                 else
                     footerInfoEl.style.display = 'block';
                 _SV.surveyEl.querySelector('.survey-link').style.display = 'none';
-                return false;
             });
             _SV.checkSurveyVisible();
             addEventListener(window, 'scroll', _SV.checkSurveyVisible);
