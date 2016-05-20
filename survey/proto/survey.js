@@ -9,7 +9,7 @@
         if (el)
             if (el.attachEvent)
                 el.attachEvent('on' + event, el == window ? handler : function() {
-                    handler.call(el)
+                    handler.call(el, arguments)
                 });
             else if (el.addEventListener)
                 el.addEventListener(event, handler, true);
