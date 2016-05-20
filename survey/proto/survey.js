@@ -161,6 +161,7 @@
                 else
                     footerInfoEl.style.display = 'block';
                 _SV.surveyEl.querySelector('.survey-link').style.display = 'none';
+                return false;
             });
             _SV.checkSurveyVisible();
             addEventListener(window, 'scroll', _SV.checkSurveyVisible);
