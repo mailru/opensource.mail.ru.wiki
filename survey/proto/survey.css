@@ -1,5 +1,6 @@
 #survoll {
     padding: 0;
+    color: #333;
     background-color: #fff;
     border: 1px solid #f3f2f2;
     overflow: hidden;
@@ -7,12 +8,21 @@
 }
 
 #survoll .survoll-header {
-    background: #65b9ee;
-    color: #fff;
+    background: #f0f0f0;
+    font-size: 17px;
+    line-height: 24px;
+    font-weight: bold;
     text-align: left;
-    font-weight: 400;
     margin: 0 auto;
     padding: 16px;
+}
+
+@media only screen and (min-device-width: 1280px) {
+    #survoll .survoll-header {
+        font-size: 20px;
+        line-height: 28px;
+        font-weight: bold;
+    }
 }
 
 #survoll .survoll-content {
@@ -28,20 +38,45 @@
 
 #survoll .survoll-question-compound-position {
     margin-bottom: 8px;
-    color: #757575;
-    font-weight: 400;
+    font-size: 15px;
+    line-height: 20px;
+    font-weight: 300;
 }
 
 #survoll .survoll-question-text {
     margin: 0;
     text-align: left;
-    line-height: normal;
-    color: rgba(0, 0, 0, 0.87);
+    font-size: 15px;
+    line-height: 20px;
+    font-weight: normal;
     padding: 0 16px 12px
+}
+
+@media only screen and (min-device-width: 1280px) {
+    #survoll .survoll-question-text {
+        font-size: 17px;
+        line-height: 24px;
+    }
+}
+
+@media only screen and (-webkit-min-device-pixel-ratio: 2), only screen and (min--moz-device-pixel-ratio: 2), only screen and (-o-min-device-pixel-ratio: 2/1), only screen and (min-device-pixel-ratio: 2), only screen and (min-resolution: 192dpi), only screen and (min-resolution: 2dppx) {
+    #survoll .survoll-question-text {
+        font-weight: 300;
+    }
 }
 
 #survoll .survoll-body {
     margin-bottom: 14px;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 20px;
+}
+
+@media only screen and (min-device-width: 1280px) {
+    #survoll .survoll-body {
+        font-size: 17px;
+        line-height: 24px;
+    }
 }
 
 #survoll .survoll-end {
@@ -73,7 +108,7 @@
     cursor: pointer;
     display: block;
     margin-left: 32px;
-    padding: 15px 0;
+    padding: 10px 0;
     position: relative;
 }
 
@@ -83,7 +118,6 @@
     position: absolute;
     display: block;
     margin-left: -32px;
-    margin-top: -4px;
     width: 24px;
     height: 24px;
     background-image: url('2x_radiobutton_off.png');
@@ -113,7 +147,6 @@
     position: absolute;
     display: block;
     margin-left: -32px;
-    margin-top: -4px;
     width: 24px;
     height: 24px;
     background-image: url('2x_checkbox_off.png');
@@ -168,9 +201,10 @@
 }
 
 #survoll .survoll-link, #survoll .survoll-link:hover, #survoll .survoll-link:active, #survoll .survoll-link:visited {
+    cursor: pointer;
     text-decoration: none;
     float: right;
-    color: #2196f3;
+    color: #0077cc;
     padding: 0 16px;
     line-height: 48px;
     font-weight: 500
@@ -184,7 +218,7 @@
 #survoll .survoll-footer {
     display: block;
     border-top: 1px solid #f3f2f2;
-    background-color: #f3f2f2;
+    background-color: #f0f0f0;
     height: 48px;
     line-height: 48px;
     overflow: hidden

@@ -32,21 +32,76 @@
 <div class="article-embed article-embed_various">
     <div class="article-embed__content">
         <style>
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 100;
+                src: url("/fonts/roboto_100.eot");
+                src: url("/fonts/roboto_100.eot?#iefix") format('embedded-opentype'),
+                url("/fonts/roboto_100.woff") format('woff'),
+                url("/fonts/roboto_100.ttf") format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 300;
+                src: url("/fonts/roboto_300.eot");
+                src: url("/fonts/roboto_300.eot?#iefix") format('embedded-opentype'),
+                url("/fonts/roboto_300.woff") format('woff'),
+                url("/fonts/roboto_300.ttf") format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 400;
+                src: url("/fonts/roboto_400.eot");
+                src: url("/fonts/roboto_400.eot?#iefix") format('embedded-opentype'),
+                url("/fonts/roboto_400.woff") format('woff'),
+                url("/fonts/roboto_400.ttf") format('truetype');
+            }
+
+            @font-face {
+                font-family: 'Roboto';
+                font-style: normal;
+                font-weight: 700;
+                src: url("/fonts/roboto_700.eot");
+                src: url("/fonts/roboto_700.eot?#iefix") format('embedded-opentype'),
+                url("/fonts/roboto_700.woff") format('woff'),
+                url("/fonts/roboto_700.ttf") format('truetype');
+            }
+
+            @media only screen and (-webkit-min-device-pixel-ratio: 2), only screen and (min--moz-device-pixel-ratio: 2), only screen and (-o-min-device-pixel-ratio: 2/1), only screen and (min-device-pixel-ratio: 2), only screen and (min-resolution: 192dpi), only screen and (min-resolution: 2dppx) {
+                body {
+                    font-family: Roboto, Arial, sans-serif;
+                    font-weight: 300;
+                }
+            }
+
             #survoll {
                 padding: 0;
+                color: #333;
                 background-color: #fff;
                 border: 1px solid #f3f2f2;
                 overflow: hidden;
-                font-weight: 400;
             }
 
             #survoll .survoll-header {
-                background: #65b9ee;
-                color: #fff;
-                text-align: left;
+                background: #f0f0f0;
+                font-size: 17px;
+                line-height: 24px;
                 font-weight: 400;
+                text-align: left;
                 margin: 0 auto;
                 padding: 16px;
+            }
+
+            @media only screen and (min-device-width: 1280px) {
+                #survoll .survoll-header {
+                    font-size: 20px;
+                    line-height: 28px;
+                }
             }
 
             #survoll .survoll-content {
@@ -57,25 +112,44 @@
             }
 
             #survoll .survoll-question-compound-c {
-                margin: 14px 16px 16px;
+                margin: 14px 16px 8px;
             }
 
             #survoll .survoll-question-compound-position {
                 margin-bottom: 8px;
-                color: #757575;
-                font-weight: 400;
+                color: #999;
+                font-size: 13px;
+                line-height: 20px;
+                font-weight: 300;
             }
 
             #survoll .survoll-question-text {
                 margin: 0;
                 text-align: left;
-                line-height: normal;
-                color: rgba(0, 0, 0, 0.87);
+                font-size: 15px;
+                font-weight: bold;
+                line-height: 20px;
                 padding: 0 16px 12px
             }
 
+            @media only screen and (min-device-width: 1280px) {
+                #survoll .survoll-question-text {
+                    font-size: 17px;
+                    line-height: 24px;
+                }
+            }
+
             #survoll .survoll-body {
-                margin-bottom: 14px;
+                margin-bottom: 20px;
+                font-size: 15px;
+                line-height: 20px;
+            }
+
+            @media only screen and (min-device-width: 1280px) {
+                #survoll .survoll-body {
+                    font-size: 17px;
+                    line-height: 24px;
+                }
             }
 
             #survoll .survoll-end {
@@ -107,7 +181,7 @@
                 cursor: pointer;
                 display: block;
                 margin-left: 32px;
-                padding: 15px 0;
+                padding: 10px 0;
                 position: relative;
             }
 
@@ -117,7 +191,6 @@
                 position: absolute;
                 display: block;
                 margin-left: -32px;
-                margin-top: -4px;
                 width: 24px;
                 height: 24px;
                 background-image: url('2x_radiobutton_off.png');
@@ -147,7 +220,6 @@
                 position: absolute;
                 display: block;
                 margin-left: -32px;
-                margin-top: -4px;
                 width: 24px;
                 height: 24px;
                 background-image: url('2x_checkbox_off.png');
@@ -202,9 +274,10 @@
             }
 
             #survoll .survoll-link, #survoll .survoll-link:hover, #survoll .survoll-link:active, #survoll .survoll-link:visited {
+                cursor: pointer;
                 text-decoration: none;
                 float: right;
-                color: #2196f3;
+                color: #07c;
                 padding: 0 16px;
                 line-height: 48px;
                 font-weight: 500
@@ -218,7 +291,7 @@
             #survoll .survoll-footer {
                 display: block;
                 border-top: 1px solid #f3f2f2;
-                background-color: #f3f2f2;
+                background-color: #f0f0f0;
                 height: 48px;
                 line-height: 48px;
                 overflow: hidden
@@ -464,19 +537,22 @@
                         </div>
                         <div class="survoll-multichoice">
                             <div class="survoll-choice-row">
-                                <input type="checkbox" class="survoll-multichoice-check" id="survoll-multichoice-check-0"
+                                <input type="checkbox" class="survoll-multichoice-check"
+                                       id="survoll-multichoice-check-0"
                                        value="1">
                                 <label class="survoll-multichoice-label" for="survoll-multichoice-check-0">Отношусь к
                                     этому отрицательно - считаю это недопустимым и безнравственным </label>
                             </div>
                             <div class="survoll-choice-row">
-                                <input type="checkbox" class="survoll-multichoice-check" id="survoll-multichoice-check-1"
+                                <input type="checkbox" class="survoll-multichoice-check"
+                                       id="survoll-multichoice-check-1"
                                        value="2">
                                 <label class="survoll-multichoice-label" for="survoll-multichoice-check-1">Отношусь к
                                     этому отрицательно - считаю это недопустимым и безнравственным </label>
                             </div>
                             <div class="survoll-choice-row">
-                                <input type="checkbox" class="survoll-multichoice-check" id="survoll-multichoice-check-2"
+                                <input type="checkbox" class="survoll-multichoice-check"
+                                       id="survoll-multichoice-check-2"
                                        value="4">
                                 <label class="survoll-multichoice-label" for="survoll-multichoice-check-2">Отношусь к
                                     этому отрицательно - считаю это недопустимым и безнравственным </label>
@@ -495,7 +571,7 @@
                     других пользователей. Опрос не основан на вашей личной информации и не используется для анализа
                     вашего профиля.
                 </div>
-                <div class="survoll-footer"><a href="javascript:void(0)" class="survoll-link">Что это такое?</a>
+                <div class="survoll-footer"><a class="survoll-link">Что это такое?</a>
                     <div class="survoll-footer-logo"></div>
                 </div>
             </div>

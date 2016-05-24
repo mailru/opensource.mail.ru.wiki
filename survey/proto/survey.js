@@ -29,6 +29,7 @@
             currentQuestionEl && (currentQuestionEl.parentElement.removeChild(currentQuestionEl));
             var nextQuestionEl = _SV.surveyEl.querySelector('#survoll-question-' + questionId);
             if (!nextQuestionEl) {
+                _SV.pixelClick('https://rs.mail.ru/sb%ID.gif');
                 _SV.endSurvey();
                 return;
             }
@@ -65,31 +66,32 @@
             var isEnd = inputEl.getAttribute('data-is-end') === 'True';
 
             _SV.sendAnswer(_SV.currentQuestionId, answers);
-            if (isEnd)
+            if (isEnd) {
+                _SV.pixelClick('https://rs.mail.ru/ux%ID.gif');
                 _SV.endSurvey();
-            else
+            } else
                 _SV.showQuestion(currentQuestionEl.getAttribute('data-next'));
         },
         handleMultiAnswer: function() {
             var currentQuestionEl = _SV.surveyEl.querySelector('#survoll-question-' + _SV.currentQuestionId);
             var inputEls = currentQuestionEl.querySelectorAll('input');
             var answers = [];
-            var isEnd = false;
             for (var i = 0; i < inputEls.length; i++)
-                if (inputEls[i].checked) {
+                if (inputEls[i].checked)
                     answers.push(+inputEls[i].value);
-                    isEnd = inputEls[i].getAttribute('data-is-end') === 'True';
-                }
             _SV.sendAnswer(_SV.currentQuestionId, answers);
-            if (isEnd)
-                _SV.endSurvey();
-            else
-                _SV.showQuestion(currentQuestionEl.getAttribute('data-next'));
+            _SV.showQuestion(currentQuestionEl.getAttribute('data-next'));
         },
         sendAnswer: function(questionId, answers) {
             var xhr = new XMLHttpRequest();
             xhr.open('post', '/surveys/answer', true);
             xhr.setRequestHeader('Content-Type', 'application/json');
+            xhr.onreadystatechange = function() {
+                if (xhr.readyState === 4)
+                    if (xhr.status == 403) {
+                        _SV.pixelClick('https://rs.mail.ru/ux%ID.gif');
+                    }
+            };
             xhr.send(JSON.stringify({
                 age: _SV.age,
                 gender: _SV.gender,
@@ -130,9 +132,10 @@
                 window.$(surveyEndEl).fadeIn(250);
             else
                 surveyEndEl.style.display = 'block';
-            //пиксель клик
+        },
+        pixelClick: function(imgSrc) {
             var pixelNode = document.createElement('img');
-            pixelNode.src = 'https://rs.mail.ru/sb%ID.gif'.indexOf('%') > -1 ? 'https://rs.mail.ru/sb1.gif' : 'https://rs.mail.ru/sb%ID.gif';
+            pixelNode.src = imgSrc.indexOf('%') > -1 ? 'https://rs.mail.ru/sb1.gif' : imgSrc;
             pixelNode.style.width = 0;
             pixelNode.style.height = 0;
             pixelNode.style.position = 'absolute';
