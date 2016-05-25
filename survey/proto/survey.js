@@ -25,11 +25,10 @@
 
     var _SV = {
         showQuestion: function(questionId) {
-            var currentQuestionEl = _SV.surveyEl.querySelector('#survoll-question-' + _SV.currentQuestionId);
+            var currentQuestionEl = _SV.surveyEl.querySelector('#s3265b-question-' + _SV.currentQuestionId);
             currentQuestionEl && (currentQuestionEl.parentElement.removeChild(currentQuestionEl));
-            var nextQuestionEl = _SV.surveyEl.querySelector('#survoll-question-' + questionId);
+            var nextQuestionEl = _SV.surveyEl.querySelector('#s3265b-question-' + questionId);
             if (!nextQuestionEl) {
-                _SV.pixelClick('https://rs.mail.ru/sb%ID.gif');
                 _SV.endSurvey();
                 return;
             }
@@ -39,16 +38,16 @@
             else
                 nextQuestionEl.style.display = 'block';
 
-            addEventListener(nextQuestionEl.querySelector('.survoll-multichoice-submit'), 'click', _SV.handleMultiAnswer);
+            addEventListener(nextQuestionEl.querySelector('.s3265b-multichoice-submit'), 'click', _SV.handleMultiAnswer);
 
-            var checkEls = nextQuestionEl.querySelectorAll('.survoll-multichoice .survoll-choice-row input');
+            var checkEls = nextQuestionEl.querySelectorAll('.s3265b-multichoice .s3265b-choice-row input');
             for (var i = 0; i < checkEls.length; i++) {
                 addEventListener(checkEls[i], 'change', _SV.handleCheckboxChange);
                 if (document.querySelectorAll('.ie.ie8').length)
                     addEventListener(checkEls[i], 'click', _SV.handleCheckboxChange);
             }
 
-            var singleChoiceEls = nextQuestionEl.querySelectorAll('.survoll-singlechoice .survoll-choice-row');
+            var singleChoiceEls = nextQuestionEl.querySelectorAll('.s3265b-singlechoice .s3265b-choice-row');
             for (var j = 0; j < singleChoiceEls.length; j++) {
                 addEventListener(singleChoiceEls[j], 'click', _SV.handleSingleAnswer);
             }
@@ -60,38 +59,37 @@
                 this.parentNode.className += ' selected';
         },
         handleSingleAnswer: function() {
-            var currentQuestionEl = _SV.surveyEl.querySelector('#survoll-question-' + _SV.currentQuestionId);
+            var currentQuestionEl = _SV.surveyEl.querySelector('#s3265b-question-' + _SV.currentQuestionId);
             var inputEl = this.querySelector('input');
             var answers = [+inputEl.value];
             var isEnd = inputEl.getAttribute('data-is-end') === 'True';
 
             _SV.sendAnswer(_SV.currentQuestionId, answers);
-            if (isEnd) {
-                _SV.pixelClick('https://rs.mail.ru/ux%ID.gif');
+            if (isEnd)
                 _SV.endSurvey();
-            } else
+            else
                 _SV.showQuestion(currentQuestionEl.getAttribute('data-next'));
         },
         handleMultiAnswer: function() {
-            var currentQuestionEl = _SV.surveyEl.querySelector('#survoll-question-' + _SV.currentQuestionId);
+            var currentQuestionEl = _SV.surveyEl.querySelector('#s3265b-question-' + _SV.currentQuestionId);
             var inputEls = currentQuestionEl.querySelectorAll('input');
             var answers = [];
+            var isEnd = false;
             for (var i = 0; i < inputEls.length; i++)
-                if (inputEls[i].checked)
+                if (inputEls[i].checked) {
                     answers.push(+inputEls[i].value);
+                    isEnd = inputEls[i].getAttribute('data-is-end') === 'True';
+                }
             _SV.sendAnswer(_SV.currentQuestionId, answers);
-            _SV.showQuestion(currentQuestionEl.getAttribute('data-next'));
+            if (isEnd)
+                _SV.endSurvey();
+            else
+                _SV.showQuestion(currentQuestionEl.getAttribute('data-next'));
         },
         sendAnswer: function(questionId, answers) {
             var xhr = new XMLHttpRequest();
             xhr.open('post', '/surveys/answer', true);
             xhr.setRequestHeader('Content-Type', 'application/json');
-            xhr.onreadystatechange = function() {
-                if (xhr.readyState === 4)
-                    if (xhr.status == 403) {
-                        _SV.pixelClick('https://rs.mail.ru/ux%ID.gif');
-                    }
-            };
             xhr.send(JSON.stringify({
                 age: _SV.age,
                 gender: _SV.gender,
@@ -122,20 +120,19 @@
         endSurvey: function() {
             removeEventListener(window, 'scroll', _SV.checkSurveyVisible);
             removeEventListener(window, 'resize', _SV.checkSurveyVisible);
-            var questionEls = _SV.surveyEl.querySelectorAll('.survoll-question');
+            var questionEls = _SV.surveyEl.querySelectorAll('.s3265b-question');
             for (var i = 0; i < questionEls.length; i++) {
                 var questionEl = questionEls[i];
                 questionEl.parentElement.removeChild(questionEl);
             }
-            var surveyEndEl = _SV.surveyEl.querySelector('.survoll-end');
+            var surveyEndEl = _SV.surveyEl.querySelector('.s3265b-end');
             if (window.$)
                 window.$(surveyEndEl).fadeIn(250);
             else
                 surveyEndEl.style.display = 'block';
-        },
-        pixelClick: function(imgSrc) {
+            //пиксель клик
             var pixelNode = document.createElement('img');
-            pixelNode.src = imgSrc.indexOf('%') > -1 ? 'https://rs.mail.ru/sb1.gif' : imgSrc;
+            pixelNode.src = 'https://rs.mail.ru/sb%ID.gif'.indexOf('%') > -1 ? 'https://rs.mail.ru/sb1.gif' : 'https://rs.mail.ru/sb%ID.gif';
             pixelNode.style.width = 0;
             pixelNode.style.height = 0;
             pixelNode.style.position = 'absolute';
@@ -147,7 +144,7 @@
             if (document.querySelectorAll('.cpf-touch').length)
                 return;
 
-            _SV.surveyEl = document.getElementById('survoll');
+            _SV.surveyEl = document.getElementById('s3265b');
             _SV.user = _SV.getCookie('VID');
             _SV.poll = _SV.surveyEl.getAttribute('data-poll-id');
             _SV.gender = _SV.surveyEl.getAttribute('data-gender');
@@ -156,13 +153,13 @@
 
             _SV.showQuestion(_SV.surveyEl.getAttribute('data-first'));
             //кнопка "Что это такое?"
-            addEventListener(_SV.surveyEl.querySelector('.survoll-link'), 'click', function(e) {
-                var footerInfoEl = _SV.surveyEl.querySelector('.survoll-footer-info');
+            addEventListener(_SV.surveyEl.querySelector('.s3265b-link'), 'click', function(e) {
+                var footerInfoEl = _SV.surveyEl.querySelector('.s3265b-footer-info');
                 if (window.$)
                     window.$(footerInfoEl).slideDown(250);
                 else
                     footerInfoEl.style.display = 'block';
-                _SV.surveyEl.querySelector('.survoll-link').style.display = 'none';
+                _SV.surveyEl.querySelector('.s3265b-link').style.display = 'none';
             });
             _SV.checkSurveyVisible();
             addEventListener(window, 'scroll', _SV.checkSurveyVisible);

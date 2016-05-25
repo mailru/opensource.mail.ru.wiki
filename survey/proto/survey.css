@@ -1,101 +1,132 @@
-#survoll {
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 100;
+    src: url("/fonts/roboto_100.eot");
+    src: url("/fonts/roboto_100.eot?#iefix") format('embedded-opentype'),
+    url("/fonts/roboto_100.woff") format('woff'),
+    url("/fonts/roboto_100.ttf") format('truetype');
+}
+
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 300;
+    src: url("/fonts/roboto_300.eot");
+    src: url("/fonts/roboto_300.eot?#iefix") format('embedded-opentype'),
+    url("/fonts/roboto_300.woff") format('woff'),
+    url("/fonts/roboto_300.ttf") format('truetype');
+}
+
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 400;
+    src: url("/fonts/roboto_400.eot");
+    src: url("/fonts/roboto_400.eot?#iefix") format('embedded-opentype'),
+    url("/fonts/roboto_400.woff") format('woff'),
+    url("/fonts/roboto_400.ttf") format('truetype');
+}
+
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 700;
+    src: url("/fonts/roboto_700.eot");
+    src: url("/fonts/roboto_700.eot?#iefix") format('embedded-opentype'),
+    url("/fonts/roboto_700.woff") format('woff'),
+    url("/fonts/roboto_700.ttf") format('truetype');
+}
+
+body {
+    font-family: Roboto, Arial, sans-serif;
+    font-weight: 400;
+}
+
+@media only screen and (-webkit-min-device-pixel-ratio: 2), only screen and (min--moz-device-pixel-ratio: 2), only screen and (-o-min-device-pixel-ratio: 2/1), only screen and (min-device-pixel-ratio: 2), only screen and (min-resolution: 192dpi), only screen and (min-resolution: 2dppx) {
+    body {
+        font-family: Roboto, Arial, sans-serif;
+        font-weight: 300;
+    }
+}
+
+#s3265b {
     padding: 0;
     color: #333;
     background-color: #fff;
     border: 1px solid #f3f2f2;
     overflow: hidden;
-    font-weight: 400;
 }
 
-#survoll .survoll-header {
+.s3265b-header {
     background: #f0f0f0;
-    font-size: 17px;
-    line-height: 24px;
-    font-weight: bold;
+    font-size: 15px;
+    line-height: 20px;
+    font-weight: 400;
     text-align: left;
-    margin: 0 auto;
     padding: 16px;
 }
 
-@media only screen and (min-device-width: 1280px) {
-    #survoll .survoll-header {
-        font-size: 20px;
-        line-height: 28px;
-        font-weight: bold;
-    }
-}
-
-#survoll .survoll-content {
-    margin: 0 auto;
+.s3265b-content {
     background-color: #fff;
-    border: none;
     position: relative;
 }
 
-#survoll .survoll-question-compound-c {
-    margin: 14px 16px 16px;
+.s3265b-question-compound-c {
+    margin: 14px 16px 8px;
 }
 
-#survoll .survoll-question-compound-position {
+.s3265b-question-compound-position {
     margin-bottom: 8px;
-    font-size: 15px;
+    color: #999;
+    font-size: 13px;
     line-height: 20px;
     font-weight: 300;
 }
 
-#survoll .survoll-question-text {
-    margin: 0;
+.s3265b-question-text {
     text-align: left;
     font-size: 15px;
+    font-weight: bold;
     line-height: 20px;
-    font-weight: normal;
     padding: 0 16px 12px
 }
 
-@media only screen and (min-device-width: 1280px) {
-    #survoll .survoll-question-text {
-        font-size: 17px;
-        line-height: 24px;
-    }
-}
-
-@media only screen and (-webkit-min-device-pixel-ratio: 2), only screen and (min--moz-device-pixel-ratio: 2), only screen and (-o-min-device-pixel-ratio: 2/1), only screen and (min-device-pixel-ratio: 2), only screen and (min-resolution: 192dpi), only screen and (min-resolution: 2dppx) {
-    #survoll .survoll-question-text {
-        font-weight: 300;
-    }
-}
-
-#survoll .survoll-body {
-    margin-bottom: 14px;
+.s3265b-body {
+    margin-bottom: 20px;
     font-size: 15px;
-    font-weight: 300;
     line-height: 20px;
 }
 
 @media only screen and (min-device-width: 1280px) {
-    #survoll .survoll-body {
+    .s3265b-question-text {
+        font-size: 17px;
+        line-height: 24px;
+    }
+
+    .s3265b-body {
         font-size: 17px;
         line-height: 24px;
     }
 }
 
-#survoll .survoll-end {
+.s3265b-end {
     margin: 30px 16px;
     font-size: 18px;
     font-weight: 400;
 }
 
-#survoll .survoll-choice-row {
+.s3265b-choice-row {
     cursor: pointer;
     text-align: left;
     padding: 0 16px;
 }
 
-#survoll .survoll-choice-row:focus, #survoll .survoll-choice-row:hover, #survoll .survoll-choice-row:active {
+.s3265b-choice-row:focus, .s3265b-choice-row:hover, .s3265b-choice-row:active {
     background: #f3f3f3;
 }
 
-#survoll .survoll-choice-row input {
+.s3265b-choice-row input {
     -webkit-appearance: none;
     outline: none;
     position: absolute;
@@ -104,7 +135,7 @@
     margin: 0 8px 0 0;
 }
 
-#survoll .survoll-choice-row label {
+.s3265b-choice-row label {
     cursor: pointer;
     display: block;
     margin-left: 32px;
@@ -112,7 +143,7 @@
     position: relative;
 }
 
-#survoll .survoll-singlechoice .survoll-choice-row label:before {
+.s3265b-choice-row label:before {
     cursor: pointer;
     content: '';
     position: absolute;
@@ -120,52 +151,29 @@
     margin-left: -32px;
     width: 24px;
     height: 24px;
-    background-image: url('2x_radiobutton_off.png');
     background-size: 100% 100%;
 }
 
-#survoll .survoll-singlechoice .survoll-choice-row:hover label:before,
-#survoll .survoll-singlechoice .survoll-choice-row:active label:before,
-#survoll .survoll-singlechoice .survoll-choice-row:focus label:before,
-#survoll .survoll-singlechoice .survoll-choice-row.selected label:before {
-    background-image: url('2x_radiobutton_on.png');
+.s3265b-singlechoice label:before {
+    background-image: url('1x_radiobutton_off.png');
 }
 
-.ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row label:before {
-    background-image: url('1x_radiobutton_off.png')
+.s3265b-singlechoice :hover label:before,
+.s3265b-singlechoice :active label:before,
+.s3265b-singlechoice :focus label:before,
+.s3265b-singlechoice .selected label:before {
+    background-image: url('1x_radiobutton_on.png');
 }
 
-.ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row:hover label:before,
-.ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row:active label:before,
-.ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row:focus label:before,
-.ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row.selected label:before {
-    background-image: url('1x_radiobutton_on.png')
+.s3265b-multichoice label:before {
+    background-image: url('1x_checkbox_off.png');
 }
 
-#survoll .survoll-multichoice label:before {
-    content: '';
-    position: absolute;
-    display: block;
-    margin-left: -32px;
-    width: 24px;
-    height: 24px;
-    background-image: url('2x_checkbox_off.png');
-    background-size: 100% 100%;
+.s3265b-multichoice .selected label:before {
+    background-image: url('1x_checkbox_on.png');
 }
 
-#survoll .survoll-multichoice .survoll-choice-row.selected label:before {
-    background-image: url('2x_checkbox_on.png');
-}
-
-.ie.ie8 #survoll .survoll-multichoice label:before {
-    background-image: url('1x_checkbox_off.png')
-}
-
-.ie.ie8 #survoll .survoll-multichoice .survoll-choice-row.selected label:before {
-    background-image: url('1x_checkbox_on.png')
-}
-
-#survoll .survoll-multichoice-submit {
+.s3265b-multichoice-submit {
     -webkit-border-radius: 3px;
     border-radius: 3px;
     display: inline-block;
@@ -186,36 +194,36 @@
     line-height: 23px;
 }
 
-#survoll .survoll-multichoice-submit:active {
+.s3265b-multichoice-submit:active {
     top: 1px;
 }
 
-#survoll .survoll-multichoice-submit__inner {
+.s3265b-multichoice-submit__inner {
     display: inline-block;
     vertical-align: top;
 }
 
-#survoll .survoll-multichoice-submit__text {
+.s3265b-multichoice-submit__text {
     vertical-align: middle;
     display: inline-block;
 }
 
-#survoll .survoll-link, #survoll .survoll-link:hover, #survoll .survoll-link:active, #survoll .survoll-link:visited {
+.s3265b-link, .s3265b-link:hover, .s3265b-link:active, .s3265b-link:visited {
     cursor: pointer;
     text-decoration: none;
     float: right;
-    color: #0077cc;
+    color: #07c;
     padding: 0 16px;
     line-height: 48px;
     font-weight: 500
 }
 
-#survoll .survoll-footer-info {
+.s3265b-footer-info {
     border-top: 1px solid #f3f2f2;
     padding: 14px 10px 14px 16px;
 }
 
-#survoll .survoll-footer {
+.s3265b-footer {
     display: block;
     border-top: 1px solid #f3f2f2;
     background-color: #f0f0f0;
@@ -224,7 +232,7 @@
     overflow: hidden
 }
 
-#survoll .survoll-footer-logo {
+.s3265b-footer-logo {
     float: left;
     width: 100px;
     height: 21px;
@@ -235,7 +243,26 @@
 }
 
 @media only screen and (-webkit-min-device-pixel-ratio: 2), only screen and (min--moz-device-pixel-ratio: 2), only screen and (-o-min-device-pixel-ratio: 2/1), only screen and (min-device-pixel-ratio: 2), only screen and (min-resolution: 192dpi), only screen and (min-resolution: 2dppx) {
-    #survoll .survoll-footer-logo {
+    .s3265b-footer-logo {
         background-image: url("../footer-logo@2x.png");
+    }
+
+    .s3265b-singlechoice label:before {
+        background-image: url('2x_radiobutton_off.png')
+    }
+
+    .s3265b-singlechoice :hover label:before,
+    .s3265b-singlechoice :active label:before,
+    .s3265b-singlechoice :focus label:before,
+    .s3265b-singlechoice .selected label:before {
+        background-image: url('2x_radiobutton_on.png')
+    }
+
+    .s3265b-multichoice label:before {
+        background-image: url('2x_checkbox_off.png')
+    }
+
+    .s3265b-multichoice .selected label:before {
+        background-image: url('2x_checkbox_on.png')
     }
 }
