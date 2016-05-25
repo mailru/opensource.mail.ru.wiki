@@ -394,6 +394,12 @@
                         var xhr = new XMLHttpRequest();
                         xhr.open('post', '/surveys/answer', true);
                         xhr.setRequestHeader('Content-Type', 'application/json');
+                        xhr.onreadystatechange = function () {
+                            if (xhr.readyState === 4)
+                                if (xhr.status == 403) {
+                                    _SV.pixelClick('https://rs.mail.ru/ux%ID.gif');
+                                }
+                        };
                         xhr.send(JSON.stringify({
                             age: _SV.age,
                             gender: _SV.gender,
