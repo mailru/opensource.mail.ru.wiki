@@ -89,25 +89,15 @@
 
             #survoll .survoll-header {
                 background: #f0f0f0;
-                font-size: 17px;
-                line-height: 24px;
+                font-size: 15px;
+                line-height: 20px;
                 font-weight: 400;
                 text-align: left;
-                margin: 0 auto;
                 padding: 16px;
             }
 
-            @media only screen and (min-device-width: 1280px) {
-                #survoll .survoll-header {
-                    font-size: 20px;
-                    line-height: 28px;
-                }
-            }
-
             #survoll .survoll-content {
-                margin: 0 auto;
                 background-color: #fff;
-                border: none;
                 position: relative;
             }
 
@@ -124,7 +114,6 @@
             }
 
             #survoll .survoll-question-text {
-                margin: 0;
                 text-align: left;
                 font-size: 15px;
                 font-weight: bold;
@@ -185,7 +174,7 @@
                 position: relative;
             }
 
-            #survoll .survoll-singlechoice .survoll-choice-row label:before {
+            #survoll .survoll-choice-row label:before {
                 cursor: pointer;
                 content: '';
                 position: absolute;
@@ -193,49 +182,26 @@
                 margin-left: -32px;
                 width: 24px;
                 height: 24px;
-                background-image: url('2x_radiobutton_off.png');
                 background-size: 100% 100%;
+            }
+
+            #survoll .survoll-singlechoice label:before {
+                background-image: url('1x_radiobutton_off.png');
             }
 
             #survoll .survoll-singlechoice .survoll-choice-row:hover label:before,
             #survoll .survoll-singlechoice .survoll-choice-row:active label:before,
             #survoll .survoll-singlechoice .survoll-choice-row:focus label:before,
-            #survoll .survoll-singlechoice .survoll-choice-row.selected label:before {
-                background-image: url('2x_radiobutton_on.png');
-            }
-
-            .ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row label:before {
-                background-image: url('1x_radiobutton_off.png')
-            }
-
-            .ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row:hover label:before,
-            .ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row:active label:before,
-            .ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row:focus label:before,
-            .ie.ie8 #survoll .survoll-singlechoice .survoll-choice-row.selected label:before {
-                background-image: url('1x_radiobutton_on.png')
+            #survoll .survoll-singlechoice .selected label:before {
+                background-image: url('1x_radiobutton_on.png');
             }
 
             #survoll .survoll-multichoice label:before {
-                content: '';
-                position: absolute;
-                display: block;
-                margin-left: -32px;
-                width: 24px;
-                height: 24px;
-                background-image: url('2x_checkbox_off.png');
-                background-size: 100% 100%;
+                background-image: url('1x_checkbox_off.png');
             }
 
-            #survoll .survoll-multichoice .survoll-choice-row.selected label:before {
-                background-image: url('2x_checkbox_on.png');
-            }
-
-            .ie.ie8 #survoll .survoll-multichoice label:before {
-                background-image: url('1x_checkbox_off.png')
-            }
-
-            .ie.ie8 #survoll .survoll-multichoice .survoll-choice-row.selected label:before {
-                background-image: url('1x_checkbox_on.png')
+            #survoll .survoll-multichoice .selected label:before {
+                background-image: url('1x_checkbox_on.png');
             }
 
             #survoll .survoll-multichoice-submit {
@@ -310,6 +276,25 @@
             @media only screen and (-webkit-min-device-pixel-ratio: 2), only screen and (min--moz-device-pixel-ratio: 2), only screen and (-o-min-device-pixel-ratio: 2/1), only screen and (min-device-pixel-ratio: 2), only screen and (min-resolution: 192dpi), only screen and (min-resolution: 2dppx) {
                 #survoll .survoll-footer-logo {
                     background-image: url("../footer-logo@2x.png");
+                }
+
+                #survoll .survoll-singlechoice .survoll-choice-row label:before {
+                    background-image: url('2x_radiobutton_off.png')
+                }
+
+                #survoll .survoll-singlechoice .survoll-choice-row:hover label:before,
+                #survoll .survoll-singlechoice .survoll-choice-row:active label:before,
+                #survoll .survoll-singlechoice .survoll-choice-row:focus label:before,
+                #survoll .survoll-singlechoice .selected label:before {
+                    background-image: url('2x_radiobutton_on.png')
+                }
+
+                #survoll .survoll-multichoice label:before {
+                    background-image: url('2x_checkbox_off.png')
+                }
+
+                #survoll .survoll-multichoice .selected label:before {
+                    background-image: url('2x_checkbox_on.png')
                 }
             }
         </style>
@@ -571,7 +556,8 @@
                     других пользователей. Опрос не основан на вашей личной информации и не используется для анализа
                     вашего профиля.
                 </div>
-                <div class="survoll-footer"><a class="survoll-link">Что это такое?</a>
+                <div class="survoll-footer">
+                    <a class="survoll-link">Что это такое?</a>
                     <div class="survoll-footer-logo"></div>
                 </div>
             </div>
