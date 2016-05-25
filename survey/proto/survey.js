@@ -58,8 +58,7 @@
             if (this.checked)
                 this.parentNode.className += ' selected';
         },
-        handleSingleAnswer: function(e) {
-            (e.preventDefault) ? e.preventDefault() : e.returnValue = false;
+        handleSingleAnswer: function() {
             var currentQuestionEl = _SV.surveyEl.querySelector('#s3265b-question-' + _SV.currentQuestionId);
             var inputEl = this.querySelector('input');
             var answers = [+inputEl.value];
