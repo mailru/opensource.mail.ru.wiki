@@ -5,7 +5,7 @@
 <div class="mailru-projects-container">
     <div>
         <h3><a class="internal present" href="/ICQ">ICQ</a></h3>
-        <p>Клиент мессенджера для всех популярных мобильных и десктопных платформ.</p>
+        <p>Мультиплатформенный мессенджер с видеозвонками.</p>
     </div>
     <div>
         <h3><a class="internal present" href="/MAPS.ME">MAPS.ME</a></h3>
