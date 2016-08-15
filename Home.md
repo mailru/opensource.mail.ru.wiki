@@ -56,10 +56,6 @@
         <p>Библиотека, предназначенная для декларативного описания миграций схемы БД.</p>
     </div>
     <div>    
-        <h4><a class="internal present" href="/Sophia">Sophia</a></h4>
-        <p>Встраиваемая транзакционная Key-Value СУБД.</p>
-    </div>
-    <div>    
         <h4><a class="internal present" href="/VaOceanMobile">VaOceanMobile</a></h4>
         <p>Шейдер океана для Unreal Engine 4, созданный специально для мобильных устройств.</p>
     </div>
