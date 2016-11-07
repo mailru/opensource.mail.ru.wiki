@@ -45,7 +45,7 @@ F. Поддержка транзакций и мультиверсионност
 * [['queue'|https://github.com/tarantool/queue]] — коллекция серверов очередей — от самой FIFO очереди с приоритетом, до коллекции FIFO очередей без приоритетов и с поддержкой времени жизни таска.
 * [['expirationd'|https://github.com/tarantool/expirationd]] — полностью настраиваемый модуль для автоматического фонового удаление устаревших данных.
 * [['http'|https://github.com/tarantool/http]] — возможность превратить ваш Tarantool в HTTP-сервер или клиент.
-* [['pg'|https://github.com/tarantool/pq]] и [['mysql'|https://github.com/tarantool/mysql]] — асинхронные коннекторы к двум самым популярным реляционным СУБД.
+* [['pg'|https://github.com/tarantool/pg]] и [['mysql'|https://github.com/tarantool/mysql]] — асинхронные коннекторы к двум самым популярным реляционным СУБД.
 * [['gperftools'|https://github.com/tarantool/gperftools]] — для профилирования использования CPU Tarantool'ом.
 
 Имеется возможность устанавливать модули с помощью [[LuaRocks|http://rocks.tarantool.org/]].
