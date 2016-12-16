@@ -40,12 +40,8 @@
         <p>Менеджер клиентских пакетов для JavaScript.</p>
     </div>
     <div>    
-        <h4><a class="internal present" href="/Mail.Ru-Agent-Notifications">Mail.Ru Agent Notifications</a></h4>
-        <p>Плагин для JIRA, позволяющий отправлять уведомления в Mail.Ru Агент.</p>
-    </div>
-    <div>
-        <h4><a class="internal present" href="/Mail.Ru-Calendar">Mail.Ru Calendar</a></h4>
-        <p>Плагин для JIRA, отображающий запросы в виде календаря.</p>
+        <h4><a class="internal present" href="/Atlassian-Plugins">Atlassian plugins</a></h4>
+        <p>Плагины для продуктов Atlassian, таких как JIRA, Confluence, Bamboo и другие.</p>
     </div>
     <div>
         <h4><a class="internal present" href="/redisclient">redisclient</a></h4>
