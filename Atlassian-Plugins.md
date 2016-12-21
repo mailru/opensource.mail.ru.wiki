@@ -1,20 +1,15 @@
-**Atlassian Plugins** — плагины для различных продуктов Atlassian, расширяющие их возможности.
+**Плагин** — это дополнение, которое позволяет расширить или изменить функциональность приложений различных продуктов Atlassian.
 
 ## Плагины для JIRA
 
-* [Maiql.Ru Calendar](Mail.Ru-Calendar#)
-Плагин отображает запросы в виде календаря.
-* [Mail.Ru Agent Notifications](Mail.Ru-Agent-Notifications#)
-Плагин позволяет отправлять уведомления в Mail.Ru Агент.
-* [JsIncluder](JsIncluder#)
-Плагин позволяет добавлять пользовательские скрипты JavaScript.
+* [Mail.Ru Calendar](Atlassian-Plugins/Mail.Ru-Calendar) - плагин отображающий запросы в виде календаря.
+* [Mail.Ru Agent Notifications](Atlassian-Plugins/Mail.Ru-Agent-Notifications) - плагин позволяющий отправлять уведомления в Mail.Ru Агент.
+* [JsIncluder](Atlassian-Plugins/JsIncluder) - плагин позволящий добавлять пользовательские скрипты JavaScript.
 
 ## Плагины для Confluence
 
-* [Utils for Confluence](Utils-for-Confluence#)
-Плагин содержит множетсво расширений для упрошения работы с Confluence.
+* [Utils for Confluence](Atlassian-Plugins/Utils-for-Confluence) - плагин содержащий множетсво расширений для упрошения работы с Confluence.
 
 ## Плагины для Bamboo
 
-* [Utils for Bamboo](Utils-for-Bamboo#)
-Плагин содержит множетсво расширений для упрошения работы с Confluence.
+* [Utils for Bamboo](Atlassian-Plugins/Utils-for-Bamboo) - плагин содержащий множетсво расширений для упрошения работы с Bamboo.
