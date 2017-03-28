@@ -59,6 +59,10 @@
         <h4><a class="internal present" href="/VaRest">VaRest</a></h4>
         <p>Плагин Unreal Engine 4 для работы с REST архитектурой.</p>
     </div>
+    <div>    
+        <h4><a class="internal present" href="/tarantool-auth">tarantool-auth</a></h4>
+        <p>Приложение для Tarantool, позволяющее реализовать регистрацию и авторизацию пользователей.</p>
+    </div>
 </div>
 
 # Ссылки
