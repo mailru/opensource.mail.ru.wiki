@@ -1,8 +1,8 @@
-# tarantool-auth
+# tarantool-authman
 
-**tarantool-auth** — это приложение для Tarantool, позволяющее "из коробки" реализовать регистрацию и авторизацию пользователей.
+**tarantool-authman** — это приложение для Tarantool, позволяющее "из коробки" реализовать регистрацию и аутентификацию пользователей.
 
-Tarantool-auth используется проектом [Seosan](https://seosan.io).
+Tarantool-authman используется проектами [Mediator](https://mediator.media) и [Seosan](https://seosan.io).
 
 ### Возможности
 
@@ -20,4 +20,4 @@ Tarantool-auth используется проектом [Seosan](https://seosan
 
 ### Ссылки
 
-[Репозиторий tarantool-auth](https://github.com/mailru/tarantool-auth)
+[Репозиторий tarantool-authman](https://github.com/mailru/tarantool-authman)
